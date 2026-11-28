@@ -1,7 +1,7 @@
 {
-  "lastCollected": "2026-11-28T02:50:10.869785+03:00",
+  "lastCollected": "2026-11-28T21:20:10.355804+03:00",
   "security": {
-    "lastUpdated": "2026-11-28T02:50:10.869785+03:00",
+    "lastUpdated": "2026-11-28T21:20:10.355804+03:00",
     "mofa": {
       "title": "危険情報：レベル3 渡航は止めてください（渡航中止勧告）",
       "body": "海外安全ホームページ: 危険・スポット・広域情報",
@@ -35,7 +35,7 @@
     }
   },
   "news": {
-    "lastUpdated": "2026-11-28T02:50:10.869785+03:00",
+    "lastUpdated": "2026-11-28T21:20:10.355804+03:00",
     "items": [
       {
         "title": "ホーシー派の攻撃予告に対する注意喚起",
@@ -114,14 +114,49 @@
         "url": "https://www.ksa.emb-japan.go.jp/files/101029703.pdf",
         "date": "2026-05-17",
         "source": "在サウジ日本大使館",
-        "category": "社会",
+        "category": "政治",
         "is_safety": false
       }
     ]
   },
   "news_en": {
-    "lastUpdated": "2026-11-28T02:50:10.869785+03:00",
+    "lastUpdated": "2026-11-28T21:20:10.355804+03:00",
     "items": [
+      {
+        "title": "メッカ協定がフーシ派攻撃を非難、トルコ・サウジアラビア・パキスタンの関係改善を示す",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xbWxCSjR5RkN3ZEtObjlxSTVNMkllRjBqVW1hTndVYlNtM3M4VkFiZUpvdjJKenJFVVViWXNHM2JrMk5JSExmdTYwRUNldDV4bERZY29Na0tmQzBa?oc=5",
+        "date": "2026-11-28T14:50",
+        "source": "The Jerusalem Post",
+        "category": "政治"
+      },
+      {
+        "title": "フーシ派が示す戦争の新たな形",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMm83NHpWbTZQZEp4RjBLaDdKbEVRUmw3OWtzZlg5WmJBbkZCb2lOczNLN3JHOTJsYjRRUHgxY1NLY1FWWjdRd01ZT2w2ZzRMU2VsRl82SFd2ckRZbzBZWno3RUU0WXdSQW9VblhCakROXzU2X1RWUWlOSkxwRkkxSjNjaFgtNXhIOHN3?oc=5",
+        "date": "2026-11-28T12:00",
+        "source": "The Atlantic",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア、経済・安全保障の課題を背景に「ビジョン2030」の予算配分を見直し",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kTDVKTld6YXNveU40V0o0bWRaUDB0b0VNRmJ5RVlERWo5OUdVVXBsNGpTQmlSUzRDTDQzc193VG1QR0p6RDZPWklxZ2ZiM1VMWHdxZkJZUUtSSHlCVHRnSDlHQ3M4bWVPLVVPNjBVVFlaNUZpUEdLVWZR0gF_QVVfeXFMTVh2czYwZTAxaGF2LThUZGJUdnhEUC1pUk9PUnZOLWxJOGd3MUtKdjB0OVAzOWVCRS12Q1BLMEhPTzNqMFM2UUJta2ZHbGdZdC11Yk8tX0dWMVpwTjBJZEJNOEdXRU5QQ0lkMmF4MjQ3b29ZVjI4WGpxTEFZa1FPOA?oc=5",
+        "date": "2026-11-28T06:00",
+        "source": "CNBC",
+        "category": "経済"
+      },
+      {
+        "title": "ブロンソン・リード選手がクラウン・ジュエルで負傷 入院後の詳細が明らかに",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0lxdF83NEo1ei10cldJRVFuRi14XzBLeGd4SmY2X3VRcHBUZWFBRDJyVG9jdGRoRm80NHhsQVo3N3RNRlBrdGdEM1Q1aFNjVFlvWDdlNW1iS2hVQTVLemRkWTU3SFRZWmdraUNmek5hV0pIZmJqTExMSVpNQzBwenFSYUdfcEVtcjZVSk13b0l0b0I1Sml3?oc=5",
+        "date": "2026-11-28T01:51",
+        "source": "Yahoo Sports",
+        "category": "スポーツ"
+      },
+      {
+        "title": "パキスタンとトルコ、防衛協定に基づきサウジアラビアのフーシ派対策を支援",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ1BEcElXWm5rWGxTSzI5WFJORGt6UENJVTA3TDdFdWdqRGI2Tkp0bEpWTWxZZjRLdjctbDJuWllDaG9EVjJWWE8wcXM3V0lwR0NCbGlDdGFBYl9pYnhoT3YyZDZ1UXpFU2xNQUtQMVFxUm5EWE5WMVJJNVNsek5idFZRSUo4c0JTeUUwcnlJMWRfa0tjVjBjMU52TjdBZGpwTGF1ckNlckZfLXlaZzljbHVJa2RDbm5BMm00Tg?oc=5",
+        "date": "2026-11-27T23:49",
+        "source": "NBC News",
+        "category": "政治"
+      },
       {
         "title": "UFC新人選手、サウジアラビア大会で2週間未満の急きょ出場へ",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMjF1VG4xUVNfMTExc3BiT1FUdUxoMzlOR0NuTy1FaWZxSDQzZ2trQXF4TkdfeUwyOGlEVkMtWGxaRFBwQVFLeEhSX3ZEaDg5aGJnWE5QN3dpM1ZUMVRnVnNrel9TWEdaQkw1OFp3TGR1Ui1ZUjhXOGtFRU5PaEtVcU9qSDBaLXRmVXBDOVotb04ydkdaNUJWWGI3S05NWHBtN0I3NVJSZjZ6VHc4RDRKaw?oc=5",
@@ -130,7 +165,7 @@
         "category": "スポーツ"
       },
       {
-        "title": "パキスタン、トルコ、サウジアラビアがフーシ派の攻撃を非難 メッカ同盟会議で",
+        "title": "パキスタン、トルコ、サウジアラビア フーシ派の攻撃を非難 メッカ同盟会議で",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTTBhYlA0TlV4QVM1NG01ZkVQVUFMTjdVN3JBSEY5MjdSNTIwRDNRSThGZXhGRjlUWDhsaGVwUHVlNEw5SGlhODdLbmZQUkhkTUJab1k5YTYyM1FSSEVBbzQ3eVJYMGhUaUVXWWh4VWRFb29uVG1rT1NLZzRWWUJvd19aWVIxaHROTTdXRnpqajNudUJKOXpWTnlLb29mOURxeXBvUUM0WHVoOG0wWDFzV25WdzdTRTA5WmtoenlWNnp5RDZVZ0E?oc=5",
         "date": "2026-11-27T17:25",
         "source": "The Times of Israel",
@@ -156,47 +191,61 @@
         "date": "2026-11-27T15:33",
         "source": "The National",
         "category": "政治"
-      },
-      {
-        "title": "イスラエル・アデサンヤ、UFC サウジアラビア大会での陣営変更では復活難しい見通し",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSHBadGJkcGZNbTZRZDlPNGZxY09wZU5aOVJiQWNHTUtmS1AxWjlFWDFHUC1kYjN4dE1qV3ZSNFJtT1I2TTdNQTB5THROVkNLaWhHelBtMkhIbEhPV1FfZWFfYlQyOFZ3LXg0cHRobzZ3dmo3Rm9iRHBXNWczS1p2a21kQ292Qlpad3lWaVk3c0FVaFVvOGd1Y09GcFM1bXppLVNBenpGLW8ydUpaWlpfa0M4YnduT2NzYm5DQ3JubTEycEl3RlRCRTAyRndwcmlodDFpcC1fR1ZZTzY4X3NYYmtZTUwxbnBT?oc=5",
-        "date": "2026-11-27T14:38",
-        "source": "MMA Mania",
-        "category": "スポーツ"
-      },
-      {
-        "title": "地域紛争激化でサウジアラビアの主要鉱業フォーラム開催危機に",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUE1jeXNhQ0xScC01ZGg1amhXN25DWlR0OXlSWUEyWTZQQ2VydjMzQ1VFV3lmNk5VWEc0c2g2SXlzekxJMUtUaEs2aGRvUFR3elVQYldpU25qRVdlRVdqU0U3SjFPWjVMejk4RVJnd3VHZDVMVE93VGY5ODBBOElWbk10U1JrOU51a3J3a3ZtZnBIcFBEV2htTjNB?oc=5",
-        "date": "2026-11-27T13:59",
-        "source": "Mining.com",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラビア国内でのフーシ派攻撃、王国の安全保障体制が試される",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbWxTd24wdUFwYTdDYURxbEFHVGVaLUhiNW9CeV80ak00SFhjTUpsT2pXcExVQmhVc1JjUDlmc0c4Tm9ZV3prSUlRaFRTRTRhQ3cyVUpnblNHT2c?oc=5",
-        "date": "2026-11-27T06:04",
-        "source": "BBC",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラムコのジャザン製油所への攻撃で労働者1人が死亡、一部操業停止",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnNINWJlUzU0bDVSQ1Z5TWhtZTl1dzVxa01lbWhiMTg0bjBKZzQtbld6RmpIQ3NOSkctT29wTmdmR3VCcHpMbzdBQUdQSU0wVWItQU1COHhCS1BzYnpoOTJsRzl2TWp0aVNNZWVpZVFhS2cwWXVtNnA0bzRfUXNTRTJRTEVHem5BY2V2SURxZG9Vb3VkT3FNa1RuR3RfZWJQUE15WTdGaVFudnJaeVJIdVhXdE9PcWFuY2c?oc=5",
-        "date": "2026-11-26T20:56",
-        "source": "Reuters",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラムコのジャザン製油所への攻撃で労働者が死亡、一部操業を停止",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS001S0RHQmFJd1J0UEJaOFQ3Y2hmem9sdm5hSzJxaG1oUGVBZHRwd2VuTWhoWDRsMTJNRTY0c1l0SEs2UF9FRGtIR19jTHh3UXhZRmh6TmNtd2JHbWZKcnNUR3ZWMk9rSXJ3WkhPeGtlY01ZZ1hEUUl4b25sbGxqYnRWTWs5UG9zMmpWaWswbC1ZTmstWk8waHhaU0c4dzc3VTdIREJrbHFDX21ZY0tBLWFuazIyRmJWMnZ3?oc=5",
-        "date": "2026-11-26T20:44",
-        "source": "NBC News",
-        "category": "経済"
       }
     ]
   },
   "news_ar": {
-    "lastUpdated": "2026-11-28T02:50:10.869785+03:00",
+    "lastUpdated": "2026-11-28T21:20:10.355804+03:00",
     "items": [
+      {
+        "title": "詩人の訃報：サウジアラビアとイエメンで愛された文学の巨星",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94YTlfenVwYy1zSVM2MUJndGdHd0N2WG02aXExWGZlRUo4cENQcF9kSFFKU3d2X0NMWk80ZDhibjkxdi1RQ0hLUUFSa2lHV0dIeGFPaXFFNnF0OVnSAVRBVV95cUxNWVBGbDdTbVBUQ21acEFUQW15bHR1dFR6Wl9GaTBjbUQ1YkdtRVM3Z3ZMWVl3bDdnTlJmQWMwaDFmVlVkUUN4YXJVTmc0MHJhdVB6N0w?oc=5",
+        "date": "2026-11-28T16:51",
+        "source": "عكاظ",
+        "category": "文化"
+      },
+      {
+        "title": "サウジアラビアのファッション革新 伝統と安全基準の両立を探る",
+        "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxPdUJ6SFRpdDhmam1VVmVYTXpzdHdsVERoT29nRThvR3hWZnVZeG5TblgwODE3azRVSjNsZEM0dHFsbkltMndDdGtKd0pwMUVXdFlKbzYycjBSYWRmRnJDd1hqc3BOWVA4NzJNa1JFQk1veFk3YldXU2lVZG5hWU1pZVV0Z0h6cC1HRlNDRHQ0bmMxZHJ6VVRtaGdDd3BubzM5X1RmTzItbVZvdTYxOG9pMThJQlhQNGEteW01S1VLS01LNk5OM3p3eDIyeks5YkItZzItSGFFS3JsWjdpYU4tWnFvTXJGdGV0bFJtQUxhNE1udVE4c09ublNVWHNnNXBQZWRSSnVNZU5BcUdzUlFBZlk4c2N1X2dEd3VwVF83NmFTRGRfMGtMOU5rMFE0WWxjQm16LXpJSjRqM3lYVGFTVGFZQ0lreWx2LWRJWnNFdVk1dEpnZlRaejMtcHFVQWpMQ0NURVFtbWV4UXpJLTdfNGxVdUxvRWxYZnZtTG9oWWpHR0c5bEhJdE1CVGhqWVM4Tzh6aFQ0bE05bE81OFM0c2lGNFNZc09qODJ0Y1RYYXhWYlE0b0IwM0JfT24yM000MDk1aE9ha05iNmhybzhhb1kxR1c5Nm5KZjF6c0lSckRZdw?oc=5",
+        "date": "2026-11-28T16:49",
+        "source": "صحيفة الرياضية",
+        "category": "文化"
+      },
+      {
+        "title": "サウジアラビアの石油輸出が7.15%増加、6433億リヤルに",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Dalp2ZFFkS3NjaFVPdTZOV1ZwczFjQnh3dWZBNXBZTl9KTmF3Yjcza1VsNTBBdUROVDZocW9TZUVYanhtVHpwc2J6T1hRaEE4TzNRbNIBVEFVX3lxTE9zbW5jY0tjVmZoTk9tWEdvd0hXeHVLbVRSX2k0djBOSDhmMW9IOXRRQnF6ZzRZZWs5TU43TjRmOTVzTll1Z0FvcUhfLVM5Q013RkRtaw?oc=5",
+        "date": "2026-11-28T16:34",
+        "source": "عكاظ",
+        "category": "経済"
+      },
+      {
+        "title": "環境相が「イحسان」プラットフォームの初の代替資金で、ムジャンマア県のアバ・カルアット国立公園の植林事業に参加",
+        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9FX3YtWTItaFhtQV9TeHNodElMLXVKaWppYkNacjRFQWZvYnlkNV9LeEFCRjFBWG1qbk1LQ0o4d0o?oc=5",
+        "date": "2026-11-28T13:08",
+        "source": "وكالة الأنباء السعودية",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア国防相、トルコ・パキスタンとの「メッカ同盟」会談後にコメント",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdWxvZjVZM0trdGs4MzNLX1ZUUERPdlA1Z09EMXNuUkYxQ2xybFFVVmNrTmY5UVVVaFQtMFNKck5LRW9yc0VPZDhjSWhTdjE5WW1WNG5ORWdCR1hFQ2U0SkxXck9qd1dpVzAxQlhVcjJfeUVrOVpSR0gzenZjbnZlblRpdGlXWkJFdXVYSGlDZXpIeWNuWTNldmdEQXUxWWdDY3RQUDZ1OW5RSDhZV29OWkZyLWZhTTcyOTg2TQ?oc=5",
+        "date": "2026-11-28T05:40",
+        "source": "CNN Arabic",
+        "category": "政治"
+      },
+      {
+        "title": "マッカ同盟、集団防衛公約の実行を確認",
+        "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxNejRFbXFVV0pSbDJ2UmdrdXRuTE9YdTBiVFRtU1lQampab1RfUmFvY2R5bXZuRkxqYWRhbmhpZWhBemJtaFlWYldBODcxaUhXemdvSG5xUTQzR3hjUzJ6M0N6bnAwa1l2RnJrTjFGOGZfQ01sT3NhWndPTUdlZDZxUXFUMTRKaE14Y1FqcVZ4Yy1YZWlUREJmRmFuWnpTMld4VkFYUm5na0FUbVFqbmh3WnR2ZDg4OFV4UDdzaFZwMHVucVp4eVc3MXpLSjVoWkVhbDhoNXRzZXRxSDVmaE41Uk1CYWlZdW1xbEJoYVlJeDFVbUhsQkxMZ3dQbXphd2o2Mk5XR3phUkJER3BRZGVSOXVUa2tzNVBSMktKNFo2STZqU3VKc2VXU3FxeHVhZ05fY1FmVW9iRnlhMGZoWUk0THROaEdFVzJoY3FPeUV5Ty1hM0RBeXlHaS1OUVpzS3o0c2JnWVJFXy1wTjBSUVZvZkd3WUdWWFgzVWtVUXBOVDNEbENVUjVSTlVwOXFDbXZweVltVUk3U3ZhckdvdWd1bnU1QkU5cEYtTGQwZG56QjNMd19Ea3hVTktSemZqV2hrVU5ILUJGbWdaaDFtbWExenlqMDdPbGR4bktfSVN3SUZxU1E0OG42WWhxUG1sLVFxOF8yQ2hKUlJqeE1XYjBqbkFqUnBtQjNkdmhrcFVfSlZUMUNlVWpRbkg4czR4MC1MWlIyM3dISkhZMVRmeXd3ZERKNUFfbzFVelpTdHBUcmgyanp3LTZENjhEX2NDZm1IcHhRZDJ4aGpWemtrNTJB?oc=5",
+        "date": "2026-11-28T00:17",
+        "source": "الشرق الأوسط",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア国防相「メッカ同盟は現下の情勢への我が国の積極的な役割を体現している」",
+        "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxQWFhEZ3BzcnU1YUxoc3VmY3Q4Zm5OeEVRbU5qY0hCYzJ1S3hPbjhsWi1fb3A4bWJCUS1pNjNWZnRGRDV2dWQ3bmhoSEVQTTdkUDlndXlZSGN0Zk15WldLNXd6dzJVQy1qYlJpMjd2d2p6djVKMnZ3ZjdTUXJ6OGsxUmo3ZDFWV0FQeHh0NE81Q25JbnROTU5ISnQ4bEVlVm9FNTFjRFFJN25NSm13Zlh1Yi1qQmFwX2RwQmVTSm5WVnZXLWxycnBZcDY5empkdzNGNkxLdmFKRU9SdEpFakpaQlNfazdOdzFUWWVYVmtUOUVlbnd4OVAtalE5NlV0Zmc5TjhVclhZc2F6U3pQMUJlSktqdTg1NzdVVzlDVThUTEZLak8yMzlIQUdaRWZkWF9nOWptSkJNV1Z3NnlRVUVwM3lVZUFkZ1RXR0VfUEpiVlo2YWwtQnVETjZPM01DUFBrVzNRdXoyMFdMb0tNRGE3dC10dFdjNjJ4OWt2cDlqX0N6RlJUaFc0Tmg2NHlZNzJzNVB0UGF1a3RLM2lZY3BNckZid0NvRUhfSTdxMl9hS0s0eEJwdEtvZzhZeTVCdEpfMFpoMlNVZ0lMdzBUWHdDUUFxVDNudG80R0tfczI3Zm0wM18tbVV5SnpNeDZpOWFNeTRnTmpuUmhhVTUyTjc0YU1oS2RhZVNEQ0ZGdXpJU1Fyd3dTYWlQSHY1Nm9QeVdEQ2ZuV0pzcERTbFU30gGyBEFVX3lxTE5LeWZvZHFRRVRqb1BmRFZuVXk5RkE3LTY5NVdhTlc4c191VXIyTlVUUExzTUZyMnVJSlJMOFJWTHpudndXa1ZkQU5MM1JnNHNoa0dlTk44OEtaRExIaElLX05lWXEyU2NtQU1zTlVDX2ZuM1d0b2ZteXlmUlZZWV9FYVVGV0tiUlAzS0xoZUtXVDRORTQ1eUhLT1A4QVJwRXBlTEJOb2dYY3YteGZyZkdDUF9IUElwS0dtZkJvS05lbVVGYXZUZ0x4SmYtcmVfb2d6ZjU2MmR3cVYyTWpZTEh1T25zeWJBeV9LVWVnck1hOFZWT3FfTFRvYUFDaE1ielVNZVZwX0pHejF3ekJsOFdNRTR0ZGtPbHZMQ0NZQmRDSFBQUk5JWWtMcFFRQlFycm5EelhVOUExeEVLZHhWYzR4WV9JV1Q1VDVaQVNwN1RwUUFJa200VWltWF9PSUozRS1EcUx5RUtFbnhzZ2Nndk5LU0RxZnUxQkpWWkNYWXRPd2haYXo1VTRLbjJQUFFxOFhRZE5hdzg2N0l0NEFsZUdwOHJhT1FTenJLMVZfN2ZWZmNrTURrVkxGQTdGTkxhc291d196Y1VqaTI4WlV6dml2SW5VVHZ0SEQ5Rk85VG1WYTdGVjBQc2FCdnN5Q0hMczYxcWdQVVU1eENLQ25iVzF4T0FUaVVkTW5uY0RxT2E5bEttRVN2bUpScG5GQ0FqUjYwV0tHWFJtd0hobHJmVjVfT2c?oc=5",
+        "date": "2026-11-27T23:55",
+        "source": "العربية",
+        "category": "政治"
+      },
       {
         "title": "イエメン政府がフーシ派に対する作戦726件の実施を発表、サウジアラビアへの攻撃を非難",
         "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNdDlMbk5BeFRoeVIwenRYV0hhbi1hN3A1ZGpBOHNvSVdvaDY0elJGclJ6R2FrTC1LdFhpbGdKNTM2cVZ5WHo2LVEzN0MzeE1ZWGpYV3FLc24xSV84Z3hfczFuaXhQTDBUVjItMmhYNUF2cjlDUjFWWW1MVHB5dnJYdm1rMUh1clhuNU12NTJVR1hIVnJWelhPLVgycWtwQ1lYZUpjbGRJMTh2TWFZTDZibkQ5MnM0MzFLMjlDR1o1S2lNcUtIdmVvbkJ6bHFXUEEyM3B4eGpreFMxZnRZSXdfaEYwdHR3R0FrYW4teTJtMF9JbUZlUzJqVmtiZENQTFlpTTBqWlY0ay1McmZ4WDZpRzRheF9DRWh5QlhSNnN3ZnU1UXZWRlctd012R2trdDI3Mm53VEVrNUNMZDU0OVIwRDJVdVlobmY2Uy0zVmRpZkNVb0dtMk9fdWxmdm9RSlREdU1KMUF5Yw?oc=5",
@@ -217,61 +266,26 @@
         "date": "2026-11-27T22:10",
         "source": "صحيفة مكة الإلكترونية",
         "category": "政治"
-      },
-      {
-        "title": "シャハバズ・シャリフ首相、サウジアラビアの安全保障を支持する意向を表明",
-        "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxORkd0NDRlTkJLVmNfSnhESERQSWVIS3picVBlRTNtWElqS3hrckczV3RiaG1fSE8zakI0eVNfYUpzMlJuREgwX0Jac2tKMFhTa0QtNXhBLVd4Q3NWZHpRVXZfMXZIMlU4ekgtZmdERWJ1NS1rSmxQT1QyMUY0UUdTdFhNVXlSeS15ZDduWnZkYnBuSHlhcTRmclZGUS1ydEZyRVgxclJRUU1CVFlRNzg5QnFKZ1RZTVM0UEV3bVZrLV9VQU0xeFFnTmhReTdvbnBOQlZkRTB2Qlhac2VJdENvRHhodTNkODM4LWx0U3lMYlZfSjhkZUtNWmtoLUphR2RBMUlXZ09jVXNCOW1HX1Bob0hNTHM1YkVCdEpUSTJjUFVUdFJHUWE1NTd4OENuWWlNYUZyazFFR3Rha2J6MGEwM0RGYXBTWS1adEoyanlIRlN2R0lRTm5Dd3g0YWlJZEhISG5UZFREdHZPM1dqeTU2cDU2NU5UV3FqNTdweUR0Zlp6UFo4blFYVTJSaWRhWGdzTkFYLW44WTl5UDJvMVl0UXVPb0ZJZkFRQno4ZFp1LTNrU0RXa2oxN1F0VzVObk1YY01qSmZjV3VuM2RrY19KcXpjVHdrWTFxT29hUGdsNUFUa1pBRWpERTFfSk0zLTdkV2R5Y2h2RFhiZGJSV2tLb3ZNajk3Tkw2VnZYb01HU2ZGTFNvU1JVUU5WQ1BEUGZwY3MzX9IBqgRBVV95cUxPM2lHcmNxWG9yQWdOOWMwdGxPbVIyYnlwQTg5R19ucTViUWRReE5pWFNXRWdCRl9HazAtRi13V1lBdHRTRTBOQzN4Snp0ckpkd3g5UUtWeTVZVUswcWlsTEtURE8zalN2REhpSUFZdFFsRjVrNVB5OXc0czNVS0owX2JaNjBIbVlfcDloWG9BWlhwS3I2cFd4Q0E0dVpucVpreW9kdDZGZHFNVGJZeGpLZVlSVlNfc3RPRHdpcm81NHlkTWg2WE41WnZGMWhOVmRMSGctc3F3ZUxmVDZPb2R4ZHU4d1czdzVVM0Z1RnhkdjNHbGFVbFFTMnd5NHRScmFmOTJWai0wbDEtSkZ6cXpaU1VPSGRFSS16YXc0NFZTZ3NJYVpHbDJ3SjNudHdicExCU0s2U1Q3bXhyOGhVcnBvNWFqZTlxU1piaW13ZVl5T2tsUlBuMnh6ZkV4TzRIa3NxbVVnWGdSdlAzdnJGY3lhTm9wa3dFNmp1OUVENUtaNG5VZy1haTdyenJlOEJWUG9TT1ZsNkpDM245c3JzZl80NzlvZDA5bkE5SGNRSk12YS1yVGp4OEpsWm9OXzRZTEFNSE9EWmdwOXhoOEh3SkZkbVFDekZucTNQZk05M21wWUwxaTF0WjBiVFZ4WlV1SDFHOFV0dkVFLUNqby1wZWpnZE9QTFVNQmxyV1N5cHhXM2wzZU0yZU52Z0dTRGJvRnhBNUxFNXIyOWx6UQ?oc=5",
-        "date": "2026-11-27T20:25",
-        "source": "العربية",
-        "category": "政治"
-      },
-      {
-        "title": "アラブ連盟、サウジアラビアへのフーシ民兵による攻撃を非難",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HMGNSakZZbmcwU28yQUdvRlFnVmVTQ1JMX3o2NTRaX0pNTVM4OUpUOEpSXzZKVTBGWWJfQUhxejFUUW1xRUdR?oc=5",
-        "date": "2026-11-27T19:57",
-        "source": "جريدة الرياض",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア総領事館が、日曜日から始まる寒波と降雪に警告",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aUnVmMHJzZFNhVzQwbGk3ZkQxdm9ONFFfaGI2SjZkRnJpb3ZYTTEweXZsa1ZBTVhDRnRvSzJMZVM1TjJKOVVr?oc=5",
-        "date": "2026-11-27T17:41",
-        "source": "صحيفة سبق الإلكترونية",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビアの馬術選手、国際大会で国の威信を示す",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11SW5DNDZxQUNMZ0xPN1Fla3BUM3dKS1hYa2hiLUVlTmc1MVVDRUp5R2FRM3d5UXhGWXVWNXlaTVNwWmE4UEVDZTVyZnFsbEwwYWfSAVRBVV95cUxObTNNTXlGVThoZXN2bVpkUEhVa21YeVdTcTR6S1FVX2lfOFRjM0VuWUhsZlpRanVvb3l3UnJEbFFwaFJfWjlqa05kdkF3VnBZLXh6Q0c?oc=5",
-        "date": "2026-11-27T17:22",
-        "source": "عكاظ",
-        "category": "スポーツ"
-      },
-      {
-        "title": "メリッサ監督「サウジアラビア映画『大躍進』は組織面でも芸術面でも期待を上回った」",
-        "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOa2U2UXhPSVIzUVNVbWdEUGVhb3lDV1BtWlJzLUxmNlBFT3RYRWhNY1paUTdOYng2S04wbjNPazJSRU1CbjVIcGNJRkh5UnA1cHFJeHRkNlliX1AwQm9xNlB2Y2FLNDdBNjhTR2otU1RWalN3alhWZUYydmxnU05XWk1wcllFQjJZZXBqR2VZM1hFQkduYkZsRVRXNm1ZNUk3cnRmTnZzNnBXTk15YXF1T3RUdHBvZDJNUEpzMmJqLXM5N1IzQ1diWklXbHJ2YjU1YjREaEljMG1sejA0OHBEcjM1d0hQaTBwT2hZZWl4MlF4Xzg2VUZJaF9CUFc4VUNmV1gwVXpjMGo4NGNRZkZwUjVhT3hIVzhyTlZZQXZkX2t6XzNCMVFOLUhINFVvNGNjaVRROFFTQXJ3dTFGdnkwV0hDVU9rMm9hdUpqcmhoak40ZGhCZTFtZHNmOGRNR25pRGFFamxoM2dhTERmaGU2NmdKd3JQZHVVRU8xb1lXdkRfem5ZZU0xd01JYkM4VDhZcXFKczRiMmtsMENPeGc?oc=5",
-        "date": "2026-11-27T15:23",
-        "source": "صحيفة الرياضية",
-        "category": "文化"
-      },
-      {
-        "title": "サウジアラビア馬術選手権、シャルビトリが主要部門を制す",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43MG5KZTVOVjhqc2xGWDU5QUY4a3p3dFhhYlBWWTZSVDFaVmlvaEpna1BLT1RHWHI4V00tNC1fOFJnTkhBdk1J?oc=5",
-        "date": "2026-11-27T11:37",
-        "source": "جريدة الرياض",
-        "category": "スポーツ"
-      },
-      {
-        "title": "フーシ派の攻撃、サウジアラビアで混乱を招く",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FZG1SOVc4c1dJcGhobldVaWtHellFV0Y2RzM1WTBmZ2RkSFJGZ2Q0S2tXOWNTRFhkR1NoM2FuSURFdFJqdUpEZEdnNWNDdnlHZHZqeUlVVWRTeTQwYnfSAWNBVV95cUxOTVplS1RscHJKbWJzWEVZU2J3eFRKZ3F1bV9KdC1HNTNNMnBKOW5Cbmh5X0hPaXktNTBaNzBQN1AzX1NQNWdXdXNHenU0S1hocHRjdjdUc3BKb3NCYXFsVnJ0VE0?oc=5",
-        "date": "2026-11-27T11:26",
-        "source": "BBC",
-        "category": "政治"
       }
     ]
   },
   "news_jp": {
-    "lastUpdated": "2026-11-28T02:50:10.869785+03:00",
+    "lastUpdated": "2026-11-28T21:20:10.355804+03:00",
     "items": [
+      {
+        "title": "サウジアラビア、トルコ、パキスタンの高官による「メッカ防衛同盟」の会合＝27日、イスラマバード（ロイター＝共同） - 3カ国、サウジ防衛を確認 高官会合、フーシ派非難 - 写真・画像(1/1)",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfT1ZXcnc5NnpYcXJCVDdVcUdVNHVFdFV2Y0RqMzFwWFlQVTF6LXo0bVhiNTV4cUNWd01PdDNBMFR5TnlXQ3VQSUVjeHc3S1NWeWJnS3JuSQ?oc=5",
+        "date": "2026-11-27T20:16",
+        "source": "西日本新聞me",
+        "category": "政治"
+      },
+      {
+        "title": "3カ国、サウジ防衛を確認 高官会合、フーシ派非難",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yN0l2S1NXWmpqRDBZZHA0Q2liRUV4Z1I3VGhzYUlhZWI4XzZQYjExakFmOTR1ZmxKYms3U2kya3pnNUxiaWVHY2s1VDdaeFlFajZaZWxvVkZ0dw?oc=5",
+        "date": "2026-11-27T20:06",
+        "source": "北海道新聞デジタル",
+        "category": "政治"
+      },
       {
         "title": "３カ国、サウジ防衛を確認",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qeGltaF9vT2NCYlk0Zi0wUmpqZ0RHMllWTnc2eGJKemh3Y0JSZTNtNEt6ZGhKTmZNc0FLYTg2WHdncWtJWkpTa21xMVYwQ0JtbmdxWE1naldidVhxcWtLdS1GNVRycDQ?oc=5",
@@ -285,6 +299,13 @@
         "date": "2026-11-27T05:50",
         "source": "FX | 株式市場 | ファイナンス | 金融ニュース",
         "category": "政治"
+      },
+      {
+        "title": "川崎のアブドゥル-ラフマンが値千金の逆転FT…サウジアラビアが中国から33年ぶり金星（バスケットボールキング）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsdVFxbDI3ako2S3M1OFhvXzNORWRINFp3MXNFSmdnYWZqUWo3Q3NCTFpBWWRXRjZreHpaaDBCVlZURVhKamVCRy1Md3NXSzNOM3pJU2RuMG1VcVJxeVpxTFk0ZmZaWlJXdDNFYVZiek5vejdmSGlIU1c2N2doTDA?oc=5",
+        "date": "2026-11-27T03:34",
+        "source": "Yahoo!ニュース",
+        "category": "スポーツ"
       },
       {
         "title": "川崎のアブドゥル-ラフマンが値千金の逆転FT…サウジアラビアが中国から33年ぶり金星",
@@ -309,38 +330,17 @@
       },
       {
         "title": "日本が首位キープ…サウジアラビアが中国から金星、韓国は3位浮上／グループF",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5STktrZmdhNzctWUNINkt5SmVqT0RNZFVxM0tGM3d1bVpjTWVNSVJlRXVfemMyOWxJUkVnMnk5UFZndVJxdkow?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yYWlIeDZNSVMwWWFDSjBraHRReUpzV2NQSDJqWU5RQWpoVHlzUWhhZm1jeUhsM0NBN1JJdTRRdERfRzRWM1lnUVFnVXI4RnM3WExTU0Q4ODFyQmUzNXZndmdDM3ozazFP?oc=5",
         "date": "2026-11-27T03:24",
-        "source": "スポーツブル",
-        "category": "スポーツ"
-      },
-      {
-        "title": "日本が首位キープ…サウジアラビアが中国から金星、韓国は3位浮上/グループF（バスケットボールキング）",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Td2puNGoyZVphRUtmSVNIWGp5TWdNVVg3dHUzX0QwNjV0NUJwcTNZX0pUb3N6WlJQYVpyZjZMcldBSlpwaDF2NlMxdW5TWVRKdm1xZGNZWHlvNUh6LTFDcGVXRndLSDlXbmNXVEdIWWZHRkhZWjZHNTVuSXc5T28?oc=5",
-        "date": "2026-11-27T03:24",
-        "source": "Yahoo!ニュース",
+        "source": "バスケットボールキング",
         "category": "スポーツ"
       },
       {
         "title": "日本が首位キープ…サウジアラビアが中国から金星、韓国は3位浮上／グループF",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eEdqdjIwQlRlME02djNWWFZIWl9VVEVpYVZrSlhYNjB4Ulo0aDBZUUtlR2RmYXRvT29DcUhhaUJlLVBvQV9XUmdFSDlYWHJzYlFBd1B5dDFaN3pmVzFV?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5STktrZmdhNzctWUNINkt5SmVqT0RNZFVxM0tGM3d1bVpjTWVNSVJlRXVfemMyOWxJUkVnMnk5UFZndVJxdkow?oc=5",
         "date": "2026-11-27T03:24",
-        "source": "ライブドアニュース",
+        "source": "スポーツブル",
         "category": "スポーツ"
-      },
-      {
-        "title": "サウジアラビア南部の製油所攻撃 フーシ派、稼働一時停止（共同通信）",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iOU1XUkRhdU5POEl6Z0dqSXZkVlNfZ2N1Wi04RGExZ3lLc05NVVcteDItUG5PRmNiYzg4Yk9RX3ZsVXowRkY0dU9ieXNqYkVuU1pLaXBPbXY2YjBDeUZRaGlsSV9BQkItZllBSk14UDQ2aDhESHk4UzBBMDFpTkE?oc=5",
-        "date": "2026-11-26T22:08",
-        "source": "Yahoo!ニュース",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラビア南部の製油所攻撃 フーシ派、稼働一時停止 | | 全国のニュース",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uSTBNUHdKbzhGT1ltaXJpNUktSVdjbWt1Y3U3dkpJbU1NTGNORE1SNEVnbFVvQU1naW5fSmlrbUE1aDBiZDdHQWlEamZ3U004Zkg4eVRR?oc=5",
-        "date": "2026-11-26T21:52",
-        "source": "佐賀新聞",
-        "category": "経済"
       }
     ]
   }
