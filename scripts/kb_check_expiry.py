@@ -29,7 +29,7 @@ BOLD = '\033[1m'
 def parse_yaml_frontmatter(content: str) -> Dict[str, Any]:
     """Parse YAML frontmatter from markdown content."""
     if content.startswith("---"):
-        parts = content.split("---", 2)
+        parts = re.split(r"^---[ \t]*$", content, maxsplit=2, flags=re.MULTILINE)
         if len(parts) >= 2:
             fm_text = parts[1].strip()
             result = {}

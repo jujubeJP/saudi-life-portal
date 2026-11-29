@@ -4,12 +4,12 @@
     "topic": "safety",
     "title": "Emergency Contacts_20260330",
     "summary": "Structured safety data",
-    "source_url": "在サウジ日本大使館公式サイト + サウジ政府公式",
-    "source_type": "公的二次情報",
-    "checked_at": "2026-03-30",
+    "source_url": "https://www.ksa.emb-japan.go.jp/itpr_ja/location.html",
+    "source_type": "公的一次情報",
+    "checked_at": "2026-11-30",
     "valid_from": "2026-03-30",
     "valid_until": "TBD",
-    "review_by": "2026-06-28",
+    "review_by": "2027-02-28",
     "confidence": "high",
     "region_scope": "全国",
     "audience": [
@@ -19,34 +19,49 @@
       "safety"
     ],
     "derived_from": null,
-    "verified_by": "auto",
+    "verified_by": "claude",
     "notes_for_agent": "",
-    "notes": ""
+    "notes": "2026-11-30 確認。大使館・総領事館は大使館公式サイト、外務省 海外安全ホームページ（安全対策基礎データ・スポット情報）で照合。911 の運用地域はサウジ国家治安オペレーションセンターの公表（2026年）による。government_services と telecom_support、najm_insurance、saher_traffic は今回未照合（一次情報で確認できていない）。"
   },
   "saudi_emergency": {
+    "unified_911": "911",
+    "unified_911_regions": [
+      "リヤド州",
+      "マッカ州",
+      "マディーナ州",
+      "東部州"
+    ],
     "police": "999",
     "ambulance": "997",
     "fire": "998",
     "traffic_accident": "993",
+    "highway_patrol": "996",
     "drug_enforcement": "995",
     "najm_insurance": "920000560",
     "saher_traffic": "920001888"
   },
   "japanese_embassy": {
     "riyadh": {
-      "address": "Diplomatic Quarter, Riyadh 11483",
-      "phone_business": "+966-11-488-1100",
-      "phone_emergency": "+966-11-488-1110",
-      "email": "riyadh@rz.mofa.go.jp",
-      "website": "https://www.sa.emb-japan.go.jp/ja/",
-      "hours": "Sun-Thu 8:00-17:00"
+      "address": "A-11 Diplomatic Quarter, Riyadh",
+      "postal_address": "P.O. Box 4095, Riyadh 11491, Saudi Arabia",
+      "phone": "+966-11-488-1100",
+      "phone_emergency": "+966-11-488-1100",
+      "phone_emergency_note": "代表と同じ番号。緊急の用件はオペレーターが24時間対応",
+      "fax": "+966-11-488-0189",
+      "email_consular": "consular-sec@rd.mofa.go.jp",
+      "website": "https://www.ksa.emb-japan.go.jp/itprtop_ja/index.html",
+      "hours": "日〜木 8:00-16:30（ラマダン期間 9:00-14:00）",
+      "consular_hours": "8:30-12:30, 13:15-15:15（来館は事前予約制）",
+      "closed": "金・土、休館日"
     },
     "jeddah": {
-      "address": "Jeddah Tower, Floor 30, King Fahd Road, Jeddah 23432",
-      "phone_business": "+966-12-651-3850",
-      "phone_emergency": "+966-12-651-3852",
-      "email": "jeddah@rz.mofa.go.jp",
-      "hours": "Sun-Thu 8:00-17:00"
+      "address": "Al-Islam St. No.32, Al-Hamra District, Jeddah 21431",
+      "postal_address": "P.O. Box 1260, Jeddah 21431, Saudi Arabia",
+      "phone": "+966-12-667-0676",
+      "fax": "+966-12-667-0373",
+      "email": "cgjapan@je.mofa.go.jp",
+      "website": "https://www.jeddah.ksa.emb-japan.go.jp/itprtop_ja/index.html",
+      "hours": "未照合（総領事館サイトで確認すること）"
     }
   },
   "government_services": {
