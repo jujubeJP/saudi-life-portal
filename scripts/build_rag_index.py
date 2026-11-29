@@ -24,7 +24,7 @@ def parse_frontmatter(text: str) -> tuple[dict, str]:
     meta = {}
     body = text
     if text.startswith("---"):
-        parts = text.split("---", 2)
+        parts = re.split(r"^---[ \t]*$", text, maxsplit=2, flags=re.MULTILINE)
         if len(parts) >= 3:
             try:
                 import yaml

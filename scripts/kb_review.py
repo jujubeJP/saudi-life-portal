@@ -75,7 +75,7 @@ def show_file_summary(file_path):
 
         # Parse YAML frontmatter
         if content.startswith('---'):
-            _, frontmatter, body = content.split('---', 2)
+            _, frontmatter, body = re.split(r"^---[ \t]*$", content, maxsplit=2, flags=re.MULTILINE)
         else:
             frontmatter = ""
             body = content
@@ -112,7 +112,7 @@ def update_frontmatter(file_path, **kwargs):
             return False
 
         # Split content
-        parts = content.split('---', 2)
+        parts = re.split(r"^---[ \t]*$", content, maxsplit=2, flags=re.MULTILINE)
         if len(parts) != 3:
             logger.error("Invalid YAML frontmatter format")
             return False

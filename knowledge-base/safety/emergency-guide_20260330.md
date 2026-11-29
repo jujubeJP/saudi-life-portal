@@ -5,18 +5,18 @@ title: "緊急時対応ガイド"
 summary: "| 緊急事態 | 番号 | 対応内容 | |---------|------|--------| | 警察 | 999 | 犯罪・盗難・不法行為 | | 救急車 | 997 | 医療緊急 | | 消防 | 998 | 火災・建物火災 | | 交通事故 | 993 | 交通事故対応 | | **統合緊..."
 source_url: "public/emergency.html"
 source_type: "運営者整理"
-checked_at: "2026-03-30"
+checked_at: "2026-11-30"
 valid_from: "2026-03-30"
 valid_until: "TBD"
-review_by: "2026-06-28"
+review_by: "2027-02-28"
 confidence: "medium"
 region_scope: "複数都市"
 audience: ["全員"]
 tags: ["safety", "緊急", "安全", "police", "警察", "事故"]
 derived_from: null
-verified_by: "auto"
+verified_by: "claude"
 notes_for_agent: ""
-notes: "extracted from public/emergency.html - complements emergency-contacts.json"
+notes: "extracted from public/emergency.html - complements emergency-contacts.json。2026-11-30 に緊急番号・911運用地域・大使館と総領事館の連絡先を公的情報で照合し訂正。対応フローなど手順の記述は未照合"
 ---
 
 # 緊急時対応ガイド
@@ -31,7 +31,8 @@ notes: "extracted from public/emergency.html - complements emergency-contacts.js
 | 救急車 | 997 | 医療緊急 |
 | 消防 | 998 | 火災・建物火災 |
 | 交通事故 | 993 | 交通事故対応 |
-| **統合緊急通報** | 911 | 警察・救急・消防一括（リヤド・マッカ・東部州で運用確認済み） |
+| **統合緊急通報** | 911 | 警察・救急・消防一括（リヤド州・マッカ州・マディーナ州・東部州で運用。英語対応可。他地域は 999・997・998） |
+| 高速道路警察 | 996 | 高速道路上の事故・トラブル |
 
 ### 専門別番号
 
@@ -53,16 +54,22 @@ notes: "extracted from public/emergency.html - complements emergency-contacts.js
 ### 重要：いざという時は遠慮なく連絡を
 - 邦人保護は大使館の本来業務
 - 「こんなことで電話していいのか」と悩む必要なし
-- 営業時間外でも24時間対応の緊急番号あり
+- 代表電話 +966-11-488-1100 は、緊急の用件であれば閉館時間でもオペレーターが24時間対応
 
 ### 大使館の位置情報
-- **所在地**：Diplomatic Quarter, Riyadh 11483
-- **住所**：Building No. 8, Street No. 91, Zone D, Old Airport Road
+- **所在地**：A-11 Diplomatic Quarter, Riyadh
+- **郵便物あて先**：P.O. Box 4095, Riyadh 11491
+- **電話**：+966-11-488-1100（FAX +966-11-488-0189）
+- **領事班メール**：consular-sec@rd.mofa.go.jp
+- **開館時間**：日〜木 8:00-16:30（領事窓口 8:30-12:30, 13:15-15:15、来館は事前予約制）
+
+### 在ジッダ日本国総領事館
+- **所在地**：Al-Islam St. No.32, Al-Hamra District, Jeddah 21431（P.O. Box 1260）
+- **電話**：+966-12-667-0676（FAX +966-12-667-0373）
+- **メール**：cgjapan@je.mofa.go.jp
 
 ### 連絡方法
-- 営業時間内：通常の代表電話に連絡
-- 営業時間外・緊急時：24時間対応の緊急番号に連絡
-- Tawakkalna、Absherアプリで日本大使館の情報確認可能
+- 開館時間内・時間外とも、代表電話 +966-11-488-1100 に連絡（緊急時は24時間対応）
 
 ### 大使館が対応できる事項
 - 邦人の身柄保護
@@ -129,7 +136,7 @@ notes: "extracted from public/emergency.html - complements emergency-contacts.js
 - 警察から報告書（Police Report）を受け取る
 - クレジットカード・銀行に盗難報告
 - 保険会社に報告
-- 日本大使館に報告（日本国籍喪失のリスク関連）
+- パスポートを盗まれた・失くした場合は、日本大使館または総領事館に届け出る
 
 ## 家庭内暴力・虐待相談
 
@@ -144,7 +151,7 @@ notes: "extracted from public/emergency.html - complements emergency-contacts.js
 1. 警察：999
 2. 救急車：997
 3. 消防：998
-4. 日本大使館（緊急）：24時間番号
+4. 日本大使館（24時間）：+966-11-488-1100
 5. 会社の緊急連絡先
 6. 信頼できる知人・同僚
 
