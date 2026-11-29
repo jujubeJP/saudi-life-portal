@@ -16,7 +16,7 @@ tags: ["finance", "銀行", "両替"]
 derived_from: null
 verified_by: "auto"
 notes_for_agent: ""
-notes: "カードブランド対応状況は店舗により異なる場合あり"
+notes: "カードブランド対応状況は店舗により異なる場合あり。2026-11-30 に STC Pay の名称を STC Bank に更新。ATM の上限・手数料、両替の優劣、カードの通用度は未照合のため、確認日は更新していない"
 ---
 
 # サウジアラビア決済手段まとめ
@@ -31,7 +31,7 @@ notes: "カードブランド対応状況は店舗により異なる場合あり
 
 ## 到着フェーズ別の推奨決済手段
 1. **到着直後（Day 1-7）**: 現金 + クレジットカード（VISA/Mastercard）
-2. **銀行口座開設後（Week 2-4）**: デビットカード（MADA） + STCpay
+2. **銀行口座開設後（Week 2-4）**: デビットカード（MADA） + STC Bank（旧 STC Pay）
 3. **定着後（Month 2+）**: Apple Pay / mada Pay + オンラインバンキング
 
 ## ATM引き出し情報
