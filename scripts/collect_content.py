@@ -387,6 +387,17 @@ def _parse_mofa_levels(text):
         re.DOTALL,
     )
 
+    # 【危険レベル】の見出しブロックだけを対象にする。
+    # 本文側にも「●…レベルN：」の並びがあり、段落ごと地域名として拾ってしまうため。
+    block_start = text.find("【危険レベル】")
+    if block_start >= 0:
+        rest = text[block_start + len("【危険レベル】"):]
+        next_heading = re.search(r"【[^】]+】", rest)
+        block = rest[:next_heading.start()] if next_heading else rest
+        # ブロック内で1件も取れない場合は、ページ構造が変わった可能性があるので全文に戻す
+        if level_pattern.search(block):
+            text = block
+
     matches = list(level_pattern.finditer(text))
     if not matches:
         print("[DEBUG] No ●region+level pattern found, trying fallback...")
@@ -418,7 +429,13 @@ def _parse_mofa_levels(text):
         # 先頭の【危険レベル】等のラベルを除去
         region = re.sub(r"^【[^】]+】", "", region).strip()
 
-        if region:
+        # 地域名ではなく本文を拾った場合は捨てる（文が含まれる、または長すぎる）
+        if "。" in region or "●" in region or len(region) > 120:
+            print(f"[DEBUG] Skipped non-region text ({len(region)} chars) for レベル{level_num}")
+            continue
+
+        # 同じ地域×レベルの重複は1つにまとめる
+        if region and {"level": level_num, "region": region} not in entries:
             entries.append({"level": level_num, "region": region})
             print(f"[DEBUG] Parsed: ●{region} → レベル{level_num}")
 
