@@ -16,7 +16,7 @@ tags: ["telecom", "通信", "携帯", "sim", "アプリ"]
 derived_from: null
 verified_by: "auto"
 notes_for_agent: ""
-notes: "extracted from public/telecom.html"
+notes: "extracted from public/telecom.html。2026-11-30 に Nana（食料品宅配）、Virgin Mobile のホスト回線、Nafath の認証方法、WhatsApp 通話の状況、出国・再入国ビザの対象を照合し訂正。料金プラン（SIM・固定回線・国際通話）、通信速度、配車・宅配アプリの料金、公共Wi-Fi の記述は未照合で、ファイルの大半を占めるため、確認日は更新していない"
 ---
 
 # 通信キャリアと政府アプリガイド
@@ -57,7 +57,7 @@ notes: "extracted from public/telecom.html"
 - 家族管理（配偶者・子ども）
 
 **重要注意**：
-- 出国前に必ずAbsherで確認を（アプリなしでは飛行機に乗れない）
+- イカーマ（在留許可）で滞在する人は、出国・再入国ビザ（Exit/Re-Entry Visa）が必要。出国前に Absher で発給状況を確認する（観光ビザでの短期滞在者には不要）
 - 出国予定の数日前に確認する習慣をつける
 - 毎月ビザ期限をチェック
 
@@ -89,7 +89,7 @@ notes: "extracted from public/telecom.html"
 - 契約書・重要文書への法的署名
 - 公式オンライン手続きの本人確認
 
-**認証方法**：SMSで確認コードが届き、二段階認証方式で完了
+**認証方法**：利用するサービスの画面に表示された番号を、Nafath アプリで選んで承認する（番号照合）。PIN や顔・指紋による生体認証を伴う
 
 **ダウンロード**：Apple Store / Google Play
 
@@ -131,16 +131,13 @@ notes: "extracted from public/telecom.html"
 - 支払い：クレジット・ウォレット・現金対応
 - **Tip**：HungerStation と両方インストールして、その日のプロモーション・配送時間を比較するユーザーが多い
 
-### オンラインショッピング
+### 食料品の宅配
 
 **Nana**
-- 地元ブランド・デザイナーショップを集約
-- Zara, H&M などの国際ブランドも販売
-- ローカルファッション・アバヤ・ヒジャブが充実
-- 配送は自社配送網。通常3～7日で到着
-- 返品手数料無料。30日以内の返品対応
-- 配送料：0～15SAR（購入金額による）、100SAR以上で無料
-- フラッシュセール：月ごとに50%～70%割引
+- 食料品・日用品の宅配アプリ（ファッション通販ではない）
+- スーパーの商品を注文し、自宅まで届けてもらえる
+- 急ぎ用の Nana Express と、まとめ買い用の Nana Hyper（2万点以上）がある
+- 支払い：オンライン決済または現金
 
 ## インターネット・Wi-Fi
 
@@ -163,14 +160,14 @@ notes: "extracted from public/telecom.html"
 | STC Fiber | 500Mbps～1Gbps | 60～120SAR |
 | Mobily Home | 300Mbps | 49～99SAR |
 | Zain Home | 無制限 | 99～149SAR |
-| Virgin Mobile（Mobily傘下） | ポケットWi-Fi | 29～49SAR |
+| Virgin Mobile（STC の回線を使う MVNO） | ポケットWi-Fi | 29～49SAR |
 
 ## 国際通話
 
 ### IP電話（推奨）
-- **WhatsApp**：完全無料（Wi-Fi/4G使用）
-- **Google Meet**：無料ビデオ通話
-- **Skype, Viber, Telegram**：クレジット購入でお手頃
+- **WhatsApp**：メッセージ・写真・ボイスメモは問題なく使える。音声・ビデオ通話は長く制限されてきた。2026年2月ごろから通じるという報告が増えたが、公式な発表は確認できず、回線や時期で不安定（2026-11-30 時点、情報源により食い違う）
+- **Google Meet、Zoom、Microsoft Teams**：会議アプリは比較的つながりやすい
+- 通話アプリは1つに頼らず、複数用意しておく
 
 ### 国際ローミング・プリペイドカード
 - **国際ローミング**：日本への通話 3～5SAR/分（高額。非推奨）
