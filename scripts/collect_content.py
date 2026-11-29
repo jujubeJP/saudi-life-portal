@@ -696,12 +696,63 @@ def strip_html_tags(text):
 
 CATEGORIES = ["政治", "経済", "社会", "文化", "スポーツ", "その他"]
 
+# ─── メディア記事の除外設定 ─────────────────────────────────────
+NEWS_EXCLUDE_PATH = Path(__file__).parent.parent / "config" / "news_exclude.json"
+
+
+def load_news_exclude():
+    """config/news_exclude.json を読む。無い・壊れている場合は「何も省かない」で続行する。"""
+    empty = {"topics": [], "keywords": [], "urls": []}
+    try:
+        raw = json.loads(NEWS_EXCLUDE_PATH.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return empty
+    except Exception as e:
+        print(f"[WARN] news_exclude.json を読めないため、除外なしで続行する: {e}", file=sys.stderr)
+        return empty
+    out = {}
+    for key in empty:
+        val = raw.get(key, [])
+        out[key] = [str(v).strip() for v in val if str(v).strip()] if isinstance(val, list) else []
+    return out
+
+
+def match_exclude_rule(exclude, url, *titles):
+    """URL・キーワードの除外に当たれば理由の文字列を、当たらなければ None を返す。"""
+    if url and url in exclude.get("urls", []):
+        return "url"
+    joined = " ".join(t for t in titles if t).lower()
+    for kw in exclude.get("keywords", []):
+        if kw.lower() in joined:
+            return f"keyword:{kw}"
+    return None
+
+
 def translate_and_categorize(text):
     """テキストを日本語に翻訳し、カテゴリを判定する（Claude API使用）
     戻り値: (翻訳テキスト, カテゴリ)
     """
+    title, category, _ = translate_categorize_filter(text, None)
+    return title, category
+
+
+def translate_categorize_filter(text, exclude_topics):
+    """翻訳・カテゴリ判定に加えて、除外トピックに当たるかを同じ呼び出しで判定する。
+    戻り値: (翻訳テキスト, カテゴリ, 除外するか)
+    API が使えない・失敗した場合は「除外しない」を返す（記事を黙って落とさない）。
+    """
     if not ANTHROPIC_API_KEY or not text or not text.strip():
-        return text, "その他"
+        return text, "その他", False
+
+    topics_block = ""
+    exclude_field = ""
+    if exclude_topics:
+        topics_list = "\n".join(f"- {t}" for t in exclude_topics)
+        topics_block = (
+            f"\n追加の作業: この見出しが次の「掲載しない話題」のどれかに当たるかを判定してください。"
+            f"はっきり当たる場合だけ true、迷う場合は false。\n{topics_list}\n"
+        )
+        exclude_field = ',\"exclude\":true または false'
 
     is_japanese = bool(re.search(r'[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]', text))
 
@@ -711,7 +762,8 @@ def translate_and_categorize(text):
             prompt = (
                 f"以下のニュース見出しのカテゴリを判定してください。\n"
                 f"カテゴリ: 政治, 経済, 社会, 文化, スポーツ, その他\n"
-                f"JSON形式で出力: {{\"category\":\"カテゴリ名\"}}\n"
+                f"{topics_block}"
+                f"JSON形式で出力: {{\"category\":\"カテゴリ名\"{exclude_field}}}\n"
                 f"JSONのみ出力し、説明は不要です。\n\n{text[:300]}"
             )
         else:
@@ -724,7 +776,8 @@ def translate_and_categorize(text):
                 f"- \"Live Update\"→「最新情報」、\"Breaking\"→「速報」\n"
                 f"- 英語の慣用表現を直訳しない\n"
                 f"- カタカナ語の乱用を避ける\n\n"
-                f"JSON形式で出力: {{\"title\":\"翻訳した見出し\",\"category\":\"カテゴリ名\"}}\n"
+                f"{topics_block}"
+                f"JSON形式で出力: {{\"title\":\"翻訳した見出し\",\"category\":\"カテゴリ名\"{exclude_field}}}\n"
                 f"JSONのみ出力し、説明は不要です。\n\n{text[:300]}"
             )
 
@@ -758,14 +811,15 @@ def translate_and_categorize(text):
                 # カテゴリの正規化
                 if category not in CATEGORIES:
                     category = "その他"
+                excluded = bool(exclude_topics) and parsed.get("exclude") is True
                 if is_japanese:
-                    return text, category
-                return title, category
+                    return text, category, excluded
+                return title, category, excluded
 
-        return text, "その他"
+        return text, "その他", False
     except Exception as e:
         print(f"[WARN] Translate/categorize failed: {e}", file=sys.stderr)
-        return text, "その他"
+        return text, "その他", False
 
 
 def collect_media():
@@ -773,6 +827,7 @@ def collect_media():
     # 言語キー: EN, AR, JP
     lang_keys = ["en", "ar", "jp"]
     results = {k: [] for k in lang_keys}
+    exclude = load_news_exclude()
 
     for i, source in enumerate(MEDIA_SOURCES):
         lang = lang_keys[i] if i < len(lang_keys) else "en"
@@ -813,8 +868,18 @@ def collect_media():
             if not date_str:
                 date_str = datetime.now(AST).strftime("%Y-%m-%dT%H:%M")
 
-            # タイトルを日本語に翻訳＋カテゴリ判定
-            title_ja, category = translate_and_categorize(title)
+            # URL・キーワードで省く記事は、翻訳の前に落とす
+            reason = match_exclude_rule(exclude, link, title)
+            if reason:
+                print(f"[INFO] Excluded ({reason}): {title}")
+                continue
+
+            # タイトルを日本語に翻訳＋カテゴリ判定＋除外トピックの判定
+            title_ja, category, topic_hit = translate_categorize_filter(title, exclude.get("topics"))
+            reason = "topic" if topic_hit else match_exclude_rule(exclude, link, title_ja)
+            if reason:
+                print(f"[INFO] Excluded ({reason}): {title_ja}")
+                continue
 
             results[lang].append({
                 "title": title_ja,
@@ -860,9 +925,20 @@ def main():
     embassy_all = embassy_news if embassy_news else existing.get("news", {}).get("items", [])
 
     # 各言語メディアニュースのマージ（既存と新規、重複排除、各10件）
+    exclude = load_news_exclude()
+
     def merge_media(new_items, existing_items):
         merged = []
         seen = set()
+        # 収集済みの記事にも URL・キーワードの除外を当てる（設定を足した後の掃除）
+        kept = []
+        for item in existing_items:
+            reason = match_exclude_rule(exclude, item.get("url"), item.get("title"))
+            if reason:
+                print(f"[INFO] Removed existing item ({reason}): {item.get('title')}")
+            else:
+                kept.append(item)
+        existing_items = kept
         for item in new_items:
             if item.get("url") and item["url"] not in seen:
                 seen.add(item["url"])
