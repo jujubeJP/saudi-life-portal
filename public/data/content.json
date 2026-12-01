@@ -1,7 +1,7 @@
 {
-  "lastCollected": "2026-12-01T02:23:15.047978+03:00",
+  "lastCollected": "2026-12-01T09:08:39.169330+03:00",
   "security": {
-    "lastUpdated": "2026-12-01T02:23:15.047978+03:00",
+    "lastUpdated": "2026-12-01T09:08:39.169330+03:00",
     "mofa": {
       "title": "危険情報：レベル3 渡航は止めてください（渡航中止勧告）",
       "body": "海外安全ホームページ: 危険・スポット・広域情報",
@@ -32,14 +32,14 @@
     }
   },
   "news": {
-    "lastUpdated": "2026-12-01T02:23:15.047978+03:00",
+    "lastUpdated": "2026-12-01T09:08:39.169330+03:00",
     "items": [
       {
         "title": "ホーシー派の攻撃予告に対する注意喚起",
         "url": "https://www.ksa.emb-japan.go.jp/files/101122799.pdf",
         "date": "2026-11-20",
         "source": "在サウジ日本大使館",
-        "category": "政治",
+        "category": "社会",
         "is_safety": true
       },
       {
@@ -117,13 +117,48 @@
     ]
   },
   "news_en": {
-    "lastUpdated": "2026-12-01T02:23:15.047978+03:00",
+    "lastUpdated": "2026-12-01T09:08:39.169330+03:00",
     "items": [
+      {
+        "title": "イラン情勢 最新情報：イラン、米国の海上封鎖に対抗する新たな措置を近く実施へ",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2JOOUV0ai1LNlVSb0hwNllmNzgyVzZpVU1vbVFsRjk4TUpSYzF0MG5FUUtiY2g1dXhrb3Fma294UEVEN3V4TUlEdkNJVXVzWHZHc0NaeGo5d1d2LW44S2VZWFFaYWdBTHhMSElhd2dGbFk0WEtfMUZaMk5YOXBob0JUdUc2Ymx2SWxpbFI1YklGc1JCM2lkdW81MktpektHVlVNdk1WOGVxci1QdDZWeHlnRGhRNlVM0gG-AUFVX3lxTE1taU1pVWVGS3NmeGJrcWEyalpYUFgwYXdfVjNFNDBQc2VvNkR1NzVEXzFwVlRLWFFiVHBjeXNkb3hYWUpjLUtyaDNxNWs3b0VBSEJfZDdfUnZ3QTdwNVQzTXNvdXJJS29WWUo4NHo2TWRBcHgxY01ZYVFnUklhWEpCSm9rcERZRzZSdlBzQ1hsTnV2amZQZU1ILXhaMC1KMmtyTXhMRlNwNmNtVnRWZHRZRFVjdWExcTEtZGo5cEE?oc=5",
+        "date": "2026-12-01T05:39",
+        "source": "Al Jazeera",
+        "category": "政治"
+      },
+      {
+        "title": "サウジ連合軍、イラン支援のフーシ派がリヤドに巡航ミサイルを発射と発表　紛争激化",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZk5lTmdCa1UtNEVwQUFnSWYtSDB6TC1KZ2lsTkRWal9QZ2NzYXNvRFBNUE9NeVhmRS1nMmYwWlZUTHJNTXo0LTZsNXJaVjVjQXBVQjk4eTc0X1N0YjJXdDFESDJoSTN0NWN5U3U4cTXSAXZBVV95cUxPUk9MX243N1A2alJHQWlvMGsxRHN6THQ2M2JnMjZCeXJfSUFJeWljUldKTnhIbHhjVXJPQjhEdFY4d09JSzVOODJfaGlYWk5wV2VYN0NRenhZa3h5OTVCaF95TTlNYzlhTTVBVnBDUG5IZS1UNzl3?oc=5",
+        "date": "2026-12-01T04:06",
+        "source": "CNBC",
+        "category": "その他"
+      },
+      {
+        "title": "速報：イラク、OPEC脱退の意向を否定 サウジアラビアとの対立",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
+        "date": "2026-11-30T23:06",
+        "source": "Reuters",
+        "category": "経済"
+      },
       {
         "title": "アデサンヤ「誰かに何かを証明する必要を感じない」UFCサウジアラビア大会へ",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXlJQi1EanVUT2dKVC1CY1JyT1JKT3dCaWJlVEVUV2VuSmEzLXJDYXRLOUVIMW1XZ3R5TFlWZWdlVTdMUEFhenhkQlNVVFlsWFdvbG9JV0Z5aW15amtOMFhnbzNjQ19ucHFkNW52WTNjYTV2aTVGYzNiWWRJaUpYWjR6LVQ2dEt6?oc=5",
         "date": "2026-11-30T22:00",
         "source": "Yahoo Sports",
+        "category": "スポーツ"
+      },
+      {
+        "title": "元UFC王者、サウジアラビア大会を控えたアデサンヤの展望を語る",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWHhQM0phdVVJOVpTTFNJSGhPWGZ2amYxRW1LMk1UVk9zMTlIVldscEZqdGd2amFfd2lKZy00LS1YejFqTnVWT1JCU0ltSDdBMk5tQmliTlZSRnk4YjVUOElNeHlFUUtUd3RlMWo5ZWQ0MFc0SzRiU2c5UXRJMDJtZi13Y0xkU0ktUTJB?oc=5",
+        "date": "2026-11-30T21:00",
+        "source": "Yahoo Sports",
+        "category": "スポーツ"
+      },
+      {
+        "title": "アデサンヤ、UFCサウジアラビア主要試合へ「逃げ場はない」",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1VGRDJ5MFUtV3VCbl81UnRHZXk2YWEtRERKYXpFTm9wQUNqcmUxZ1pva3BjcHExTVZyOW9aTkdmLUlzbGZlVG9XSElaWE5wRkhZTGItWUJ3UDluTDd2Y2tjUVRxNlFLam1sLUZOeWpQX0EwdWh4aTFSR1NTU05TeExBeWdTOVNhUTRzQUtTTTlobHhWanFVYW56NkNkbnZjdzlDYmtuZzNtdEhPYXN1S0V6cHdWcVFseWVRZXZ3LTl1RzZX?oc=5",
+        "date": "2026-11-30T19:40",
+        "source": "MMA Junkie",
         "category": "スポーツ"
       },
       {
@@ -134,18 +169,18 @@
         "category": "スポーツ"
       },
       {
-        "title": "速報：イラク、OPEC脱退の意向を否定 サウジアラビアとの対立",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
-        "date": "2026-11-30T17:30",
-        "source": "Reuters",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラビアのエネルギー相、イラクの脱退検討報道を受けOPECの分裂を否定",
+        "title": "サウジアラビアのエネルギー相、イラク脱退検討報道を受けOPECの分裂を否定",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONjBva3dHYlpaX3BWczQwMkRiVzhsLW1PVGh2M2g2djBsUG9zNFhxVU5OYndKejRiMmtjd04yZU5MUDJ2cmRBbk1pajBlZEZDQWtZSWtYMW5BRE1VLUtGaHlsTUdLU3BGN25PSXJubkRzR21DaGZUNzhMNm51TWd3cms2MWZxQdIBiwFBVV95cUxQUnFncFpKTGQ0c3VGSEszV3R2QURPWDlUUHZ5bjZubzRzcFJ2dVFMOWlwM2loSV9zV2h6Z3hOY1BvVHVobmtjVWRSOU1fTzUyUWdaLWlOblZXdTV1REgxbE5hakZUZlRhVzZ6Z1J2VGJuV2F2R3hZMGVsbktzd3hFSkJUVG1kVG94ZFhj?oc=5",
         "date": "2026-11-30T16:50",
         "source": "CNBC",
         "category": "経済"
+      },
+      {
+        "title": "サウジアラビアのイエメン反政府勢力対策を支援、パキスタンが部隊派遣へ",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNW5Kd2pfcGlUdWJNRlNNdU01cS1lSnpCOHNJOEc5NlhBMHV1Mm5vMmJGOHE2cDdrOWJKOVRWVU5BcVViZGx6OUxON1NzYWc0c3VRMGs3cGlvRGNYYUw5ZDBDc1laU05qNnVWRkJIeEZKQW9wZDItWHNWX0ZpejBOcmdMdDgzTEMzaDhfbl9ia0F6Ukl0dG5sNDFwdGQxTTVBYVlBTzlrOVBreVpkZ3dj?oc=5",
+        "date": "2026-11-30T16:06",
+        "source": "Breaking Defense",
+        "category": "政治"
       },
       {
         "title": "イラク、サウジアラビアの対応に反発しOPEC脱退を検討",
@@ -153,47 +188,33 @@
         "date": "2026-11-30T15:30",
         "source": "Crude Oil Prices Today | OilPrice.com",
         "category": "経済"
-      },
-      {
-        "title": "UFCサウジアラビア大会、開催直前に主要試合の中止が報じられる",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNODBVckJhc19idTBXbURUTVlnRThmV2lQdTlQb2FRY2F0NXpfc2ZtSzZLSHNuT2NlQ2ZYZHZaTDBCRUUtYWRPV1Zvb1doMFlFTUNpR2NwMUxwd3lWbnNRTHVqRzFuYmpDeDBvU3JwSnpNdW1KTGoyU3p2UlZoWkZfN2ExR1lNdkNyOXFrd1Uzcw?oc=5",
-        "date": "2026-11-30T13:30",
-        "source": "Yahoo Sports",
-        "category": "スポーツ"
-      },
-      {
-        "title": "サウジアラビア、エネルギーと鉱工業で1360億ドルの契約を発表",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOFJHQ3l4RHFDSnoyYkF4eXFRbllHSWk5anJQLTl4OGRrRkNpVXdId2FVNG9Id3prbWpyWWp1bHNLOWJTbXZ3eXJQUUdPUTJmRkZLbjRBWmRJbkJBckNoYVpKY01wYkd5VEoxV0ZpcG12UGNIcy1jLTZNVTNkQkdXRVYyOWo5U0tYY2NxeXpKOU4ySXNpWjdkQnU3WlhuVDVYaWdTZWQxcWRzcWhhREtXbDdNYmluZmJx?oc=5",
-        "date": "2026-11-30T12:25",
-        "source": "WSJ",
-        "category": "経済"
-      },
-      {
-        "title": "イラン南東部で爆発音",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTFRV0Q4QTNwcHFjVGtvZ0NlSXpDZHpjWkxXeFlNdEYyQmZhWUY2RVotaVFtZnJjUlF3R1RlWXdUeC1ZNy1KYjFYdFpMTHJSNnNYVU9VOHlHTkU1eE5kVWgwWG9HLWVYeVhoSS1vdjhvMndqRkxJYm81R3hmQ0lnN2N2N3ByMTZDQXVIMkZxc3RPR0I3TUQ0VFdQd2YwU0x1MUVJTWNQdVZONGRQdHI1YkVkYlNQWnRLN1pn?oc=5",
-        "date": "2026-11-30T11:43",
-        "source": "Al Jazeera",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビアの野望が脅かされている",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDBkb2J5bzVwYjVKd1BhdDZqVmJNckVpbzM5SGlHVXFHWDV2bk1hX2JBZzZULWcyMDZHYkR1eHlKVlU1TDVTeXlHc25zQ2pySldTdVBlU2JGTHJYVk4xMUc0QVNYdERHY3ZVbzg5UVdXNWJzWUdfQndGc0R3SUN2UUlERm0?oc=5",
-        "date": "2026-11-30T05:01",
-        "source": "Financial Times",
-        "category": "政治"
-      },
-      {
-        "title": "イラン 最新情報（11月29日）",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdk56dnh3NlhYVlZ2UFNaVXEtMmEtOGlVWEN1SDg1UUVGaDg2WDIwcUUtWWhuRzAtbTBidnUzMXlyZDk2Yk1adEFRMDEzeGxQLW9mSmlsUnlCSFJsT2o2VHVHalpFMkZ4NjJDRGJMNUQycTJpeE1HOUQ0b3YtbUVTbklSclY1Zw?oc=5",
-        "date": "2026-11-30T00:17",
-        "source": "Institute for the Study of War",
-        "category": "政治"
       }
     ]
   },
   "news_ar": {
-    "lastUpdated": "2026-12-01T02:23:15.047978+03:00",
+    "lastUpdated": "2026-12-01T09:08:39.169330+03:00",
     "items": [
+      {
+        "title": "サウジアラビア 民間防衛局が南部地域の危険終結を発表",
+        "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxNUzd4X3BkTXBNZlFRdzFpc1o4Q2k3XzFOOW9rZjJGMlBJS2NGX3N4eHJnWnhGREdBUHMyMG93RzVfNDdhR05BZTBZajBzZGdBZGN1RHRtMHVGdlFMWmdSR3pCXzdxbXptZllYUnBlS0dlU01RU0c3VHU3UmlxaGR3aVdFWjNDb3J2VUpULUFicXZkOVFWYkE3b19jZHhNRWVxRFRzSWo0RGQ1al9PbVVhTUwxSHlTMFhKMnhzSzljYjFoNVloWU5QWWFyTmNsanNpdTNaX3gxX2NPd1gwbmNiQmZoY2hTSDAwYjZ3QjJOOTFiQ0VZbEtlMVByV3Z0R3BXeXEtd0RINTZrS3pPaVhkZjNEXzJZRWtjSUx6WWR0TDJhWV9uVTB4SndXUTgxZmZUWVR3ajNPYkpOdEVKMXFHUk5YYnVVbUpVYkZFUTlNYU5CYm5wWEtCYmEzQ1hqMHlsU0oyZC1naXp3dWV2N3Z6WDd5RncwWVpQUEdaRjhRcWl5LXhGcTlVVFo4bDRmT2laVjB6Y1ZIX19Pa0ZOQ0hnWXFxc2JEeGdBTjE3LURWTldkRlc2Q0xSQVhtZHVUWUVlMWZ1ZUs2bEZiLUhBUHFXOGNjS1RQLW5hMGNYdUtnZFNOdWFtOVpfY0JZa0ZzSWI2c2ZNMGNOemVDV25lTFB6akhpdGg4Wi1LOGx0dUpPalpHVEhvcVp2RWpiZFNfV1VweUJQZ0d6bEZ4bnV3Xzh4VktPaXpWMkVzejF3ZUp2ek5vQ0pNVURLeHZ3enZIUlY5cHFZ?oc=5",
+        "date": "2026-12-01T06:03",
+        "source": "Anadolu Ajansı",
+        "category": "社会"
+      },
+      {
+        "title": "サウジアラビアの銀行による民間部門への融資、10月末時点で8870億ドルを超える",
+        "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQcThfSlBMUjZiMS1zMFFsenFON05BX3ZfVGo0OFJidUs1ZmEtU1owQk9tMERpQUFRbmRxT2dDYnQteVNKZUlZX1pVb3NuRzU3Q2ZqV2J5Q01OVm1TdTAzOTd0UlRWZ3dHYlFtdWo0dHZZSHU1YmJTZXBkTkFVOTBKaENpOEU4NV9ISzdJSXRkUXA4SFlERmpvVlp6NGZvbnJSbUtCWC1HbTJlT1ZMTmI0Y1NKLTVVN05CVFhHYlotS09ZUXBEY3RSTjQ2XzdLbDRXRm00NUxkSUtOeW1DVS1HbmtFdllNdUFlRG9SZDZQLTFHR1hvNGRUemZZbEN2WUl0TnRETVkwTHgyNHZPdmMycGh3TkhJT19NcnJoeTlfZmhwOVdXODZQclVLcEdlbHpPZVVlUmMzdlhfM01Gd254dS0zVlJDNXNFaUxEd1o5QjR2WWFHMk9PbDUyaVMtdG5pMmJHMGd6RXZnaXhzVWtFeUFJTjVoeElVRXFnalFvV1ZjemJaRjhOcGRvR0RmaEpMekktaFY5QVp2TXc1T3NuTFhDMEduRHFHX083akFINXM2VExCYWtfdmh1cF9tYzcxQnBxeEFqanpuV2o0OWFCSEhxV19kdkllUzBBXzNzVUtSYWZxcDZFLXBqU2ozS0wxdDhLbEhiS3pCUFZkMnZHbDJ5WTBNWEh3TmRGcDRnem9XU0l2NlEyaVkzME5rb1VDdTFiT0txWHV1SUNwLVJMb3Q1NmRFV2VnWVNxMnZIa3EyUDhWcUpRdEFrOW15TVVHQnZpSlMyZl92bkI2NmfSAeMEQVVfeXFMT2E3VUNJc2JNMTVzNkR5MHdnekNHR2FFbmxGa2Zzam1DZGVtWmkzSUFPUGNzYTV0RmxQOFRDYy1VTWhDN2hvOWxSd0ZES3AzenBpdW0wa3hJMnQtTmdxWm5uWkMtaDY1aFpyTFcxbTU2WHdsbXlkQ2RlRm1KNVQ0YnFHcDNDa3h3WEsxbXVWV1FqSmk5WEp0czFZTFdhcWdpYmE1RWIxYWM4QXltbjE2SnVicnlscXdZa2lPU1V3RXd0Uk9hZkJNbWlZdV9uWE9oZTlYTlVtSGlwcU1IWTN6cUtJbUhkcW8yZXBPWjJ4QUZLOFRrVkRkeHlIVXRqN016U3JlTDd3eUxPUFZuNXZ3bHpyUV9BV1B0RGlKNTdPdnVsdUlNMWdMako5RVI0ZVpwSmJhSklHeEpGTzFOdmZ5bG9OMzgtN2prYXRhbjUxcnZOdjU1cXVDT1VpVGRNbnY5MmlObV9GYXZQMVRuTUFfaWxaTUtndTNGQ0syRVBaNnRLa2Exd0Eza19HWU96NzgxT0wzVjRrMmpVenZhTzBRenFBdVZNSkpld1ZWUEg4c3VDVUhzajZDRXM0YTdvV1owUUJJbE1GamdlWkNwc2U2Z2NyU0NaUzJ4bFJsNzBES3ZGY0ZpTEFpWXNSbHItb2dPSVVxRkpKREhxdE5OWDZsZ3NIRkhPeWVjalEycnk5V1ZXM3MyVWNHTjFidll4UDVyN3BZUWY2T1hKWHd6LXItbERpMTNIX19VbU5qUW5TNWlJWTFIT0EyVF94QkJSendUb0RaUmtfT2prVnk0Q2IyMXVPdVE?oc=5",
+        "date": "2026-12-01T05:04",
+        "source": "العربية",
+        "category": "経済"
+      },
+      {
+        "title": "イエメン 連合軍がリヤドと東部地域に向かうミサイル2発と無人機6機を破壊 フーシ派への空爆を強化",
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOVDdzLXdHc1pHTk5nWElhTW9EXzJZZW05MDZnRkFERmZBaE5qdW03aTBnQ3NNaF8yci0yek0ycE84c29JNlV4Qzhza1I1TUMyYkpnMlJZT1oxYzdCeGVuZTdJZnFTaWtKaDlHYTc0VEVOMjdsenllMEU3U2R3b0JqUGFMaTB6SDN4Vks5NTk4QmNYUVBtMnZGZ1QweXlxbnI2Zk5lZEFnTWZ3dzFaaDRWWmxYcGRGYWpXNWFKZW9VaDFuUmJrUWZJYng0c0ZxbGVVSU9NZ3RkOGZteUxVR3VVUDZ0SHpzcEctSHY4RWE2ckRTRnl5ZmVqMGFWc0F5c2lkcUYyaVY4UFJDUWg1VGE0RjNpRF9BczhDZkNmMXVCbTdtcml1WU93LUdNZ183YjZyRVZv?oc=5",
+        "date": "2026-12-01T05:01",
+        "source": "الجزيرة نت",
+        "category": "社会"
+      },
       {
         "title": "サウジアラビア・イギリス議員連盟が合同会議を開催",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5XYmZjclFoZVJ6TG1oZ3B1bjY1eVE3Wk5pelRJVXBRQW9VWXNrbHhsTmlzYmJvUUhWSWJDb0NJTWNOZzdQbm1j?oc=5",
@@ -202,10 +223,10 @@
         "category": "政治"
       },
       {
-        "title": "イエメン情勢 サウジアラビア南部への警戒強まる 有志国連合がフーシ派への空爆を強化",
-        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOVDdzLXdHc1pHTk5nWElhTW9EXzJZZW05MDZnRkFERmZBaE5qdW03aTBnQ3NNaF8yci0yek0ycE84c29JNlV4Qzhza1I1TUMyYkpnMlJZT1oxYzdCeGVuZTdJZnFTaWtKaDlHYTc0VEVOMjdsenllMEU3U2R3b0JqUGFMaTB6SDN4Vks5NTk4QmNYUVBtMnZGZ1QweXlxbnI2Zk5lZEFnTWZ3dzFaaDRWWmxYcGRGYWpXNWFKZW9VaDFuUmJrUWZJYng0c0ZxbGVVSU9NZ3RkOGZteUxVR3VVUDZ0SHpzcEctSHY4RWE2ckRTRnl5ZmVqMGFWc0F5c2lkcUYyaVY4UFJDUWg1VGE0RjNpRF9BczhDZkNmMXVCbTdtcml1WU93LUdNZ183YjZyRVZv?oc=5",
-        "date": "2026-11-30T21:48",
-        "source": "الجزيرة نت",
+        "title": "サウジアラビア出身の世界保健機関事務局長候補「組織の優先順位の見直しと機能強化に取り組む」",
+        "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxPQVV0cmhOeTJLY3pkRjFNbThmQ3NNbnY3MktJMVp5YXlZUVFEekdCeTI0UTdKTmxvTGRFTnhhSGRzaDVxMFpDSWdOdnZTOTJuMFBOSmdPcWM0QUtxT0pqSGl4N2VZMHpGLUM3MXU3eVdZTmtoU1VNUTdKaHZ3Nk5hMTBfNU1qQ1NaZXNJQ0hzbW9ncVBUb3NYR1JET0ZWM1hSNXlGY3FUTG40cmxoclFualZRNW1FM1pQdi1ORmQ1MHZqRGNRWVNJV3JUQmRxMWcxTHFGZGFKR19WS3J1VzZUd0xTRGtzUGNGZ2lRdUVoeldfZjF0UUV5NXpESEJxNjBBYWNDOXhOa2V1MGdidXUxZFZxdC1KNGlPN2ZqUkM5Qm5aUGlITHQxZzdTRjJwZjRHYVhrN1ZGV24wQ3BJVXE3RWE1ZlZGOHdXbHZyV3RGR1d4WGtrYlJ0R2RnX1NqMWxtamRCeE5TYVoxczFpV0FzMEhhY3VSS3VudFRjMFQ4QWt3VDZqSm43QU1LODBZWjNjRHJFWVpBLWNRTllPWDZEQnh2SWJCZnlaV3FjRWxmUHVVY3JGOGFwdDNvQS0yaXFLV2ZKUXdVVGg4ajJoTXdsWm9aYzlXXzNwOENiR2x2UGlaTEIxczgzYzlYNmhCNU9EU3FlYnhOYldVV2pJS2FZVDdLYkVjRk9TXzRBZGVFdTdFd2d4TGplX2ljSkpjS05iNE8xRFgwYkxDSGN0RXREZ1V2TWFCUW9oU3phbmUwN3pKZVBTOEhoM2t2dVoxeS1OeWphU19NdzJzcHZiWExjbzZLSUl4clFMamQzYlNiSUZmQzEzX1VjMXk1Ml9vVGZyZUVwLXNHc2dKdWNtYU1HaVFpdTNFQXdWTmpzSThoWVBQOVVNSlp2cA?oc=5",
+        "date": "2026-11-30T21:11",
+        "source": "الشرق الأوسط",
         "category": "政治"
       },
       {
@@ -223,52 +244,38 @@
         "category": "経済"
       },
       {
-        "title": "イラク、サウジアラビアとの対立を否定し、OPEC公約への継続的な取り組みを表明",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fUDhxOW4yZ09UOTJXcmNqdlFUalRpTXBZcWI4b292WjRQdXVPc0lxZV9Jb1UtQlZONXZmTU95R3VHb3FpYXBV?oc=5",
-        "date": "2026-11-30T16:53",
-        "source": "صحيفة سبق الإلكترونية",
+        "title": "サウジアラビアのエネルギー相「OPECは分裂しない」",
+        "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQTHM2eWV2cW4yZXhPNGNiWGpFakJVaHpWa1dBck90c0otZ0YzTDRvbURiN0RRcFpxUEtwLWpsNXZmOVlMRzFlQWF0ZWJWWDhuUjVMdTlUNlFCZWFSYUdqMUN4MklMUVVJT2NGLVo0a1JQb0NRYlFsRzhYNmpKTXhTN0QwS1ZoRUNpRTlxT1FyOHVTZzRtVnI2VW1xdFhJZUFuUjV5WWVwRmxGRm16XzM4aW9CUHlUVDAtSU5LTHZWbG1ycHFHQklhdlVyOVRNMzR1TzkwaHI1bnVwWGZhTHZXdDBXQlRHal91SEYxTWtTVjBNdnUwanpaOUhaSlhwZ0swZlVBcHptM2JCY3MtUXFLRjdoOVJiN2IyclhRcGJHU0FSZFg2dkt2VVdHYVBSWHF0dmgwRlFpZjcwUQ?oc=5",
+        "date": "2026-11-30T17:30",
+        "source": "الشرق بلومبرغ",
         "category": "経済"
       },
       {
-        "title": "サウジアラビア・エネルギー企業CEO、2030年までに資産規模1兆リアルを目指す",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PVkRyV1lXcHloOVdlNlM3RzJQTExQdDBsSGZZVElJWTQwNmU4ZUdnUDdtMTNhSU9Id2NUYkJxamlqM1hMVEE?oc=5",
-        "date": "2026-11-30T11:50",
-        "source": "وكالة الأنباء السعودية",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラムコのCEO、国産化と輸出戦略で国内人材育成の取り組みをアピール",
-        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBfTW4tcHdlZ2JPNW5uOFUtVVZlT2EtSFBVMjZXcV9JaHkyU0xNQlU3QV93MHN2anJkdk9zLUZCQ0M?oc=5",
-        "date": "2026-11-30T11:24",
-        "source": "وكالة الأنباء السعودية",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラビア、「ビジョン2030」で新たな億万長者層を輩出",
-        "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPbWI3V2trdVhSajJ2Q3llNm1wM0dibXlXYnM3Q1d4RGlNOFZNazdFaVFMRDdEem9wR0JodGRfQ3M2RTJnam9NVDlObzkzS3I2MmczMEJiUDJjTWNoTnVqNnRPblg5UmxHejNkbFZvdEQyMjFnRGxjdTBLaV9NTnhhV2llM0xVTE4yQW9wLTVqVzlwcnFBYTdpbTJjTWJqeVZ5S2l4a3BYOXozNWVWRFpxMW04UUNXN2dybHIweEFraVk2UVdKM3hXN1dTMHF0QlVieG9ielRjMGZsaTk3RTNTeng1WnRVX3RjLVk4Q28zWUxzX1d4eFJZRkE3OUNwZ3RneklPeW5VMEN3X2FINl9GYUdXQVNJVXYtXzZJTmZES191Sy1qdEJ6WklaWDRBVFRoS18wczVjMWVrcFdsX0hkN0ROa2VKdHBmcnItTTNabHlfM21sUkstQUxxUU5HdEF4WnY5azRtLV9BT2ZaUlA3Vi03eVBIXzJMYVBqbnBJdXRKVWhPUjNpN1Jpbmk2bDVuOGhzUkJSV3lRVzVCUnZyd9IBpgNBVV95cUxPNzczdG5WQjJtZENZRmkyX1pLMFBtci11cGtZVm5GQ1VSSFBJajB6TGJQbW81dGJzdW5rQnJfUUoycDdpV2dQaEllYjJrVVJiV0NWMm9rdE1wWXk1Vm0yei05TjRMUEswMkJIN21LWUI5Q3F5elQ1em9SZlYydVRaQ1dveGM4UVBkOTRaQ3FWYzVrVUVzMDlBRGxmYWVhS0RNQUFFN3NwZmhReFFTRURfVGFVWTFBR3BPQmEzaGVtQ19oTWdZLUdBQXlrRlJyMGhvRU4yVDlKdTZVSjJaQTNReU11T1VTM1RmMFRJeXBJSHpvT04tV3YtdUVYeFFKRlVzMGszaG82X3hLOXBvd1FuX0JvdERDQzNXYTRzeE5VYUgxT0E0SjlfSEx3OWJzUHBBd1dXYk1PYWpjaXRyc2t2X0pPOHd2Z243MU9STldKaVBoMFRKbzdGSWxoVGc5VGpMdnpCSzV6dkVsWGtPMmgyblhiWVZCQmpva1BfZ0ZfX2Vkc3R1S0k0N21IdGxXeTZXMHBLay13clBiNlo2ckpHVFQ2S3pzZw?oc=5",
-        "date": "2026-11-30T08:44",
-        "source": "العربية",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラビア・イギリス友好議員連盟が英国議会の同等組織と会談",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sRXBtVVpRdEtvVUJSS1Ztb2l5cUZUaVpZckIyU1dkVUgtRzljcDdkQnBkS1c4a3RoVUNMMDFURUZtbDJqNTJVVFByWW5aU1lxa3fSAVRBVV95cUxPRDRTUWlzX3hkNVpHa3JrSDhJLWdFWTdZX1VpeDNrOFNlVGZ5WDljUUJTVHF1a2lxWDNNeXUwNzF3LXlsRjZWSWZHVlE2V1pLWlpNS18?oc=5",
-        "date": "2026-11-29T22:02",
-        "source": "عكاظ",
+        "title": "サウジアラビアとの対立報道を受け、イラクがOPEC脱退を検討",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1JGcy0zcVpCamw5YlhfbHJzczY5ODVGeFNZcC1QT3Q2RjU2NmFkUXhncEJ6aHFwcGhCYmk5YlM3cVZfZ2UzY094QTZzNjNXVUVfcmhpX1dHd0RrdVVRQWJ0LVBQZDFYaWV1SlQwcDYtVk9CbVRFWjJBUTItWTFHSG1CeEdfYnZMeUdXWHhMSnVZa0o1RkZMYk1tclpENlo3T0pranZQOW5mTGlyMWxXRmcwUkVsUUdaRE1nNQ?oc=5",
+        "date": "2026-11-30T17:23",
+        "source": "CNN Arabic",
         "category": "政治"
       },
       {
-        "title": "サウジアラビア・アーチェリーがブルーアロー選手権で優勝",
-        "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPVDdzZkJVRFlNcEQ0eWNhbmljWDZfVG9ROFJhWGwzamNudFBrNktHMnhzT0NhRXhFMW11QV8xUHBILU9LWFF3U1JjWmkyQ29qaXJPaXdPLXp5ZktqRExNRTUxMG0waFRXUnlnWFctWWVjbGptX21YeFRnRkYxNUZDVkhYZjg2TTN5TUQ1RGpJamRsVk5DUTg3S2I0Q3c1NFdrT0FmMk1RVk1hWDl5MWc4c29xVTVXcjBTMGlJMUZnRFl3ZGxkZktGSXJiajd5dV9zTXhYZmEyaEJSMEdSZ2d2OHJuMVZSN2czcmp2T2F2bWdpTjdicGZKU18zZF9KUDdhWk9uUUk5dldWT3g0bi1LcU1xZm00aGxzVUM1NFBwMDg1enF6RldCU0FndlFRZG1tYkc1ODFmX2NpSGR4S3BKWUxiRGN3blRoV1RPVXNTeHNoa2MtQXhpaFZhQW14WGE0WHpMZ2RzSTBOckNxcnBaWGpqd1B0cXFpZ1hYRjBXakNOZFd4RmZYRk00cmhaNV9fSEZ1eHFsUjFMRXhWNjZEOVNJS0R0eUNHM0FSU0NfTWhMb3MxZlBySUxJREZ5Rk91ZXlNVkdZYlFNOTJLQmZLSEhObkxEeHpvWklRMFRaR2NJc2EwcmRPUlhnOA?oc=5",
-        "date": "2026-11-29T21:43",
-        "source": "الشرق الأوسط",
-        "category": "スポーツ"
+        "title": "イラク、サウジアラビアとの対立を否定し、OPEC公約への姿勢を改めて強調",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fUDhxOW4yZ09UOTJXcmNqdlFUalRpTXBZcWI4b292WjRQdXVPc0lxZV9Jb1UtQlZONXZmTU95R3VHb3FpYXBV?oc=5",
+        "date": "2026-11-30T16:53",
+        "source": "صحيفة سبق الإلكترونية",
+        "category": "政治"
       }
     ]
   },
   "news_jp": {
-    "lastUpdated": "2026-12-01T02:23:15.047978+03:00",
+    "lastUpdated": "2026-12-01T09:08:39.169330+03:00",
     "items": [
+      {
+        "title": "サウジアラビアのプロテインバー市場が2033年に597万米ドルへ拡大、健康食品ビジネスに新たな成長機会",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yRExFNVF1SEhNZTdNaU5tcTBJTlNnWkoyeklWWHFSaTlYVllFRUdpcjAzT0VCaW9oWGRhTHVLbENkRF9CdUpKaV9tbEpOT3Vtcmg0RkVpWm5hLWFZWldxdU1WR2toaWdj?oc=5",
+        "date": "2026-12-01T02:09",
+        "source": "ニコニコニュース",
+        "category": "経済"
+      },
       {
         "title": "サウジ主導の連合軍が親イラン武装組織「フーシ派」の施設を空爆 “ミサイルやドローン攻撃を支える施設“を狙った軍事作戦を実施 イエメン",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVdFhEeEpjSDJVOGpHMjhtRjlocERKb2xleFp2ZHJJQ0J2UjZIbktEajFkMEJZX19RM2s4R3BlajRfaXVBdldraFk3eEF0MFJKWlh0WTNURElGUC0xaDBBeWJxUWJDdTRoV3QyUXdB?oc=5",
@@ -305,6 +312,13 @@
         "category": "政治"
       },
       {
+        "title": "メッカ協定後 パキスタンがサウジに初の部隊派遣（ABEMA TIMES）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QQUhZa0RDdGZCNGNpeUxablhXODFfLVRaempfcS15bUN6QWlpajdSaUIwVTVjcE5LX3NzSm9Uc0pkaFd6OXZZUXJPQ2xnYlVNVTNvNEtDa05LNmFQSjczdFE0aDFITzQ2V2YyZXJKYm93TGczaHNNYkNrQW9NMjg?oc=5",
+        "date": "2026-11-30T00:12",
+        "source": "Yahoo!ニュース",
+        "category": "政治"
+      },
+      {
         "title": "「終了2秒前に失点」韓国、サウジに逆転負け…日本はバスケットW杯本大会行き確定",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xTTlhRGFZMTV6ajA2eWdBUzN3TERsR054T0hpczBoTGhOWnFlQVFvQkxFX2xTNzNlZzFRZHJEeWhzRFBXQnBpN09LOU40WnBhdnR0dg?oc=5",
         "date": "2026-11-29T23:20",
@@ -319,24 +333,10 @@
         "category": "政治"
       },
       {
-        "title": "パキスタン サウジアラビアに陸軍部隊派遣へ",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqeEdkLTNJS1BYdWtyNWI5d2pwSFI2emtnenROVnRueUNTc1A4VzJpNmtYS2s3Y2M1REtESWZSZHI1b2FoaENQU2IyRWlLbEttcVRvTXpZTlBpak9aUm5J?oc=5",
-        "date": "2026-11-29T20:09",
-        "source": "NHKニュース",
-        "category": "政治"
-      },
-      {
-        "title": "パキスタン、地域の安全保障懸念の高まりを背景にサウジアラビアに部隊を派遣",
-        "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPdUU4Vk9BM1BselpJZm1idHlhNGtEbWhJMllwMXV3ckk0OXU3MjBPZXdCMnFrSzFGbDlKcUJ1cWt6aV80dHNwbmdaRkxkX3l0OUVTeG1rcXBrODJ2a01Jc2xxMV94VlJwOFEzUFF2cEpsNFYwaTVhd29hcU1vNUx1M1JpN0dDdjl5WDhjOXBkY1RBUUNZMTJraEhPNEkzYXdQT0x3d0ZvakRHeVdXNGtxRkFOSmIzV19IUnBaSDZCUDdEQzRfcFk3YVE2OEduanYtazdZbmIwa0tvVGdYcG50UWJBQWdfYjdoUTVqcFpEcVVLejd0X0wyMFNWdVMyRF85SE9tazNuWjNoTHR0WHd5VGQyb09md0cwcXpTMzdlekI5UEtoRElKTzIzdTdGUlhSUXdEWXJyMm1RVmlWTm9NN3AyUWtXY082eHM3N2stZTh2TzdTUmJFRXJ0YW1fbTd6NHItTmkwYV9Wek5Rem9KWWdxZXJ2akpCYnVqeS1XRl9peGQ4ekxHVko3X2hoMnl5aXkwQjVUbTZyQ0RsdUN6Q3JyR2VXZmdrbHpYQUR3bUtnYTFyNllWZnpfeUt1SlF4ejczY0x2OERoUm9QZFdPWGM1eUJYajlrTG10aWtzTEROeEV0UENNZ21YNzBMMERPOFFhemxJaG4zNUdC?oc=5",
-        "date": "2026-11-29T16:56",
-        "source": "アラブニュース",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア、リヤドやエネルギー施設を狙ったフーシ派のミサイルを迎撃",
-        "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQLUNYSE45U0ZvRVBuNWc3amctZm5NRE5tSG1JQWVKTFpWTjNGcjlPSjlVTWJYMmkyZ2VubXB0NlN5VDJ3YlpIaVJKVVZwU1BrSjNMa3JMR3VOVjVFcHNfdXBrNmY2Nk9rQlBGc3YtVlZ4WnNnWWROamg0UVhLX21rdFdiYkpybm5MaGtkY1F4bDFXMEptaE10VzBuUXZTRlhobWVwWXlWLVV2R3RFdzNSVzNoTmU3WTJ1YUdPNmJvVDlOVEhxLTd5V3E3bGJYX05waWlUUGtacGkwQmM4N19Od1haZHVTV2lxMHVPN1JNM3FQUzBPWEg1T1U3NW95X3BoeW5FQlk3TUEzRGxHdEZyUGFTbXgxMEhPQlhXdnNJc0o0UEx3S055TUJwcElCMkJlVXVlRnk1RUgtdHBiWHByM2VHZmV2TkxmM2dGVk81aUdZWFg5dVVySWNkQVFISndjR0FIdjBaSVhMSUNFbWxxX3hWTmdaV0dWa1drbzAtYkV1ZG1tUXQ5dmZqNTI3RTVJMk42SXNUdi1MSjVZaEtZb3dZVlUzZ1dxQXVTdENIYko0NW0xTUU0UTMtNHZJZkhsQmxtU184V1ptWWgyZE1vTnlnV21SVWsyUEZ4MjNmbTFMNjltX2VoaWZVcE84MHR2?oc=5",
-        "date": "2026-11-29T15:00",
-        "source": "アラブニュース",
+        "title": "パキスタンがサウジに部隊派遣へ、親イラン武装組織に対抗か",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RaWRFZUEzWHFsVVBiRmNoT3drQXZ2ZmFxeEV2Mm8tTkNjaW8zVEI3SUpuWThrTjNjTjJ6LUFPWGxPWU53cVFEY2Nxa2dIZHZEcGFfQ21ycng5UGFqLTNLbldJVHlVLTJnWDVjWDNn?oc=5",
+        "date": "2026-11-29T21:17",
+        "source": "au Webポータル",
         "category": "政治"
       }
     ]
