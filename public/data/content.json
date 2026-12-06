@@ -1,7 +1,7 @@
 {
-  "lastCollected": "2026-12-06T01:29:47.108090+03:00",
+  "lastCollected": "2026-12-06T21:42:59.609100+03:00",
   "security": {
-    "lastUpdated": "2026-12-06T01:29:47.108090+03:00",
+    "lastUpdated": "2026-12-06T21:42:59.609100+03:00",
     "mofa": {
       "title": "危険情報：レベル3 渡航は止めてください（渡航中止勧告）",
       "body": "海外安全ホームページ: 危険・スポット・広域情報",
@@ -32,14 +32,14 @@
     }
   },
   "news": {
-    "lastUpdated": "2026-12-06T01:29:47.108090+03:00",
+    "lastUpdated": "2026-12-06T21:42:59.609100+03:00",
     "items": [
       {
         "title": "ホーシー派の攻撃予告に対する注意喚起",
         "url": "https://www.ksa.emb-japan.go.jp/files/101122799.pdf",
         "date": "2026-11-20",
         "source": "在サウジ日本大使館",
-        "category": "社会",
+        "category": "政治",
         "is_safety": true
       },
       {
@@ -117,8 +117,43 @@
     ]
   },
   "news_en": {
-    "lastUpdated": "2026-12-06T01:29:47.108090+03:00",
+    "lastUpdated": "2026-12-06T21:42:59.609100+03:00",
     "items": [
+      {
+        "title": "サウジアラビアの首都の高層ビルがイエメンの反政府勢力フーシ派の攻撃を受ける",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkFfaXdSbmhlZHgtMERhSUhTZzJleFNSa0dlR1VteV96NEdfOGljNzJkdlUxZEZCTko0eW9rWUg4a1BOdm5OcW9wajdKRGJNaFBBLWYzaG9KX0RvZ3BJNlhrMzNULW5TU1gtbTROVnM3cWNld1RCRUJSS1U5OTRLbW9haV9Kemh3WW1j?oc=5",
+        "date": "2026-12-06T16:10",
+        "source": "WCVB",
+        "category": "その他"
+      },
+      {
+        "title": "ローマン・コピロフがUFC・サウジアラビア大会での勝利後に声明",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFBqeURxbmwwZE53Uzd2WU5tZnR5Zk1uTUxKajVueVY5T1ViOGYxWlpnaUtIeFVmd2ZIWkxmcGZBdTU3QXNmNFEtRVRqd213X25RWWJHcW55dmxsQW5STGhlQ1ZOOVNSWWRJME0wY2VyLWZGb1dSOW9zeklZcnJwVUZwVno1SkR3QTFzZnRMVWc?oc=5",
+        "date": "2026-12-06T13:51",
+        "source": "Yahoo Sports",
+        "category": "スポーツ"
+      },
+      {
+        "title": "イランの隠された第4戦線、サウジアラビア周辺で懸念の声",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeTA0YmU1bkdSdWpuTnNXQzVhYkY3T0F1Z0Z3bTVPTFM5NF9lTGxUR05oUnRKY0xSVWRPSkZIM0pSeXZkRFh3Y3NKM0xRRmxjdV9zTnIyaFQ0NWVidWtiNW9abGdaeDFDdklOaVRzeGVnY2FpXy1zSU1PNWlIYl9hTFE3UXNxdEdZVUd4SjJDeXZ6ZUxYTUE?oc=5",
+        "date": "2026-12-06T10:00",
+        "source": "Newsweek",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア、インドネシアとの経済連携で3兆ドル規模の経済圏構想を検討",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00ZGN2VUphVTdHN1FKLUdjZ2tvbFp1QlZxTURfcWc3LWdVVUhPQkJUd1hzTWJEZEloNFVMbG5IVU80MmFQQThzLXg2NV9xRVFnOUg2cFBwTkhhRHB0T1VJeWk2OXQzSjd4WWVxYg?oc=5",
+        "date": "2026-12-06T08:45",
+        "source": "The Jerusalem Post",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビア、世界初の紫色の金貨を発行へ",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcDZCQUtoTmtyZWkzOXkxQkt0MXc0QjJYaVhoZHY3emNNUUdHZzNtakdpLXN6ejB3TGVFZmhSQlFPQWJQYU5DdktrSlJNanhIbGFmOHJDUzlaeUtUMVFQNjBGVm93bVR5NThpWGlsM3I5ODk1RlpyeHRoU2lxa2ctNDI4SF92Zw?oc=5",
+        "date": "2026-12-06T03:46",
+        "source": "GreekReporter.com",
+        "category": "経済"
+      },
       {
         "title": "UFC サウジアラビア大会 主要な試合結果",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YM3dKS0tnUjdWamFrQ05CS3o0dWFqcTI5a196MmFhdTVQcEs1eWlxMWVkOUVVYzI5REF6bkV6MmptdVVtSGIxeGxRRkt3VmZvS1R4eUFERVJRalc5bXpRaWo4bC1wZ3dCMnRyWV9QSTJ0SEJ6RGg5UA?oc=5",
@@ -134,6 +169,13 @@
         "category": "スポーツ"
       },
       {
+        "title": "リック・フレアー、サウジアラビアでのレスレマニア開催に反対「実現すればアメリカ市場を失う」",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNN0kzYnRRd0RJLXhGLXpqQ0RieDhvSWtHNUZGMUJKandVZ21VRWVxRi1MT3doN3p4QnNUXzdLdWgtdmVmN1liRHVQb21ldlRHbV9hcGE1WXA0eVd0RW5qZzFMbUM3ekQ5QjRoNzFQWDVOM3JYbDZxQTlQQWlWVDI5NWpIZE83Y0QydzNzYk15TzBuMnlCcXVMQldsLU4zdmluMzlnbGRHOUdSdUZ1MWwyNDNUajN2MDF6ekVnZFNnVmYtaUhpMFdOLXBsT1lHclAwaGx6djZUWHN4aW1sTl9UNVExX19QNEJFMkFodkdxcw?oc=5",
+        "date": "2026-12-05T20:17",
+        "source": "Fightful",
+        "category": "スポーツ"
+      },
+      {
         "title": "UFC サウジアラビア大会 イアン・マチャド・ガリ対ヤロスラフ・アモソフ 最新情報",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX3FtSzlaR1ZNVHYzWDNfVXZnQ2RNY2pPSzNXNFktZlU4a1hFMGJkdFBaTlMwblh0dVc1bWFETkpjb1RKbkI3bXBZOHI5Sjd0Y0N0dUQybmF2X2k4bzA0STgycXdCTjJjdjZZMGxuOFBoT2R4YWZmdXc4MXZRODFvR0lONWlGQQ?oc=5",
         "date": "2026-12-05T20:17",
@@ -146,129 +188,101 @@
         "date": "2026-12-05T18:58",
         "source": "Al Jazeera",
         "category": "政治"
-      },
-      {
-        "title": "ウラン・サティバルディエフ オクタゴンインタビュー｜UFC サウジアラビア大会",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDZ1U5MU01RGRmOGVncTJ6VFNpT3R0cGtOczZxcFctbTdCUXFOVXlUVG1ZQnBWRE9QcWllNFh6dm8tQlllb2hZ?oc=5",
-        "date": "2026-12-05T18:10",
-        "source": "UFC.com",
-        "category": "スポーツ"
-      },
-      {
-        "title": "UFC サウジアラビア大会 速報結果",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeXRFT1dLY1VWRExEb1V6YXJKRDdiRDdqdTYycWJKZkFNbThlajhYeUNvRVowbDF5b2Y3RHAxWXcwQ1psa2E5alYxdGZ5SEI2bWdiVkZFcEFhR0JHVHNna04zX0wwUjRhOFkycUlRMmJSZnllNjRndjJDa25nNnhES0xn?oc=5",
-        "date": "2026-12-05T18:07",
-        "source": "UFC.com",
-        "category": "スポーツ"
-      },
-      {
-        "title": "UFCサウジアラビア大会 エルベス・ブレナー オクタゴン・インタビュー",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zMmJ2RERDZzkwVWptRTgxTVA4Y0lpa3ZnM1h3SnFCZWlSdDdGOWZlU3VfVXl0TnRDcWdYQ2tINVpXMUZ5bGdv?oc=5",
-        "date": "2026-12-05T17:33",
-        "source": "UFC.com",
-        "category": "スポーツ"
-      },
-      {
-        "title": "サウジアラビア、フーシ派による港湾施設への攻撃を非難",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlJXTGVNWkpUOWtUU0NBMG55aGFkQXNLeXpVVVpoLWZldDd4MGVpTmxqQUF1UEVuMmMtdGtveHJPNDdrN2FDa3BwYzUyUTVpVjdMUG9Oa0hYcVVYXzZkMExrZVlZa2w1UE13M0s5UDRUdGdDY1JfRVg1Z3dBaXc0cld2cXlnanR4ZFZGNUxqUFZraHNyeUVIRzJPQTF2Qnl6U3dUZjlVbG5vbllxR1E?oc=5",
-        "date": "2026-12-05T16:27",
-        "source": "AP News",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア民間防衛、フーシ派の攻撃受けリヤド地域の警報解除",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNU5ENjlfMlVqc2d6bEJDUTBpMDc0bzNGWHdyU2ZQd1d2M1lNSDdhbjhaRFpmTXlFOFdfOUdZZ28tUnljZTBnVDY4TXJUT1VhV3BTT1Y2N2JhSXQ5aXV1dVk5N3hyTkFuZXlJd3pZVXU2VFVQUVNUaXBRRTRiX0F2N2dWazN1bGJtMGJSYmo3T0ExZ0l4NDdTd0FTR09MQVE5Y2drTmQwVl8tTzJSZUZjRDYtN0c0RklKbng0ZDQwNFFsZnpOWVBQMGl5Q2xCRmtDS1E4?oc=5",
-        "date": "2026-12-04T22:35",
-        "source": "The Times of Israel",
-        "category": "社会"
-      },
-      {
-        "title": "ダービー・カウンティ買収：サウジアラビアの実業家が買収計画を検討",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGN2t3cW1BbXpjU3dmaHhMWTNuOG9NWTRTcWF6ZHVyQXFoOEQyYWh0WDRJbjdxYk5wVDhIX1g1aHVUZS03NjFmOERKV2JId3gyUU1vNHBieDgwQWlxNi1keUppdU5zYWli?oc=5",
-        "date": "2026-12-04T21:58",
-        "source": "BBC",
-        "category": "スポーツ"
       }
     ]
   },
   "news_ar": {
-    "lastUpdated": "2026-12-06T01:29:47.108090+03:00",
+    "lastUpdated": "2026-12-06T21:42:59.609100+03:00",
     "items": [
+      {
+        "title": "サルマン国王救援センター、ガザ地区で2万5000食の温かい食事配布を継続",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5IemdGSVpTUndmUm1zTy15RE9sY0c1Y29pNUhGYW14X0ljQzc1ZUZpRXlrRXZ4Qk9YMUVSUzlDdG51MGZBc1E?oc=5",
+        "date": "2026-12-06T18:04",
+        "source": "وكالة الأنباء السعودية",
+        "category": "社会"
+      },
+      {
+        "title": "サウジアラビアの首都リヤドの建物がミサイル攻撃を受ける",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3RUeTNvU1FaTXI2eG1TR08xcnV0WXkzYVowbF9ZNlBZclVNZExxZ1RkVEM3Zk5EME01SV9wRTVSOG1vaUs1eFQ1dGlaNXhKTnFZY3FRd1pkb0FWZUptOWVKN3Zqdy1HOU1DM1NoYkViSE5QMWgtZGF0bEZ3WGQtMjNMQmJlUzNqLWhYVnp0Mzl0M3NJMG5KYUlJSU9mYWhScmptdDJ5S0xIVGZLR3BmeklkWHJVSWdMVE92VGVB?oc=5",
+        "date": "2026-12-06T16:27",
+        "source": "CNN Arabic",
+        "category": "社会"
+      },
+      {
+        "title": "イエメン　フーシ派がサウジアラビアの高層ビルを攻撃対象に宣言　サヌア・アルバイダ・タイズへの空爆継続",
+        "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPRjFrTTkwaWN2cEZVTmRkQmp5eXhSaklUUC1RWGpsYXNDVFlNMVhQMW1kM25XQlFlMXF4Q1ZvdTM2MUx6bjl0Y1lXbllGY0RDX0k2djRyZDRFMXBXbXBjVTh2cHlrT1d4QkdFY2hQTkhHaDB4ckhOb2Y2U0xNS2plZm5Nc0h3RjV0ekRrOEpRRFdSWHdZajBkWlo0ck1CRkd0WHo4bjd3Z1FueDVBMWNoNmpZNUhUSjFvZS1YN3BhSmE0bHpHNUtWWXBxSy1WX0p3M3MyeVJjaWw1RXJMc0dMRmJ0QTV5WU1tUHFvOEdTZUphdC1lUURnSkxpNXZnWk1EU2MzX0Y1LUlSdzNZSGZQQnNGcEVkVEUzTXNXR2tOa2RGMFF5RGhPdzU4VEdnbjlnMWRrY0pPbDhHczVocjdOTXQ4LXpXY1BtRlRSQmZJbnFEQkliY1E?oc=5",
+        "date": "2026-12-06T16:10",
+        "source": "الجزيرة نت",
+        "category": "社会"
+      },
+      {
+        "title": "フーシ派、リヤドのファイサリーヤ・タワー爆撃を表明",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybWt0b0diTlh5V2pobWNXUEh0bmVzNEpzSjZSa2ZZYkJFeFBPdmFVTHdyeW9EN082ZktiRUdSVC16TEJkNDF3LWJwdVRsbjhIRWdHZGo4N245aDBkZ2fSAWNBVV95cUxQTjRkSjZTc0tLNzJmZm83ZW9fX2oxS1BWOW1VNEJSWnFVczV4VGNXMG9yR0tvWGQ5bTRKbUEzMzdsMXpmNTdEWURzdTZkZmx3SFhmNGpxSkpqV3ExZFJXOHp2NmM?oc=5",
+        "date": "2026-12-06T15:56",
+        "source": "BBC",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア、リヤドのオフィスビルがドローン攻撃を受けたと発表",
+        "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNY0paNmZIc2E5Zm5Jd0xITTNwMXdfMkxXdlRzNU0xT1dkT2pENUkwTzNFTXFNQndrb0E3Sm1yTUtLLVc2U3hkQ1E4YURieUZpVUdjRGF1LVFzbTI3QnZHRjRMTTZsWTQ4M0ZuSjl1YzlyNjhXSDVHZjFBYzkzbUt3RDFLNDBlSXNtYmxVRU9sY25lZjl2OTZKakpyRkUxbjU1bktOTk5YWkk5aXJaQmo5Z0JFdGxBbnotTWhPdDFndkFNTnozbERBZkZ0ckdKWmc2akppYjNSeTVxWEx5bDBtRVNIZWNTSFBTby1CaE5ESEI4T2ViU1U2eF9wMEZ1bzNkVHdyQ01DU05YSG5GRHlHRWR0U3FIdW9ZYkc0a2t0UHhhRVFlVThIS1M3X2NUZ1Rua2luazhWTGFnZVB2WVJiNXk4bjVPTkMzVXhCWW90WHNPaU5UUFpmSms5WVplNGtORGlVRUxpNFJheGdnM21MTEFRZzE5bjNaRDRrMm42aUVNUDY4Q093M1g4aTZiRERNZzNUZXRMVm1sRkllRGtrYlVJR194cUHSAawDQVVfeXFMTlFBMUtXRVk4dktzSUxPbkxxRTRYbGZFTG1adXIwcE0ya3ZBbXNTcWZMa1pvWWpReF85VDQxeEhmZHhBYzFGajgwN21Uekx0TzRjTHRfSEh0Qmp5MmpXX1AyTHBwelJHUjFtbWxfb2xGRVJTU1QwX19LdHJBS0dpTkFleGJ6U2dXYTd2eUgyR2JRZ2hYVmFDSXZQdF9iQU9oUEVPUjdvcUpsX3JVLXBYNTg0b3k4bl9WYnpOVTRyWWlBY09Pd2xLSW80UC04dnFydkVJUVhDWWVTWThGNTMycjJUMkFWc2Z5XzFRUEI3X0hEM1pLNEZvQzY2ZVJ2VThFeUNTM0hHZ2k3SW1VdDRCUDJLWENrYm9KbjNMSThha3Z5QmJNRzF0S1lkc25pWTNTYkppcjl3bGxJTDVtclQzdzBwQklvMXJfYTdYalFMbVZ1c0lDak1GUGZKN09sSEF1VU9UdTdWZ2dzeG5lckhhMXhMWkItTkNFWGQ3aXpUYlAtdmhyRFpTcHRTR1o4ZGVOcmVNZnA4UkZZMHc1QzRiVmxxbHNSMTliMklpMlU?oc=5",
+        "date": "2026-12-06T15:40",
+        "source": "سكاي نيوز عربية",
+        "category": "政治"
+      },
+      {
+        "title": "速報 サウジアラビアの報復攻撃、リヤドのファイサリーヤ・タワーに着弾 フーシ派の攻撃予告後",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGlNeklKMEVXd0tTd1gySUNheF9xRGxRM3NBTUNxaF9TeFVlZzEzVG5sbkFQT0ROZGUyODNySTI4R0x2U1dYdUJtTnJXbWV0dUYtRjZGQWFQY1VCc3diMmZ5LVFpc0JhOExpUmZTS25tZTlIZnJEWE9iMTVONlk2d3RyaElvdw?oc=5",
+        "date": "2026-12-06T15:09",
+        "source": "Euronews.com",
+        "category": "社会"
+      },
+      {
+        "title": "サウジアラビア水道公社、給水車の申請記録サービス「マズムーン」を開始",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTZ2Z2U2NyQjZmS0VXM0ZMUG5DSnRkZVRhQ3dOR3lESlNhcFV2TUdMcVpHd0wwOFAtVHFNTF85Z2VzOG5aak03cE40Xzl2Qm9LaXfSAVRBVV95cUxNVEtrNkRDRlFjRE9HLUdjMEhFcWV2THlxSXh5azBwREtHQ21XVVAxNVdSMTh2VVlZQVR4cmthbUtsRW54T0wtUVRxaGc1UG5aSU9MX0k?oc=5",
+        "date": "2026-12-06T12:05",
+        "source": "عكاظ",
+        "category": "経済"
+      },
+      {
+        "title": "ジャガー・ランドローバー、高級車市場の縮小の中でもサウジアラビアでのシェアが14.7%に上昇",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmRHQ4WHkwdHV6UXAzS2NlX3VkQ2hucDVNdmxQejViVUx1ZXFVQkhBeEY4TUV4YzJXc013UEFsNTg3Y0p0UndEMzA2ZWlPdFpyZ2xrQXlmd08tWEVNaEgyUFpHZjZmb3RMRXc?oc=5",
+        "date": "2026-12-06T10:54",
+        "source": "Argaam",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビアとフランス、人工知能分野での協力を強化",
+        "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxPbk52MTY5UjR2RWFEb0s4cS1sNGJIVmRKc3FIVGJIMm1JbFVRemxRekNGY1Vrc3dtUTktMktVTWItSzhxbDBvVDltNk42UVMzZWszeG9janc4YWNGM2R3bUtlT2JoS3NsTHhPdl9yZU14c2FoSTMzbGJXY2lLWTNNSVVjLXdHblJIa2JtS2Z1WlQ4b04tM0lxLWFCOGFOT2NUanJQY3hMc2E5RTdCb3E5eXhNeG81Q3dhYmk5bEJQSExIM0d0NG9KSUJBbnY3clNvb1Y0VXpDeUtxMjd3Y2dmS3p5Ump1QkVNQlNoa0hOYkFOQy1YRHEwRU1qWGRSMzBISGVBVlJhelZTSDVZeE1EbXBpenNYcnNoOFpaaDZsdENnazBOWVE3RlpSb1ktdUR1MThVSWZSZGU2U1M3bEhPNW5aVEV5S2VVMFdXaEdnNVlxOUVJSGtoTjFnV19OY256cXNVcFU3bzNtZFRjOV9acjdYQUpYbTdSYmlWUXpVd2steklaZ2NmYnpOMDVOZG1QTlp2ZWswd2MtRHV3bEppdWlhUjFIc0tCeVlSeDc3WFliX0VEV2lKN1ZsNk5yZ3NCWFk5YUtka1ZBVTVQbERUU1N2Z3pCcW1xZWhUTUhMRm9pQ2gydjRqZFlTLTdhc21YS2fSAfcDQVVfeXFMTzREWXgyaE1uRXJ6dGJkT0tnNVBMZ1ZpcXp3QjNCNk4wSDBJclZISmxOZnk0eVlRZDVGWnF1MHZVYXZPUmJOdDJNNXFPTEpDVEtUWjg0THo3dExJRGhqUVFBM1RnNmNRNzdiWEUyNzVYVWpaRkpSdTF1UnVDN0JSWUo1dDExcndEb3FNVDNJQ3hHUmVOVW1HcmlkRUlZZkhlQmdqWmNodF9lZTdTdFAyb3BjdkM2UU1pTktUMU5tcXBORVFpNVRsUC1ua21CdGJqMENNSk5OU1A2VW5JSEVzWDBvcUx2VGNzb1RqTFI3UTFVZE50NG9qNFlNT0d6UGVRS1puUnYwbU1YYWQzOFFEcEpISXB1Z2NUQnVXMF9QQXJKdkpGWmlzSEt5eXVrU0Zhdk0xUmZ2Zjhvc1h1WU1xQ2kwZXpyTW1CeC04U0N3a25GX2dlZ3diVVBvdW50Q0Y1TFYyYkgteVlDZy1hckgwUklTOElEOFE3aENpRzktSjh4MDA0QTJma1EwLU1lN3FLUDdiMlR6NnNfS05JWDRkeTFwUTA1dld6ZFp5b2NneWFZWUczVjZySm5RTEFLNlVjZGNGc28ydTB5NVRLU1l6N1NuaUxHUjB6b3ZicnFIX3Z3dV8xZ3YzaHJCbEV1TC1TSUJUVlRyRlk?oc=5",
+        "date": "2026-12-06T10:14",
+        "source": "العربية",
+        "category": "経済"
+      },
       {
         "title": "サウジアラムコ、2027年1月の公式原油価格を発表",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEVDZsR04yZHUzNHJ6RnZscFVPOVl2OEJvUWF2ZVBrTXVPRnlLUVoyYkZPSm5wczA5U1pHZV91N052d2J0dXQ5eV91Yk16a1NIZTFhMUpIM1VaRHJUdjc2S0U1S08tOTE0c1E?oc=5",
         "date": "2026-12-05T22:19",
         "source": "Argaam",
         "category": "経済"
-      },
-      {
-        "title": "サウジアラビア、湾岸地域で官民連携事業が最大規模に",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BNjBUYmpjTTUtQk00SnUyanQyZ3FDQ1A2NWl4NGJLSVV6VEY1eFJvUkRTNlowOWl2VkhBZXRHVXl5MlZaR1BtVVQ5VzdQdVQzWkHSAVRBVV95cUxPSzZEcmprUHZPcENINVZMYVdKMGVBalctYWRFeTZFVEZKV056Zmp6TUpvaTJQZHF4WnZLQThPTDlYcnNqZWdadXk0djZ6MkpXZ2NJekE?oc=5",
-        "date": "2026-12-05T21:32",
-        "source": "عكاظ",
-        "category": "経済"
-      },
-      {
-        "title": "湾岸協力会議と北欧・バルト三国の閣僚級円卓会議に外務副大臣が参加",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE54TVBzZTFvQ1lrN194X2NjX3BzeGl1bktOdmpEUk9qdVJ0ZXlFeFFrT2NENEw2VElZZXRUMXFHelFfMHlHQVE?oc=5",
-        "date": "2026-12-05T21:04",
-        "source": "وكالة الأنباء السعودية",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビアで首の痛み患者が100万人超 専門家が警告「スマートフォン使用で首への負担が大幅増加」",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TenpZUVVDQWt4N0JWei1hcHlxVl9ncWFERUZOOU9nWl9jQWNoWUF1M2Zrc0pCeGxLQjhodkNJNXJhZ3MzZmxn?oc=5",
-        "date": "2026-12-05T20:05",
-        "source": "صحيفة سبق الإلكترونية",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビア・バハ選手権2026、アルアティヤが優勝確定",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GSGZZRzFYVzhHWGVuYVJ1UEVCalhiQ2R5NUNqN1ZGeWJmeEVIdy1uaDhZMHZfT3oyakRVX2lWbW4tT3NzTzkwd1M4N3dON1kxM2fSAVRBVV95cUxOT1F1UUtPSEtoOTBSNzBNVDM4a21PN3c1VkdOVVpEUS1HU3VzUW1ieXhMNjVxdnE4OXhyU013Zi1mM25CLV9IUmZ6Yzh0bmtpcUhJZWo?oc=5",
-        "date": "2026-12-05T18:40",
-        "source": "عكاظ",
-        "category": "スポーツ"
-      },
-      {
-        "title": "サウジアラビアの跳躍プラットフォーム、世界的な人材育成の場へ",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1raThOb2ZOdTkxTGx1c3V2aHMybXQzWkh5azBhOVNJcDVEdzRyNjNWTG00NDhDQ0NxLVF5YXh3U2paYld2VE45YTJ6alBqbWFwU2fSAVRBVV95cUxQekZPTFdvYWFQZlotc0tzYUgtYTVyWkFlSmNEOUdNdE1XRHZYOGx2Vkt2QlAwVGI5ZkFpSUZwMVlBcklRYm1fckNJd1dtdmlETGhfT0I?oc=5",
-        "date": "2026-12-05T17:55",
-        "source": "عكاظ",
-        "category": "スポーツ"
-      },
-      {
-        "title": "サウジアラビア、違法滞在者約1万人を1週間で国外追放",
-        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOSzhuNEc3UWJjck8wWnJOYU1XX1pLWndma3JwU0dsNEI2ZnBBb2w2Q1N6YU12Sm5Nd01MRjdTVUV6NlFkVHIwcFZidjVhTmpvMzRaSUFFcHExS3ozVmc0dV8yVjhrOWFhaG1zSU1WdUhSZkpGM0o3VnB6Ty12ajc0RGxOYW03Q2dCVGZqYTNLbVpIMEw0Y3FPOXFtS25UR3VYUU9HbDZxMHRJdVFLOGlOYkNyX1RnYW1qSlU4enVZZERGbUt2cldLT0tXWFFnaWpCVTFyY0xNYm5DSlhHTW41SFBvUjRwNk02MWpEeWZ0WHAxVVV1N0liYUFVTGlYd1YyUTVEZW1tR19ZdjBEQXptbmpCTE9uVTZBOGlheVpWZWJYd2FzdE5HNkpGTi0zeU90TUZOaDBsdmlZMVFVMVJ6dFBCNExkQldnSHpHdlBKUTVMcGpxbWNMalpyR2FUalRkb2g5X2tlWXE1Z9IB7wJBVV95cUxOdlRVazVCbWp2cW9TeWZMZnZlbVgwOGlabWFjS1dmV0ZyQ2hfdUpPMG1YNDhvTWkyN2piZUppLUc5N19ETUduY2RmLVpmUk5JNnUtSENHU19rR0pIeEtjLXdxTHAzVEg5Y2JIYmU5aGpielpvUjliZHdJelNDYXA4VGtlbGF3Z1RVMHFadmgzZ1Z5MXR0VXZfdlBrcWxrYjJlVEpqSGxyV05VU2RQeVltTXFMaHFFTmpYYlNRYkFReWdHUVV5bGhmQTZGZVJOVnp3S0dUcFdzVEZxay14NXJqam1CZ2JSUUdmaGFmWlg4dnEwN1lzTGZUVG9VUkZhLXJHVTFEMnBnWFh4NG1CRTJoZ05LYzhWTFNscnptVFdFdVZPMnUtLWlIVGRkenNnRkctbEg2WVp0QmY1MldMX0lTeHFyZzVmMW50SDZvSWlQTE54MEh4M2dkS0hDV1l1WmZCc0RXNDFOWFhndEFnbmc0?oc=5",
-        "date": "2026-12-05T17:38",
-        "source": "سكاي نيوز عربية",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビア駐イスタンブール総領事館、日月曜の寒波と積雪に警告",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1talhtQzZyU1hIcElFbkpYYjRUbjRaT001aUxlQkI3d3plS0JHZFZqa2U2UUJRSVZlYk1NQXdvcU1oWGktMEZZ?oc=5",
-        "date": "2026-12-05T16:40",
-        "source": "صحيفة سبق الإلكترونية",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビア、政府調達競争入札の新規則を公表",
-        "url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxQTUhlXzBWd2Fpc0p5QzRGWkRlTGhWc3MzTEpUYzlRSkJPX09wZ0NnQnRrU3VRNEoyOFZoX3FfYjBUX0tkSTgwMlVGSHhicHZwcXNVNFZkTzRmei1zNlpPTV9oNFowLWR0OVR3VV9HX2RhaUprY0FCdnd5SVc5NzJmQkN0TUsteVY1ZGhGM0Q5a2VmWVdOaFZDSGJUbVd0RGVUcGRmdUJ4NnhVVEFEckxYRUVJZlRhUW50Q2IwbVFwbWJUU1doandqRk1nSElPNGtRVTlQZ2tfdjJObDFYWmp1WEM0MkxvM296b1NySWZ0d0lsZXhIemd2NkVrTUF5MDFLV2VWQzNUU3hSM0VHNERfNXZRTFFIT09Rdm1oWWxHb1ZFT2ktc3BoVkdjd2hoUk5BMW5ZQ1A4ZzVZNXVNRFNpVFZsTDhzbVJXc20tcEJlaXEtWElWb21kWnRBdDhXUDQwUTBYYVJkOC1pRFVqUnd0OGY5cUZoN2s0ZU9rYm8xY3ZsRWJtaXgwbU9feS1zbHRWeEc3RmlNSExHT05lbFdzNEhQSFZMVHExTmczR3ExemhzbDVBdHVRaGNGZjh0X28tX0xEZ29LXzU2MS1Jc1BZblZkTU5YcUZEb3JhMEZSbUdaYXM3SmFhUE1qSlN5LVJwY2xjMXlrUVhUVUV6R3g1anhFdG03RkxZcXU1OTIyRC1yckFadHpIbl96bllqVFhEcjlWUTl6RUtaOWlhdzlDOW1rY3JLbG4ybi1rU282Um5Ya24wczBLdGozYnJSVWJkOU1ZM29zRjd4TWRhMFpKNHE5Y9IB6ARBVV95cUxNbXdVYnI0RWJycmhoWDNJbGhwMjNKS3F5NF9oSC1wbXU1emZ4VDc5ZDVIQXloTGw2RTZ0M0V2VEdaeUVDSUZvUEZ0Zy02Vl9TRFZoRFNubWY5Q2dxRDZBRFl6Y0RLa2NYWmVrNDhCa1VoS3BKVTBTUzYzT2k0X2pkRVJyWGFEN1NzS3lKNjgydmJUNU1GOG9MekNJeGptd3JfYjBENW1GT3J1bFl4N28zWTV0X3RJMDlncWktRHE5ZkxSd2kwRlZDQnJmQjNZd0hrZ3JEYkwwN2dXTWc0YVE3UGw0bHprcEg4djhOdW5lNTJ4bUtJU1JmWkhhMDVTSE1ncTVSckpmU3dYVktmRnpCOFBaV1Ita0ZEdTJkc1dxQ3NRMU5yd3JXVV83X2N5S2pQNjBHWXZsTDY3WnlraXhZcDZ0cEhwVmpQbDcyZVRzb3o0SEkxdkZ1MnJZNVJBS2hGNEdkMzV1c2wyTC12Z2NMbkQ2NHp1YkZwcWxxRjBrM0JOc253WlhIWVJCcTdWMHU5NzNIakV3MHlBeVJnQ2QxMVRHa0theEJabzl3NzRtYVdnU3liZDBLVm1DOWpwLS12R0k2RWdKa0oxSnJ3allYZUNTUDdYdzZmcGZYZ09hUEtNY1dhcDcxTFhHZlozWEdCeVJDSUlmZzJ4WlAzbzFja096V01RRjFHTHl0NlU1ODd6c3V4aUFpTlhPTmIzU1gzWC1VUUFOb050MzN0RDltUnhXUl80VEQ1dEpIcFQ1ZENxRXR4cm03TjdNUkJVcmwzMllULVRsbDlIb2RibHpMV0VNeng3UmZC?oc=5",
-        "date": "2026-12-05T09:42",
-        "source": "العربية",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラビアの金価格",
-        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZG1BRC1sd2lIYW12T1JfRXdiajhJdElKbk1jcFAxeXd0ZWpnY0tDUklKdlN5ZmZnWjBzVnZfc1gxVjNpMHV0cklWangxd29jc2xQNUZjRHVsTFRWRzFwRDB2clZzZmxUZUR3VjJyQVhacFkxcG5uaFJnOUVOZkRVMUtxdWpuRk5xNXJ0bm5NRzBfd3BlRzV0RDZ5c2ljdHlyUXNSaHFkbGJ0QVlQcXhLMS1XR0xZUXFKdmFLUUExWThnTlZRWEZtYWIyRXFFOWx2SlJDYWxGNGNNWlU0Z0syeVQtT0ZMbURTNEJfR1BnOUwwT1Bzdms4YW1DR19IajUteDBLc1l1WTlxZHh1U1JQR3hKeGlYZDdIczJOUDdSeTZEdUU?oc=5",
-        "date": "2026-12-05T07:37",
-        "source": "أريبيان بزنس",
-        "category": "経済"
       }
     ]
   },
   "news_jp": {
-    "lastUpdated": "2026-12-06T01:29:47.108090+03:00",
+    "lastUpdated": "2026-12-06T21:42:59.609100+03:00",
     "items": [
+      {
+        "title": "紅海でカンパチ養殖を推進、サウジアラビアの養殖企業に聞く(サウジアラビア) | ビジネス短信",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiZlo5aUR5SEpRMEx2TzVRWVVJdG9wYTFwai1GUnpSTThUQ2kxQ3JBazYwUEcxbTQzakV0ckx0MjFNMFNMTmdjNzBIOHI4elpxRFRONG12anUtNEJoQmFMdU90aTJINmR3ZXc0TmlB?oc=5",
+        "date": "2026-12-06T15:35",
+        "source": "ジェトロ（日本貿易振興機構）",
+        "category": "経済"
+      },
+      {
+        "title": "【UFC】緊張高まるサウジアラビアで開催の大会がディレイ放送と報道、SNSに波紋（ゴング格闘技）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkZF9OQzNndklSSzVVMzk2UmprX2c0b1phR29FeF9KWURaY0hFT2hqNjJBbmF6Nld3OUJVR0hWUk9IUXBzOEdVN3VjQk9sekRRRW1ldU4xd0lidjlnMV9MTTMwT1RzRXowUHF6eWQ5RFZvX2tWNmU2WlNlc2xHTnM?oc=5",
+        "date": "2026-12-05T23:21",
+        "source": "Yahoo!ニュース",
+        "category": "スポーツ"
+      },
       {
         "title": "サウジアラビア、アジア向け1月原油価格を3カ月連続で引き下げ - Investing.com",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGcGNEQ2hWSUpsNEM0WVdJMTFzU0RPUFZfbExScTZHSlQtMjV1MVpFc2Z0azk4MTZXYk14ZWg2ZldpQ0RweGlXZ2phQV9TODF4Sm5xQUJ6ZHBKX1BWRElUQVVpNFR2YXl0S1E?oc=5",
@@ -312,31 +326,17 @@
         "category": "政治"
       },
       {
+        "title": "［深層ＮＥＷＳ］フーシがサウジアラビア首都の金融街を攻撃、「情報統制されているサウジ国民も認識できる」…田中浩一郎・慶応大教授",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJSlJscWEwbDNkV3VjbUQ1ZndWUDVBTHRBNWt2M0tybldHcDZqQVdPRklMSi1BTV9kVWg3N1JfWnhJdXQ3aTRYRDhJYmFUSzR1NG1FUXlPQUl4SlJ0dzhQWWZB?oc=5",
+        "date": "2026-12-04T12:32",
+        "source": "読売新聞",
+        "category": "政治"
+      },
+      {
         "title": "［深層ＮＥＷＳ］フーシがサウジアラビア首都の金融街を攻撃、「情報統制されているサウジ国民も認識できる」…田中浩一郎・慶応大教授（読売新聞オンライン）",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43VVdpU0dsVm1xZjUtbzdnRHdFZkJMV3pHWjZxaUtWcVUzM04tcTdzSFQzRVREWDRSWHVYZjVTZF9GbUNSS2RIb2ctWXlId1poNzlxeU9zOFZxRFI3bklkcExpNGJVQXZnbmppWXcwMlN1VFpxX3VkbmZwMEtRS28?oc=5",
         "date": "2026-12-04T12:32",
         "source": "Yahoo!ニュース",
-        "category": "政治"
-      },
-      {
-        "title": "シリア軍幹部4人がサウジアラビアで死亡 フーシ派の攻撃か",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NDNlS1lJNFlXN3dWSnlwS09WWEJhSEs2RThmanJfeWw4TW5yTGF6YnlDMWl5cWttNW5SUFdpcE5fY3VaMDZpQzBFczJ4MkZSMURNRl8zMW82MldwQm5j?oc=5",
-        "date": "2026-12-04T09:32",
-        "source": "NHKニュース",
-        "category": "政治"
-      },
-      {
-        "title": "UFCファイトナイト・サウジアラビア：公式計量結果",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRmNnNG9aTzlLNnZPQ3k2TGZLVG8yQW0xcjZTaWZJRWtUTnJVenNBRHM2TU5DbGxtdDdqVm1wSnI4X05LeTB5dzJUV3NQLXJSckVWMFFtRHNvYThUUFk3UWxIN3JnU1R1YVE1Slo1SDZuT2p3enRtLVZfR1A2Y0poRWtjUTFkU1BuMFNN?oc=5",
-        "date": "2026-12-04T06:04",
-        "source": "UFC.com",
-        "category": "スポーツ"
-      },
-      {
-        "title": "フーシ派攻撃でシリア軍高官死亡、サウジ海軍基地へ派遣中 | ロイター",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWVEzOXk1TnVyOTJXbnNsczNTck03S0tsbE9Ca0daZlVIM0l0UVFxanRxbEZCLWJwYzlTNk1kbVc3ampsU3c0WXhYamR0OS12UHRTSkpacHFvd0NuQ0I5eXBsWjloeGdCTldBWlRaSE9oNFJDQi1MM1c0YVVfcV9RcXdoUGZ3dw?oc=5",
-        "date": "2026-12-04T00:36",
-        "source": "Reuters",
         "category": "政治"
       }
     ]
