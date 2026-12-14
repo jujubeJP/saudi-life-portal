@@ -1,7 +1,7 @@
 {
-  "lastCollected": "2026-12-14T04:52:38.833878+03:00",
+  "lastCollected": "2026-12-14T08:55:16.719200+03:00",
   "security": {
-    "lastUpdated": "2026-12-14T04:52:38.833878+03:00",
+    "lastUpdated": "2026-12-14T08:55:16.719200+03:00",
     "mofa": {
       "title": "危険情報：レベル3 渡航は止めてください（渡航中止勧告）",
       "body": "海外安全ホームページ: 危険・スポット・広域情報",
@@ -32,14 +32,14 @@
     }
   },
   "news": {
-    "lastUpdated": "2026-12-14T04:52:38.833878+03:00",
+    "lastUpdated": "2026-12-14T08:55:16.719200+03:00",
     "items": [
       {
         "title": "ホーシー派の攻撃予告に対する注意喚起",
         "url": "https://www.ksa.emb-japan.go.jp/files/101122799.pdf",
         "date": "2026-11-20",
         "source": "在サウジ日本大使館",
-        "category": "社会",
+        "category": "政治",
         "is_safety": true
       },
       {
@@ -111,7 +111,7 @@
         "url": "https://www.ksa.emb-japan.go.jp/files/101029703.pdf",
         "date": "2026-05-17",
         "source": "在サウジ日本大使館",
-        "category": "その他",
+        "category": "社会",
         "is_safety": false
       }
     ]
@@ -192,8 +192,43 @@
     ]
   },
   "news_ar": {
-    "lastUpdated": "2026-12-14T04:52:38.833878+03:00",
+    "lastUpdated": "2026-12-14T08:55:16.719200+03:00",
     "items": [
+      {
+        "title": "サウジアラビア金融市場に上場する36ファンド、医療・医薬品企業を選定",
+        "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOOHFONzVYMjhTUW1WOWlXblF1SDd0a1BxSHEtT3FMdzRVTDNOWG4ySUlsaWMyRlRmVXRGd2lBdExQUkJ1NldfS2RlZHNQUHZGVFd0S3hYVTN2RkEzQVB2ODI2TDIyeTZFdXN2NDkxUjhrcHEyRWdIdGRBMm85ZGhwYW9HWnJXUTNsY0ZhaWM0SlUyZUFiT1VValpwa0pPNkNoczl3WmMtTGN3aEo2TlVVVXRaek9KUUpQUFZVNERWS3ZXWUFnQUd3TW5xaHdUVFFzSHIxNmxiTFFRaUl2N056V1JhNGktdFlkeFE0b0hXVmJiZ0RXdV9WdS1fQXQ4X1VGWG56UVNhenFUaHVIOXk4UmVEaGp4VVMzTENiNV9EU254QXJLVkdvRjRmVzJ6eHpDNzBxb2xsbC0zYUxycVZOVUp1akFpZ1dpU1JIdWlFYmJsV3VNcmotZTAxS2JDZGlEU1AwcGdJT3g3a2FWYk9sTEVwcnIwMnREeUNFM2t5aGtYOFpVdTdaZy15ZzBGWm9Gem5wU2JlcXJhQVZJbk03V3VkTnVVMlh6NlNEU0VEWVFkX1Itcm9RNFdwTlVlcVFhSUtCcmlTSHI1Z0wy?oc=5",
+        "date": "2026-12-14T05:29",
+        "source": "صحيفة مال",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビア国防相の訪問を受けて　トランプ前大統領がイランとフーシ派について語る",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0x4WWpPalpOQTBrdWdSMnVfM1RXU3JKX1pyUFNHbEczRjUzUkprcXlic0tRNThHQ18yYUdlN1RyWVF3SjJFLTBkSUEwcmcwc0VuUFVjTERua18tSlgwZ0xrZUNQZWNmVXp1RnZpQmFFdUFLR1hEVHZjck1FcDdGb1lXXzRFRWhWQ2R2dDNBdnJheGJSNnF0SThmanJNX2FqaDJmM1N1Zmp0OTI1QVhkRFNoQjYySkx1LWRyWGJ3?oc=5",
+        "date": "2026-12-14T04:48",
+        "source": "CNN Arabic",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア皇太子、トランプ前大統領に緊張緩和の方針を伝える",
+        "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNdk9vMDB3cjlST2JHal9xSEs1Yk9qZ2M5U0RiUmtpUm1LWEVDMXY2Yy03QzRSLVo2R2ViRnlfOGdwX3hYMEZoQ29tZU9Td09wM05OY1NnTXZBZE9rRzcxOFFxQjM5dVNwZE1rZUFueXptaGswSkdrZU9Uc2RDd1doYVNIUjJBZFl4NjFGeHJMV1E1eWs5c3RmZ2tnNXNDY3FxY2NJNXdBLUdiT29ZTzRkbDl5WVBLaE5CcFp3R05VMi1DWXRkSkFQb2VyRkhiVzBxV01CVDk1SHRLTW56ajdmNFkzcjNaNXlSUUFXcHBGTTNZR0tFMmJBclRpV2hWR3c2NElhcVd3aHc5WVVSQUVqam4xbm13VnJKOE9rakxmN3dzc1BQc1FNbWNfeEdsZEpZYWQwRUxFRGVYT3N1NENORi1EWW1HUGRDUFFDZDFhcm5YTnlzTko3R3dSSUMybnFVMDlpZktDVURFZDJiN1d1Tmd2WWtNWTFaRTFXODV6TjNzNmdscDJBM0EwQ3NOYnhVVmNMUTlkbm85RGVkeUJTNFNDTFNXbFBtT3dRWC1wd0dPeUVuSkJFZ1dBWk9jM1BoUzY2aTNVYWFtWmd1SW93RHRLdFV1dGFVZGFSNFhJbWFtUHZYWGFXb1FYUUs4dG9YdUYzbHhEeTJQZUs0bXJNRlFfZE9Kbmc?oc=5",
+        "date": "2026-12-14T04:30",
+        "source": "اندبندنت عربية",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア株式市場、10年間の変遷を追う",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xMjI3WTZaME1ZbEZBSVBrdFRZWVFOOUdSZXoyYzU3aE1tN0JlZW5TeGExbTZtQmI3dHloeGp2M0lNRmVTT2ZwOEhqc01hNWJkU29YVWlsQkxyRDdyaHg3RW1KR0ttNEpiZlE?oc=5",
+        "date": "2026-12-14T04:23",
+        "source": "Argaam",
+        "category": "経済"
+      },
+      {
+        "title": "トランプ前大統領、フーシ派に対サウジ攻撃の中止を要求",
+        "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNbHJ4QVQtMnVoUmhoRk0wQXhrTEdOOGJTZUZWUUtScEhKY3did3NGRGd2a2JPMUtWNWxjUjFReHNqYTJFZVpvanF4SUdja1BRTWEtQ1Y0YVN1MnNFSEJDU2N5bzdFOTNCY21Bb2lRN3NDOUlCUzJaSEdHV1BaTE81cWw1LXJGcGFGQ0xHaW1MakVQUnBJX0NkcE5ocVQ3LVdKSW1aNTBBRmx6LW14Z0NhV2JpNzNYNmVWSEN6MllyRHVvTzBUM2JsT3A4VEkyZ2Y0M2xEZGNVTnNrcGpSY3hJZFpPRFpNMEp2enQxYUJJQUUzaHJ4VlVKNk9JQjhiSU9OOTFTVjB1QXpkam90cnF3NHBhWGRnTV9rcWFsQUNZWkdabGlxaFFsSVItVTNyOS1uV1VLQzlvWWt1SkN5RS1IWUlOdXZHOE1hcjNLN3FMaHVySXFKcVR6dWVPWnRWS1I5aWZHN0VNaXpvMnhLQWtmd2hmZ3dIV3dJY3ZqUnFkbkI2U0g3aEdPaFdsY0pzZ9IBkwNBVV95cUxOd2pLeFNlZmVBY3EtbkUyM0JxbkVvbE9pV3I1MkFteHZ5NFhVeWRUOVBsVUVpd1RaSkR1SlhnY0dOREpncmV4QVJDTmpmcHpZRlJ3aDR2NHhuVjJvTE5zMjRqVE1oYVdQSlVlZFNkZGt2N0VNTGhMemMybjdhUGt3SExDeTNzYUV6RTkxMkc2X19QZkFiV2hXWUJpZnlSYVdjNDhPNXFYUC1YclF3S2JzT0dtSXBBWkt6MjFmWm1NZjlGaE9FaC1vM2lfZXRnT0FqckczTUNRR1JCUkZkYk9RT195c0dmX3NMMmR3WHA3YTdXdUx3Z1dLWkRlMk1RalRYeElmQy1qamtJak5PSXFjZG1TVlYxbEJWZVdIZXgybXg5bTVnV202TlBuVWJ5YnhOc3AwU3laVHNiN0xXcUZObWk0RjY4TDc1d2lqNC1mem16WEQyWklLSGs3amxCZ29CdWw2a1pFNnNYQXpuLVdMa3NTMUVWaTFQZ0tzdm1rZW1lN3IxaEFTbEYtRVdCN0xPYmVB?oc=5",
+        "date": "2026-12-14T02:47",
+        "source": "سكاي نيوز عربية",
+        "category": "政治"
+      },
       {
         "title": "サウジアラビアの防空システムがリヤドに向かうドローンを撃墜",
         "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxPcERwa2RqN0gtMmNjR0gzd2cyRUVFcmNXaEpIc0dCMks2WHFsbEREZ3lvZHJZMTljdElnWldQUmlEZndRUUZ2cXhaeXltM0Y4dVlxbnZRWTRwM0lmcXFMVW1VZzZ2UGFZSEYzY0tRLWhFZ193NklQZXFtcFpLZTljSmx4XzVmbGVkSUcyMkF3YkNLcjJveVRGaGFtaU40NEd5U2EtSWxJZ1AtZ1JvZERSQ1ZXbzNRcDZLRmh3dXBQOERlVHljU3NGMmZSS1pWS2dTLXZUZEJkQVRDR25pQWswQjhvN1dYRFItN00yMkxXakJpdmtuZ1d2T25ydlYzVWN2OVF6TmpsYm5JVmZxeEV0VnY5Wl82NlBLc3Z5SlZIcUlnNWRlOHg1TUl6QzAxRzFrSTVYVV90MnJFUEg4clV2Z00xMjZuY2J6LTZfTWRGTW9Ga2NaUFdUNFF3N2pzbU54U3hpR0NHaVh2ZXV4RFR1UTBzTDVoc2ZERHM3SFZOeGttblB2NXFRZVh4azREd1d5UkhldW1tX05uOVFya0JsbTBFVHd1M0tlbXEtTURZTFd0WUlOeWgxbG9IZkd6VUt6QThST3ZQcDJzZi0tQ2NmREhISFdnRWl2YUFKQ04zQjhxYjBCS0JfaVNfbUNVYV9XX3RSenoyR2RyVVRQSG83MTlFU00zUTRIOWx3TTdQYV9WLWs?oc=5",
@@ -202,7 +237,14 @@
         "category": "政治"
       },
       {
-        "title": "サウジアラビア株式市場で大口株主9人の保有株に変動",
+        "title": "サウジアラビアとイエメン情勢が緊迫、リヤドとジェッダへの攻撃で犠牲者",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IcThETGwtcFBlNkxnSVh2RG0xd0FTSk1neHFlQ2J1NUd3bE0xMGtsZFBlNl8xYkU2dTZPYXQxdjVxR1NzLUk3ekxiWFg4Vm9QSlI1OEpfRUZhTkUtc0HSAWNBVV95cUxNSDhnRlpBcTB2Wi1hRWVaVlIwN0VzWV9GN01uaVF6RHZ6dzViYXRQSmR2Y0hxMkFSZWZaTHZtTDhvbDB6YVFRWWNYRTlyalctamYzS1hBR0tIdzZsVDN4QzB4bEU?oc=5",
+        "date": "2026-12-13T17:43",
+        "source": "BBC",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア株式市場で大口株主9社の保有状況に変化",
         "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNMFUzVXZIeXV2em03MF9UcUpCVjB1OGdGeVIydXFpems5a0d0S2E3WS1JTWJCSEZvRzFYTi1XUzNxMUtQdHA5OXZSUlNuLTl1VTVwZkpjZGh5WGl2WTF1MGljWVdrblBEUk0zUnA0RzdBTVJQbkE0ZW5BSDU3YjZQUU9tRE5EY2lFRnVydmNURUR2TWZuLTJWVkFJUXVPaTBrOW1EcGxzSDZ0ZW1BUUQtQnF1YVJhUi1aQVQwd25wZ2VoYlc3U1BCeDRzUkthVXE4Ykhod2liZ0RZMDRXSU8xTUZTbEJpNHRwV2VfbUU0SjBtMFBXOUVyM09aYlJQWndXSHFsSkRXeXpTcnZyUHJlcFpYUEZPUnYyZ1kwMWdWQXpHbUNFd0JjSU5aTEZEeTczRzdMbHY4NXc5cnBDdzFGdmQ0NjJCWUhJaTFsUFR2NU5PS1kwQTJOZGFGRzVla284bGx2QUg2dkg5bUpEbWFoLWNOZXJxcUctRnNicjh6ZWxNWHZqT20xRjlhUjk1S2ttX1hfTnRZTC1tdjdmNGFtaWE0d2FvdmI4SE05R0Z5clN0MGc1NXhGMVRwLTliQ3RPQlVmR09vYVc?oc=5",
         "date": "2026-12-13T16:32",
         "source": "صحيفة مال",
@@ -216,59 +258,24 @@
         "category": "政治"
       },
       {
-        "title": "サウジ株式相場が下落 リヤド銀行の買収提案を受けて「アルムマルカ」が上昇",
+        "title": "サウジ株式市場が下落、リヤド銀行の買収提案でアルムラッカ銀行が上昇",
         "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxONEdQcnBrY2Q1TG4zM3lsaGxRa2lzVUctQUdHNmRHc084TlZLbFRiRk1DZlJEeHdEZFhBeWNuTFFEUFhGMUM0RTRuTTEzaVRoWk5OWkRmTkhGeHdBUm93NElUNUl3QlhEdjJVa282X2hPaXFzS0FWS3V0MW1wTlBfdWlvMUVOR3Y1cUxzUjhZQm53dkZDOW9nV1BQdWQxc0h5QjFGSmxRZ19BazdKTDBsNDZYQnlWRG5ZX1BVcFVzUmFYUVRKSlZESHp1TnBTeEc3QzNhS29uLWxVWEYxeGFyVXlORXR6R3oyTnNSVXJad0YwWHAzTWFYTHd4UHFxM05Fb05CR2hUN3ZwZUFuc0VoeW5sbXpkQmFnMTFjZkFrSGh2RDNfUnNLZkVlaXhPazF0RFphWDlzOTlVYkdPaUtIaFZ3QmVYUkdvN1N2dDRLZlpZT24ydUozN3AxdXlzQThVY08wZVJ6dndhWDBucjRJR200VGY?oc=5",
         "date": "2026-12-13T14:35",
         "source": "الشرق بلومبرغ",
         "category": "経済"
-      },
-      {
-        "title": "サウジアラビア株価指数が35.37ポイント下落、10110.56で取引終了",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qMzNfbm9hWWZOc2FNV1BKQW1qbVRmMnNYc3lzNWVhVngxWGN5UFhEQ3N0LXZlbWstZ1VNb2FwOEc3d01fd044?oc=5",
-        "date": "2026-12-13T13:26",
-        "source": "صحيفة سبق الإلكترونية",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラビアのデザイナーがメルセデス・ベンツ・ファッション・アワード2026で活躍",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1TdDg2SU1keFlJQ1p4R0RIY3lNOEd4WDJsa2lfMnJ6WmQ3X3ZEaENLMkQ0MWdsaTRwTWtwWHBwdFA3UlpmVUE?oc=5",
-        "date": "2026-12-13T10:24",
-        "source": "وكالة الأنباء السعودية",
-        "category": "文化"
-      },
-      {
-        "title": "サウジアラビア 東部地域で国民1人の死刑執行 犯罪内容を発表",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSko3dVhfQS1aLWFZYWlrNFhVY2o5NGd6bE9sMWJGYS1hWURBV1k3cXNURFhtNThJbUNHRkl3aW0ya3N2b3lPcHIyX1BkZW1KQW8tS2VFLXRmcmR4NG9FajZabjN3dGpfcHBoSUNXR3FET1FER1NqejB6VkRDeUFISTgzcmdtVzBKOFltOHpUMkt6d1pLOHJrTnpNT2NoWmpndUJV?oc=5",
-        "date": "2026-12-13T09:50",
-        "source": "CNN Arabic",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビア国防相がトルコ訪問 ムハンマド・ビン・サルマン皇太子とエルドアン大統領が「メッカ同盟」について協議",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFN3RmtDVk5xX1NQNERBSXM0ellTMldSRWV1OWdTT1pPVWhhSjBrOVJMY1lSRmcwSm5lZk16aU1qZ29YZUJibEFUNnZLN1hWX0xRV3l3VmRGd2Y1bklCNFp2anhEWWxHVk1Fb1hKVU9BTUhub1RCYjAzQnR1dWg5ZHFuU2tkdHkzTC1oUjExNEdzNHQxOFF3c2hSQWJobWN3M2ZlT25xdWlmZzJJNGVkUkp2QjQ1U0o4eXdISm1yNWlQbW9wZmc?oc=5",
-        "date": "2026-12-13T00:00",
-        "source": "CNN Arabic",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア皇太子とトルコ大統領が関係強化を協議",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LbkQxRTZNTi1EN3dfRDFBOWZDMnplZTNlUjlqdnBPbUVzVndma2pQQ3JURzZjLXU2cFJnZ01qekRSTXhxN3paZS1id0JFdDFTTlHSAVRBVV95cUxOempTTmZSVHpNMnF1M1hteEZmMjNqSDhKS2FfSkl5Z2ZoLUN3akF1Qmd4MC1FLWZ2OFFWOVctYS1JY1NKaTVFVEpLNFlBbnFxM3B5Zm0?oc=5",
-        "date": "2026-12-12T22:03",
-        "source": "عكاظ",
-        "category": "政治"
-      },
-      {
-        "title": "速報：イエメン勢力がサウジアラビアへの攻撃後、セキュリティ指揮官をカアニに派遣",
-        "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9mS1lMa2hXUm1xdHJxU0loMmoxdzE4R0pXWTg4R2MyeFpQTmxoUzh2RnhkS2FuWGZUSDNUY25n?oc=5",
-        "date": "2026-12-12T20:39",
-        "source": "الحرة",
-        "category": "政治"
       }
     ]
   },
   "news_jp": {
-    "lastUpdated": "2026-12-14T04:52:38.833878+03:00",
+    "lastUpdated": "2026-12-14T08:55:16.719200+03:00",
     "items": [
+      {
+        "title": "サウジアラビアと同盟諸国、イスラエルによるガザ空爆を非難 停戦を要求",
+        "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPLUtJTkNSSWVVSTk0RmhVMEp5ZjNIWUM0LVgtSEZ5aDhhVllWaTRGLUVyd1U3OVl3S1dBeDhscTZ1TmdaUHJMN3lhMUZ3ck9uOGVXNURkSm0zOWUzLWNfekstaXBjSkN4c2hfSFFMSktQdENadTdmSkhVblF5VncwN2p1QXZnSjlBeFp5RXRSU2kybjB2eGYtNEtJSUthUUlPdEF2ZFNELVltcTdHUzdsLXlINlZCMnlhWDNwSkE5VWlQcVRrb1hTMTB1LTNQRFFjbmxubkRJLUZzbXpvUHNveDhwdl9hZ3dJUUEwb0NISlhyWnJSOGxseHRsRU1US1I1UHg5Q0EwcDdEZnljMEt6XzRmWEs3QklkNzFXS3VJc0lrZlIxMU5OMWZybVNXbGtSUWJBMkdZMWwwYkdPZG1faFc2VWxrU1A0dVFkNTFWNjVIUTNnYmlGdjdlY2dYSkpodnl0Ni11aGVxOURTZk11SEU5YXptemFOc3ZxQlI1U0c2d2wzc0RHY2FGdGhMdWt6OTMyUFpfb25mNDdTNTZxVU5lS0VId3I5VHZsOGl0VWZ3RldJc1lGNXJNZzJDbmFiV1FpZWpIRThaLVlDaG9oVS10TkExekk2SUE?oc=5",
+        "date": "2026-12-14T05:39",
+        "source": "アラブニュース",
+        "category": "政治"
+      },
       {
         "title": "フーシ派反乱軍は、サウジアラビアの港湾施設と石油パイプラインに対し、一連の攻撃を開始した。",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenJwUWttQ3BiQWtDd050ZXFiaU10ZFVaTDJVMXNDS01zMlpEbzNaWGJscGloWlpqNEMyQV92TDNFZVdRRnZPMDNMeFg2VTVjTWtzdmtyelNiVjcxVWdqZnJrelZ1TDcxQnpNSzltSnlhZWV1SkZEWm9wZzhZSkdkQWFFYzVwM0prb0dkUUZIUGM0SDJIUGdkRkxLM3o?oc=5",
@@ -330,13 +337,6 @@
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11NkNNOFIzZEQwczY5aldrb3pWVWxuYkZvVFg4cEQ2b0lURko2RFd1cHBmNGo0N0UyRDM4cHpub3NXUm9odENWem96U2RNY1FLY1hfVjRxb3lSUQ?oc=5",
         "date": "2026-12-11T15:47",
         "source": "ニューズウィーク日本版",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア皇太子、G20サミットに不参加見通し",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03RHgwZlgwYU1CUmEwelM4ZWVWY3BtdFN0dTRKSFE1RmJqOEtIbDFpZHJUT3N3Y0ZBcndYZXExM2ROdUxpdTZJWWNHX0szVEFLU085a0lpYUpCUE1OQVZ6UWtRTmF6SVlMQnhqRw?oc=5",
-        "date": "2026-12-11T13:06",
-        "source": "日本経済新聞",
         "category": "政治"
       }
     ]
