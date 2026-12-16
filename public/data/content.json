@@ -1,7 +1,7 @@
 {
-  "lastCollected": "2026-12-16T10:29:05.939204+03:00",
+  "lastCollected": "2026-12-16T22:54:39.482570+03:00",
   "security": {
-    "lastUpdated": "2026-12-16T10:29:05.939204+03:00",
+    "lastUpdated": "2026-12-16T22:54:39.482570+03:00",
     "mofa": {
       "title": "危険情報：レベル3 渡航は止めてください（渡航中止勧告）",
       "body": "海外安全ホームページ: 危険・スポット・広域情報",
@@ -32,7 +32,7 @@
     }
   },
   "news": {
-    "lastUpdated": "2026-12-16T10:29:05.939204+03:00",
+    "lastUpdated": "2026-12-16T22:54:39.482570+03:00",
     "items": [
       {
         "title": "大使館現地職員募集（次席（公使）秘書兼広報文化）2026年12月28日（月曜日）まで",
@@ -47,7 +47,7 @@
         "url": "https://www.ksa.emb-japan.go.jp/files/101122799.pdf",
         "date": "2026-11-20",
         "source": "在サウジ日本大使館",
-        "category": "社会",
+        "category": "政治",
         "is_safety": true
       },
       {
@@ -117,8 +117,50 @@
     ]
   },
   "news_en": {
-    "lastUpdated": "2026-12-16T10:29:05.939204+03:00",
+    "lastUpdated": "2026-12-16T22:54:39.482570+03:00",
     "items": [
+      {
+        "title": "サウジアラビア、イエメン国境州に警報を発令後に解除",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczBBX3FlOVhoZmEtUThQZWdoODVLSHFneHNJc1IwLTEtdmRwVTNOdXo1cGpUSk5QMDFudm1pZ0laX2VfZ2ZtRHV1U3dXOXhURHJEd3dSak5Dd3BXaEcyTzF5QlZLTWxXenRJVzd6RzRjalpnSmhHSVBIU1BJQ29vUF9SNWppZ1o1SkRLOVEwb2ZnTVNHYzlsb2Z1dnhCQ1NySEdpTDhkbTY5Uk9RMUJCYmQ2RQ?oc=5",
+        "date": "2026-12-16T19:38",
+        "source": "Middle East Eye",
+        "category": "政治"
+      },
+      {
+        "title": "船舶への攻撃が相次ぐ中、サウジアラビアの石油積み出しが増加",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjdlaFpRbDlUUlYyMWpyUl9FVEt4Ukl4SlQ4VFRmQXJXSW9mb0FWblV3QXE0ajBwQnlfZXJJR2hITVMwYkJ1YWRLM1l2X3hJbkp5UXZnY1RETDBET003eHVFLUVwN1JiRUZBZmNXVkFXcXBOWF9iN3E0aXN5T2FxN2h5TW5ja2tidU14bHpobmJyT0VOT21mTDRXQU9idmtpdzVyVG13TUNqY0pWT19yd1pR?oc=5",
+        "date": "2026-12-16T15:13",
+        "source": "Bloomberg.com",
+        "category": "経済"
+      },
+      {
+        "title": "エレクトロニック・アーツがサウジアラビアのセービーゲームズと経営統合",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMmFRZjZVNnpXNWgtVVh3a2xDUmlnRWU3ZS11eEFTTi1rSnBKUjR6aG5WYUwyd3pXUERUZ29QZ0FZUVlqbDl4dW1kMm9LS18ySjByVTI2MmYyaHh0UEc3NERBeEo3Tm0xbkhNNFlrWE04WjNGekhxejVVeF9uamZEUWJ0MDlNZ29vVGdac0pTc0FUc2pJ?oc=5",
+        "date": "2026-12-16T14:31",
+        "source": "Deadline",
+        "category": "経済"
+      },
+      {
+        "title": "エレクトロニック・アーツがサウジアラビア系企業と経営統合、ゲーム大手誕生へ",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcm13NmhUalkzLWNhbFFDWUJhNmRPbjJ3Nnh2RzVGVmVYcHFUUWpvaWxpSGZxeUx1bFIzSWprWF9YbElzUklsS1I4UGdDbHBCM1JseDNwOHFhNktCRGF1UGhsMFpGUFJYZVp0T2VTeFZjTHh2MVBXUWZNeDZhUmtjQnBIcEJIOV80T29LU1F2a1pOeVFqQ3ViWjV4MEE3d2tzS1FaeXZRaXlOUENpd0JF?oc=5",
+        "date": "2026-12-16T14:13",
+        "source": "The Hollywood Reporter",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビアのPIF、イーエーとセイビーを統合して大手ゲーム会社を設立",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBmczB1cEFuZ1EzbDFBX3FTTjlSVEdqLWdick5rc1pZY0N2aUlnV1dZOGpJd2RFc1drMVdsX2NLN2lHVzdGYzV1UFA2eUJGUThkOXpmWFVwY3EzMUgydE5JY1dWc2RXU2c3VC03VElIa0tNUE5ZM3h1aDJpUHFvdnNjb2hwWmpyS1pUYk4xdFoyaU5RVVFYR25GSmt4RW9IUGJLMk1QWlhacmhzckRqag?oc=5",
+        "date": "2026-12-16T13:17",
+        "source": "Bloomberg.com",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビア、アイゼンコット氏のリヤド訪問を条件付きで受け入れる意向",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NUUtXTE9iVmhVTDRYczZaQTZoeGFHTnV5ak9XX3Nwb19LX1o4aHJkeG41ai1Wb0Rob0s4blZBa2xGZEt6ZVoxYTJFRDhXS2pMRV80M3RDQQ?oc=5",
+        "date": "2026-12-16T12:51",
+        "source": "Ynetnews",
+        "category": "政治"
+      },
       {
         "title": "ホセ・オルティス選手、サウジアラビアのロイヤルズ・フェスティバル・カップスに参加予定",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWm9nQl9mNXR1WGdGTWVNMTVPV084M2VIUGVldWlueklZR0x2aUk5a0QzSVRKR0FuZElEcmh3T09TeVZ3UE1OdDNwNHo4MERVcmhnV3Z1TzRZNjhrZVpOTmhNdk5jZ2l3RXdMa0xCbkM3QnRWUXVGRERLQnVEY1prMzB4S0JyN1R0TnppVTZpejhzbXg1Nk5mSU0xX2lQaVFNUV9GU3pjVEVkTkUtYUhTQzE4c0pVYWxUajFFNTZQaEVMX3M4Ync?oc=5",
@@ -134,13 +176,6 @@
         "category": "その他"
       },
       {
-        "title": "需要減少懸念が海運リスクを上回る　油価が4か月ぶり安値",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
-        "date": "2026-12-15T20:27",
-        "source": "Reuters",
-        "category": "経済"
-      },
-      {
         "title": "サウジアラビア、ホルムズ海峡迂回構想を推進",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjBDb3NqQTZlaThCWHdVd0lrSld6N080aU5TaU5ad3I1NUFyUFplN1QwZjdOYUE0SDBobXpOcU5uLTljTXpEa3h5QlpudmtXUzFZcGhaVWJ5dHhsT3R5X1poRDlYNE9aaC1qdFdQNTBTT1lMTjR0d3RJcmx2RGFOTVNWVk5iOGZ5bG5JcGtmZ3d6amp4eUNtVVdmY0h4WF9rbUROOFdlMFdRUdIBrwFBVV95cUxQQlVCd3hFZUEyMWhwWGdsc1k5N0NGM3RoSk8zS0pPckFWczhkc1VKZmtjczIybUt5aGxDRHBfY1J0S05zdTc3VjJfanViQzU0NGdyLUlTZllRNXJtSm9xSHVJTzRUemphOEN6V1dDejA0anZKZHFoWWFvczhvSFFUU2pCY013Nkx3S25ldEg4cUppZHBMSXpsdC1EOFpfZEJaT2FvN3VYTFJFVE5QSFAw?oc=5",
         "date": "2026-12-15T20:00",
@@ -153,47 +188,61 @@
         "date": "2026-12-15T19:37",
         "source": "WWE",
         "category": "スポーツ"
-      },
-      {
-        "title": "WWE、マニア開催地を正式発表 MJFがサウジアラビア抜きの日程をネタに",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUpoa1ZKQVR6d3VtWEM2WEhnUGlDS2VDZFRYbjhua0NwaVdZcWdVZjROS2xEbEZEQ0ZGaG1PaXJzTTlFMzR0cnZOYzFvbFZILXMyUG9KRUctTFVaUjBkXzA3ajVPeXE0N0pTbEZGUjZhZjVaNUhQRTZ0MEtTWFEzQXRYM0lWczdycG4xNEVwR1BORGFCcml6OXBkWHpMN3NNQ2xTdW5zeEllN0lLNnJ4eTVuOA?oc=5",
-        "date": "2026-12-15T19:34",
-        "source": "Cageside Seats",
-        "category": "スポーツ"
-      },
-      {
-        "title": "WrestleMania 43の日程決定、WWE のサウジアラビア進出は不確定",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1B3NDRtRlMwMEJ3U1JZUk1pYnphM19GOVNVcWhqdWwwV0VJZS12NkxRdFlidXFLU1M2RGptaHdfWWlJSUJpbjVpTldTcVNlWFJKelpjdHlGNTZGdC1uZGF5ZXluTXBseUhOWHF2TEdXZFQwMGg0RE5xT1k5ckRaNzcwM1hMR3lPczV0cElxdVV2dTNJYlZKMXVUWFN3Nkt5a0E?oc=5",
-        "date": "2026-12-15T15:44",
-        "source": "USA Today",
-        "category": "スポーツ"
-      },
-      {
-        "title": "サウジアラビア、リヤドに向かうフーシ派のミサイルを迎撃",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZERmalh0UE5sTUFqcENYNGt6QXMxTldqd2xLUmw5bjR5dTJYVFV3bk1SMVc1VC1heGdQbDh2dnVrY0prZG1LQkdFd24yTGtqanBqNDBZa3N6YnlqRU5Xb0R2RHoxRXUxYklBOEFrVkk0bTFQaXByRmt1SFU3b3E0aF9pQkl6b28?oc=5",
-        "date": "2026-12-15T10:49",
-        "source": "MS NOW",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビア、安全保障問題が解決次第OPECプラスが生産枠を決定へ",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckFNWVJHZ0toZFNDbE54NjZVNy0wYkwtemFYZFdMNjNkQVZNdUlqOElZX0kwaHJCOExpNmQ4S0d1QXJtYUg3M2lrYTJLVG50T2RWOHJRN2wwb3FqTldaSEdMY1FDR2Y0eGFocWUwM0hiZEZhb3RiMjUtb1QtMW9aMnV1eFphRFZVek1Gb3Z0THJOV2l2QndsSGFKNENBUkZuZ2g3Zi02VWY3QmhOdjRMWDItWW5ERHV6X251TzE0SQ?oc=5",
-        "date": "2026-12-15T10:40",
-        "source": "Reuters",
-        "category": "経済"
-      },
-      {
-        "title": "噂の話題（12月15日）：サウジアラビアでのレッスルマニア43、ジェイコブ・ファトゥ、ガンター推し、ほか",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZm5VY29wRE1mX0FrRkJBNm5yYXJXRDZRSHVHUVdENXd6TEJ6eUxuXzFLU01hQ3JreHZBT3VVYU1wOUwzdHp1MUhlZnA1TlNYUGJZb2lVYkZCTGlTeUFPS1hWamtHOWduMzd2VTZIV2pxd0d0SHlPUGdTaEwtSjNnYXMxSS1zVVRkTC14eWU4NlpUQlgyZjdDQVJaeTZSbUxLZTVlYm52YlBLVm9KWWdWY1lLVzczbmZkWmZuMkJJM3lSQWVRQXJRdHRSdG5nbUlsNHRF?oc=5",
-        "date": "2026-12-15T06:00",
-        "source": "Cageside Seats",
-        "category": "スポーツ"
       }
     ]
   },
   "news_ar": {
-    "lastUpdated": "2026-12-16T10:29:05.939204+03:00",
+    "lastUpdated": "2026-12-16T22:54:39.482570+03:00",
     "items": [
+      {
+        "title": "サウジアラビア、司法制度改革の85項目の取り組みを承認",
+        "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPSkMwZHVqVmZwU2JQc0pjd0VVZ2xiSUprelZGaXh1eW1kS3FCM2w4YVA4bWw0RWM4OWhEb2U0TWNCYzZZaUZsQXlUcHYzejBBSTNBWFR0OEhNNkM4SFZMNGZRNEZJQTItakpLS2VCRGMyVlZDaEFBVlRzSnFOVDBGR0wyd2ltb1pBWUZuenVIVjJ0QnhKcjFLTHpobS1oLWlxY0xwSHRWaTdYQXNuaXJ2cnF1eGp3aWVBOGR6Z2IxTDNBbHlQUjVpcUtMQjZFRW4yQmNIcWJaaFNpeEY3QW44ZXVJbFB2UGZRUkZtd0pocFpFRTB6SHN6ekZuM0wwd2JwamVZeEU1UDcwTndVRHdUSDRub29kQVhuOFdjZThpNmtXVjBSLVZ6cXlsS3N4T1hiSWVQSklrMTl5YkR1cm5yWXVZT1ZJajJ1Q2F0cGhKWXpFeW1xWXZsRW9YZGF2aWQ3bUprVEtGNmp0V2F2TXhIVVg3RW95UmZKN0FTdjM5TE95cmZCeWJQX2czOE5oUkgzaGVXV3FzM3JGci0xY2NMX3c2Mmw4a3d0VzZJQTBlSmZxS19SSENDNnpKYVU0MFl1QXdzUm9aeDFHbERRYmZoal9MWVp0eGRieUZDMUR4NTNBTWNZRlFLZVRXaUNvNlRDZnhjXzBDRHFxa25ON3BaRF8xNFhzaDg5dURLbEhuZ2RUd1RBVnJYeS1ZcEdTZ3JQS2ZrbWUwNmV4dTBpQlI3RnZVVVlCMTh6MDZ6LVhWcFdhdzhLTDdCZ25sY2NleHpCbktjVmxzSXJ1YXpHNEpTZjV5cDhqY21BTmw2ZVBwWS02UWpFa1A0ME9VUFFrakRqc2EtT0l0ZnJ4bVg3ZUNrb0JFZGVHTWw2RkRQemNydEJKeThTUmFYLThKdw?oc=5",
+        "date": "2026-12-16T19:32",
+        "source": "الشرق الأوسط",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア、2027年に向け高級ホテルが世界的地位を確立へ",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1kcFBsemY2NllTYkhGdWpkdEIwSjdNVHpfWlhzc3BvZWhCOVBWa1o0V0g3d3B6OEtHTzdwS3RTUTJUVTZ4LWJJ?oc=5",
+        "date": "2026-12-16T19:10",
+        "source": "صحيفة سبق الإلكترونية",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビアでソーシャルダイニング体験が初めて実施",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaVNFUFJ0OUNZQ08tX1JkOXRpUE9EWjhpNDlZNFpoVWtHNFpUOTVmdk9xYkloZTZ1ZDlfWEd4V1NjajBYT0IxLVlGTl9jOS1DOXNpbHBjc0VpUnczcWc4T2FucUJ1RU44cDJBVkQ3WGJQUGpGYkx3UWMwc2JHaU9xOUVtOWtPdlIzYUc4Tk51SE52Z3B2OWJIRlFrU0tHbUlPQW1YSzBLTFZIaDZpT2pwRnhRTG14QnZ3cVdHeEtaSFh4VkhmTlQ4Z0J0TnhGajJLNktqbm9VelpfeG5ZbWxKNmpuN3pRaW9CNG1VbXN2TUgzYlZydmtoeQ?oc=5",
+        "date": "2026-12-16T18:56",
+        "source": "صحيفة الوطن",
+        "category": "文化"
+      },
+      {
+        "title": "サウジアラビア、ジッダ港と中国・エジプトを結ぶ新しい海運サービスを開始",
+        "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxORnRwQkRlY29FbFJqUjRKRWtUZFZYOGJBdGszamdSVzJObmlqUzVaSnRqNlVqLXpkTUV3ejhhSGxZelhPd2ptR1dfMGNfcWs3akZNZnVUUkhzbWg4QlNiTTRlNlE1aWpNM3pWTnRPRWQwYUNmZlR6M1RSdnFyeFU1MnQ0YzlSYV9VZl9rcHFqSkFDUVlJTnhzbVhlLVc2bGdZVklYTUFXbXBkOXA1ZmRJYkJQcGVxUk8tNmNrV2I1S0VELWdpemlFQmhkRmZUSk5heWsyMWdZd1YwMGF6QjRpZUpLT2p2RUlPQ0M1X21VRFVXY2ZrYjAzcGhxUXhvSkxFTUtlUlAyZFZFNVlGSWhtdndMTEVSYTBJMkdNamtLSmVrOUZSZ1NUc3ZqUzZkeGViOW9TakhSWWlvalZxLWc5Wm5SYVBZeTJRaXh4cjY2VkZJSW5SRGl0WE83X3NMNU42OWNkM2NxZlI2blZRbmtHX1pnY19RcGtoMTlpSy0wQ2tIQUJtOHQ0MXpzcU94YWktVEpVV0V1THp6cmpBcngtSkRNdVRiazRGejRFXzFiWklUWklKUVU4Y3RlbkhFRGQ2S1U4MERqR1I5X1FwS3FzcHJib1BUUVBnajlwRmJmQzVQdEMtTlRJcnVia19YTkhINGhkT2RFVHgzaC1nZ2I0eE1iN3JxVk90c2d3MjdvMXFwTElmdW8zSFl3TVBIaUQyM3RwVjFR0gGrBEFVX3lxTE4wenZvUk5Mc1dUZzZMMjhmeTRVaWVLVU4zd1EtcjlETHZHT3YyaFhhX3MwVmdMY3ZfbEhZTjNsZExhMTVkRkwtdF8zNVRBOFhacnAyZVM3S1ktM0o3Z296MU5fWWx2Y29sNkt1MW5ZNnVIR2J0VVNteG1UVnJfT2VUYzdhMlFjMlF1YVhQdHVScmtiMm4wSllzLXVfOXZNTko5NVdxM2k2bk5ZbFM0TVBLUDZYaDgwdllVUklWYTZ3Q211d1Z0Z2dKQmlvaWtVR0xVNy1RYWhEbjVQdXc1bEx2VmI0U1JaM2kxS0J5VmxXQlpQM2Y0U3pRSlZPbUthUUZZLS15anFucmI3WVlCcGhHMWZMRDZGcENZUDNyY0pVTkhESklKZnpIU3ZLdUJxVWNINUt6TmpEWXRGTUNKREVyRmp0NmpqRzRsX0RkRVZ0cEZqQUREZmNNMVZIb01qM1NMQU9ob3pJeWJ5Y2s0b2YzN3dwVmZpNkh1d3VjSThCT1V4QUtPdUVEYmRJc3RyM19VTWxFZTkwMXNOR3ZMSFYzYzByRVlZc09WZ1JHTDhCdTl3OWd5aEN3ZFNfdml2U3dwaV9HYWdLcmR2R2kwR2tzanAzYnczRi0zTk05Rm5wUmlxVk9MaUlLWWtsaHN3ck9IMHk3YmRaX0FCYlY2eVB4MHhsNjNJRENYNEVFX3NpMnZQZFowcDRuRFpUcXVJMXBBaTZYd1FBNVByVQ?oc=5",
+        "date": "2026-12-16T17:10",
+        "source": "العربية",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビアのバージン・モバイルと「SOOB」が次世代向けに通信市場の課題を提示",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6b0FFaWlCeUlGZG5mVFpiZTd2aUxVc21TR3pXZXVqR0U5dDV6Qy1MRm1oWVZibUZUTTRlX2ZjNzZVUGtBY0tJ?oc=5",
+        "date": "2026-12-16T11:01",
+        "source": "جريدة الرياض",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビア、2026年上半期の観光客数が6120万人に達する",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51TkQtZFdyODBzYVcyOWthYmFxQU8tbFZrcEJTUEUzX01uUDE2MjlkWWR2VTdrNTU2cXlGUmJMYmFLcWZVYUhVMTBmWEt4WkxROWZIMG1TWU54YTMzX1dxU3dZU040TDBETkE?oc=5",
+        "date": "2026-12-16T10:54",
+        "source": "Argaam",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビアの象徴、アラビアオリックス　イマーム・サウド・ビン・アブドゥルアジーズ王立保護区で",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBYbTZyY2ppUEhESjlQZUxLNkpRWXY1TE9XaXVwY2VJMDFGTWhoTC04aXd0Y3JqQkF5RjE1ZjF6Vnp2endycXc?oc=5",
+        "date": "2026-12-16T09:25",
+        "source": "وكالة الأنباء السعودية",
+        "category": "文化"
+      },
       {
         "title": "サウジアラビア、対抗勢力に対して破壊ではなく再生で対抗",
         "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNQ3BJM01kaFVmUWZobVhaVGg2Wml2RGkwSUNiRm9Dck9tV3hRd2xLQW5FaFNKR01MNXM0dS1STEFzdmNnZ3FnZnFEbzNfb0lWSUZQT1VwWlFBOTNqN3hDTnhmb1ZmWThZWEIxLXhGdmROOUo1R3NTdGZIQlVCa19BcXBVdmMyR1h0cEUyVzhRMnlFbmlqWGVOakw1Rlp5bVBsRVpnMTZvLTdCMFZuYTFPNmZKQXFVTWRaQVNFUUt0OENxc0VYQ3VLU1hIQ1oyVjNidFpzd0MwN3dzc2xpX21CSFF1YmV1R1pkaFRyXzlEOHUyN09pLUt4QmEzc05xU29SaVVoNkdOR0phcGhfaTRpTGVTS05ZVnB6ZzZ6VnZmOUxoalFUTURieG9fM1doMTh2dzVsNXVMV3hQOXJfRFJr?oc=5",
@@ -214,61 +263,26 @@
         "date": "2026-12-16T04:49",
         "source": "العربية",
         "category": "経済"
-      },
-      {
-        "title": "サウジアラビア、公道で通行人に迷惑をかけたエジプト人出稼ぎ労働者を逮捕",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlA4WmhaVTRPTWlaUjVKd1l3Nk9xQ0tvdWp4a3BJT25NZkFhUncyZmtyUVpYckhOTXdaZlVHaFQtQ3RDWXd1cGJWZDMwbmlJTEFUOE5FTEtBMVY5OWllTmNtYWdnRDM4SGR5d2Y0Wk1CcWFqeG8wT2ZvZ04yQU9ieC00QUs1SFhlTW9veEZBMWFVdkdjbUE?oc=5",
-        "date": "2026-12-16T04:18",
-        "source": "CNN Arabic",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビアの「スタート・スマート」が10周年、起業支援の一大エコシステムへ進化",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tQTZwSXZFSmtKWEpDZ20zM254eE9NM1Uta2tUd2dIV3RQcV8tYTJ1ZTh0VDYxcmVqVE82RUhpbDhkUEJvV3Jv?oc=5",
-        "date": "2026-12-16T03:52",
-        "source": "صحيفة سبق الإلكترونية",
-        "category": "経済"
-      },
-      {
-        "title": "リヤドブックフェア、サウジアラビア方言の理解におけるAIの課題を展示",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8yRFFPeWFPNl9rWEp3UFdZMWNCMmQ3dE45RGlXRHdBaV9SY2oyUTFMYm4zUTdNVG5XOGdNM3dWM0lJMm5i?oc=5",
-        "date": "2026-12-16T01:46",
-        "source": "صحيفة عاجل",
-        "category": "文化"
-      },
-      {
-        "title": "サウジアラビア、2030年にG20議長国として首脳会議を開催へ",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yaF9pTWxTdU5zYXlPaDgzdmo1ZUtIMXNaMk94N2g0Q3p5NlhmMUF3YnVLLXJpa09rRUNweElWeWRzZUlNTFg5NnNTUUk0SGRjMEHSAVRBVV95cUxNMW1MN0ktMTRHbmtwMDhqX0N3bTRaelVuQkIxbjV5TjlJM1lQNGdSU3lUYm81WHZyR1R5ZlEydE5hN01yM0pqOTRCZGh3X3JpV0JjUXc?oc=5",
-        "date": "2026-12-15T22:24",
-        "source": "عكاظ",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア、2030年にG20議長国として首脳会議を開催",
-        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNWGZsbW1EejJLVmJUc19kampORzRKdWlPang2bkNWUU5UazdUNUFpa0EwN1o5blhoOWtMZ2hRQUVlX2JNS1dzQjlSQS00ejcxQWhiUkdnM0dyOGhBZU9OemdiY2ZCdmt4QnJIM3lrNnRaR2N1TF83RHBnaDlpUmJGd3JNSlhYaFhqWDdKMUtsNElGcDQ3MXEwT3lfRXA2MEpMMldGREtOZ0VhMDlrbWNhYnFabkZLTnZMNXBGRVJYUEs1ZWRDX3RiSG9Vb2pBbDNJRUNJWllRVXQ1MDJUTElrbG14NWU5Tm9YQXgwNnYwU0hzTUthMkdRbWJ4QWZESE9XS19SWkdwbzZuOXFSbUozZU9qbFhfeHV4bWtMdktTZHlJbnNBWW81dHU2dE51Ni04R0Vac21naWtfU0oxdnlOcGFiRzdsdHFULTJYeUhhaV9jZ1U2UVdqYVFfOThobERZVHlQLVpUWUdsblAyQnY3MnlOd2ZXdjlhOWNBbmJuSlBtT0RRTTU4NGQ0dHRkYnlpRzlYZVhpb3Zld1F2Sjdsc0N3blU0RS1nOEtzVzhabXFIRHB5TF9RSXo2ZXJJWlBqWnpWUklQd9IBzANBVV95cUxOV0l5MTJrTktROXZXc0Z2VEJPeFNNYnBiY1BNejVlek5wZmZjRVBVek1nRk1wM09PeXkzMnI1NWlFcURxVEZYbUc2MXEzckxaTk1KdkF3UVhYSG9IYXlVVDBoMXp4OTQ2bERFd09BOHlLSFlocWI0d09ORHZZdlNKT2xnQ3c3LUcwQkZYZjZBazQzd25GLTFUOWlHa3N6d2tPRmZsLThBOXdsMlZ5cU1JT3JtWXFXeFZjQy1vQXBERlMtd0JHRGFadTUtMG4yU25Bb0IwaUxaYWZWOHI4T2x2aTd5T3J2OUZfeU9mRkRSSzlWUnpCQk5xeGtzSFhVeWd6LTV3UHdfYmp6ZjZ6bHhNXzduQzByVWx1b2JFVXVKZUtTazhYbWV6clJKckZaUWoxZ0VjVHBEN0k3LV9OTkQyV00yeW5MNHc1UkZXT0UyUXNtaVF3SXcxSEVxMURUTmh0RVpzZmRCQWpVQy0zdEhJdkJsYTAyS01jMUtrb2p6UXBoX0ZpcUF0cmJSc2d6d1ZoLVZYMGxMNklndmVZREFpaVl4SnR4bHA5V3NrUlYxUllWMFlLVUd6VjhITzlfUl9nWU5Yc2l5QS1PYUlF?oc=5",
-        "date": "2026-12-15T21:24",
-        "source": "العربية",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア財務相、G20サミットで米国との経済連携強化を表明",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5raS1majJHRDN0cHBTSVZIaG5qMEJZdXgzdXBRbmM3dDd5TWJCekgtQXU1T0FDckFmQ1FBRHlnVV96WGNuTkNB?oc=5",
-        "date": "2026-12-15T20:05",
-        "source": "صحيفة سبق الإلكترونية",
-        "category": "経済"
-      },
-      {
-        "title": "フーシ派がサウジアラビアへの攻撃を実行、サウジが巡航ミサイルと無人機6機の迎撃を発表",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zUklfQURONXY2d3ZnXzNadUIzdnlrVjB3b0x3NFNKZklxNnFfcjhVT291aWxoZFpoT1VtcGdNWDRYRTNHV3M4dVhFUkZZSjhCdkZWeVdCSVZxZ2VsLUHSAWNBVV95cUxPUUYxc2c3ajBfZnRsS0lMYmpqd25JU3VDZm5WVm02QWVmOXF3SmtUVjZjWXktN1c5SkkxX25zSDhHSG1VY09jR2I3bngzWnYzY3pRUms3QmJGZGdtWUpnVm1WcjA?oc=5",
-        "date": "2026-12-15T18:37",
-        "source": "BBC",
-        "category": "政治"
       }
     ]
   },
   "news_jp": {
-    "lastUpdated": "2026-12-16T10:29:05.939204+03:00",
+    "lastUpdated": "2026-12-16T22:54:39.482570+03:00",
     "items": [
+      {
+        "title": "イエメン外相、フーシ派の狙いはマッカとマディナの掌握と発言",
+        "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQQVFPTEJQbW9ZVXNZSDZ0QTBpVUVhWl9Fa0w0b1BNWHlyMnhPMlIzcF94TUVMRHpVd3EwX0d1LUwxMzJhR2EzMmZFZk5rVUE4Zl9PNkxlN3lxOVAwRzZNMTZsUTFmU0hyRGhVY3U1ZVpzak9TOUtiN2xlRlRjTG5sekRNaElzcmIyWVpLSDNTQWl4UllzdzNvb1FrRWVDZ3lZbEhQZUxxYjEwVmk1U3FGWTdjTVpXcXkyM2hLcHhVelUyQVByUU9GcUZRZ0hlY1Y2ZXdkR0tmTTNKVWJFR0hzRWV6RVQxWTlrRmwzWWR3Q0JubjlRTmI2ektBX3U5YzVBSkkyQS16VEhqa0lVMnhCbF9CMzN4QlBGbUZOak9xSHlrdjhDQ05QV2dFRjF6dy1mTG5nWXhBdmtCUFEyT3FIbndLRi1HYl95MjFVWXpROWcxUVlXM1diWGNvZ3gtQWRMWWVENjdjY3MwdnBjczlLUkhiclo5NkczdUZYT3dYdC1vVlhCSnNiSng4emFueUhtdEVYZDZFV3ZpX05oTlgw?oc=5",
+        "date": "2026-12-16T19:48",
+        "source": "アラブニュース",
+        "category": "政治"
+      },
+      {
+        "title": "香港遠征明けの菊花賞馬ドゥレッツァがサウジアラビアのネオムターフCとカタールのアミールTに予備登録",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1TmRvV25DSFBKckJqMWRDUGF4RzJmY3RseXl2bnFsMDg4OWcxN1A2QjVla2ZHMlA0Rks5NHRPTTVXeVhKeHozdklwSFMzSW5VblJzcXFCNnhzSTJjVVpn?oc=5",
+        "date": "2026-12-16T08:46",
+        "source": "netkeiba",
+        "category": "スポーツ"
+      },
       {
         "title": "ＯＰＥＣプラス生産枠設定は安全保障問題の解決後＝サウジ・エネ相",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWV3UmpQYzhqLUwyV2JBZV9TSUwwdnExN0UwVW9HUlZxTXBHaVo3cHB6bXBycWhpcHZxUHQ2YzUtTEgtRWJnalpqNTdMQnhBOElHWGZvelpnRjhjcVU3ZUNGYVprbjBCUDhRRkNta25reGw1SjJnY1BfV2ZfaHJDMGxxMlQ2NkE?oc=5",
@@ -295,6 +309,13 @@
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QV0E4Qlc5Y0JVem51MmRNZWduSU93SThleUY0R1ZpWE5hdm5sNE9nMU9scmdkMTRKNjFkd2Q3VkQwUk1DdHNERG9wTmR3QmV5dHFNWHhvb2NvM0dCa0M2azNPWlZtSHJvXzdJQQ?oc=5",
         "date": "2026-12-16T00:16",
         "source": "日本経済新聞",
+        "category": "その他"
+      },
+      {
+        "title": "サウジ、30年のＧ20首脳会議開催へ 「ビジョン2030」集大成に",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnX1FKbFA4N0J5VGZHcl9FdnFqV1FyNUYwYkhJTWFSWXNlWC1Sc2xRNURPN2lBZFU5RFdTOU51MFhyT0ZGWGtDQWpZNHh6XzN5aW5kTW9lMlBNdw?oc=5",
+        "date": "2026-12-16T00:07",
+        "source": "ニューズウィーク日本版",
         "category": "政治"
       },
       {
@@ -316,27 +337,6 @@
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5McTJXbkVmamVIbTlDRHdjTm54MlRDeDlfSmFyeHR3MUtQVXFjWTE3M2RnQ3Rod3pvZEFJd1kzYVEwTHJmcjB2YXU1Y0lHZVJQUy1BeGcxVDZrNHRKOVM5ZTNhOENaYm1Gc1d5LVM0SGR4M3dVeVg4ZHFFa2Yyek0?oc=5",
         "date": "2026-12-15T20:00",
         "source": "Yahoo!ニュース",
-        "category": "経済"
-      },
-      {
-        "title": "繰り返されるフーシ派のサウジアラビア攻撃、石油供給は大丈夫か？サウジ側の対策の実情",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ndURoUFpuR1BDQUlLRW1zZzcxQVNCaFJuOElTN1pPTk8xYzZQb21qSjVIN3FJLUZWT0RCZndzbHRzbDRLU0h4cXJaNWNMV1gtUnpz?oc=5",
-        "date": "2026-12-15T20:00",
-        "source": "Wedge ONLINE(ウェッジ・オンライン)",
-        "category": "経済"
-      },
-      {
-        "title": "アーバンシックがサウジアラビアのネオムターフCに登録（サンケイスポーツ）",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9URjlCUTBncHR4QkJNNnRFX1BjYXhXUWE5cExjRVNwQ0k1ZTFHaDdheU9kd0dxNV9vZUVmYU9uZm9WaTNDOXV3d1lFaG1rTmxTdGJxRWlYMlBVdUN3amZHdUVYYnRPVmtDd3p4bmVGZlA4cUxzclNKZ0NrOWFQZUU?oc=5",
-        "date": "2026-12-15T11:20",
-        "source": "Yahoo!ニュース",
-        "category": "スポーツ"
-      },
-      {
-        "title": "アーバンシックがサウジアラビアのネオムターフCに登録",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWEVHOVYxMDlUelU1UlBLT1B1elBJeHlvbTJGQ0s3NzFoYm05Y3B0cXpwSjFndWlvZWUycGNwMW82bkF6VjlyOUtBN2pOdVZWdTNTT0p3V1g4YWs1Y3NfT2JfOEhucUFhbjhZM0NENmluaE45SHhlWi1IeENyLWp5NUVvTmtrQms?oc=5",
-        "date": "2026-12-15T11:19",
-        "source": "サンスポ",
         "category": "経済"
       }
     ]
