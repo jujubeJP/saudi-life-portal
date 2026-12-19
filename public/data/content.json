@@ -1,7 +1,7 @@
 {
-  "lastCollected": "2026-12-19T18:27:25.470474+03:00",
+  "lastCollected": "2026-12-19T22:20:00.198980+03:00",
   "security": {
-    "lastUpdated": "2026-12-19T18:27:25.470474+03:00",
+    "lastUpdated": "2026-12-19T22:20:00.198980+03:00",
     "mofa": {
       "title": "危険情報：レベル3 渡航は止めてください（渡航中止勧告）",
       "body": "海外安全ホームページ: 危険・スポット・広域情報",
@@ -32,7 +32,7 @@
     }
   },
   "news": {
-    "lastUpdated": "2026-12-19T18:27:25.470474+03:00",
+    "lastUpdated": "2026-12-19T22:20:00.198980+03:00",
     "items": [
       {
         "title": "大使館現地職員募集（次席（公使）秘書兼広報文化）2026年12月28日（月曜日）まで",
@@ -47,7 +47,7 @@
         "url": "https://www.ksa.emb-japan.go.jp/files/101122799.pdf",
         "date": "2026-11-20",
         "source": "在サウジ日本大使館",
-        "category": "社会",
+        "category": "政治",
         "is_safety": true
       },
       {
@@ -117,8 +117,22 @@
     ]
   },
   "news_en": {
-    "lastUpdated": "2026-12-19T18:27:25.470474+03:00",
+    "lastUpdated": "2026-12-19T22:20:00.198980+03:00",
     "items": [
+      {
+        "title": "サウジ主導の空爆がサヌアを襲撃、フーシ派がサウジの発電所を攻撃",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUmJTMExGcngtOVltOVI1MXNqV2Rqa21VYkIxZDJrRi1ZTEh5VmRGUDNldnVEaDdwTmlJT3h3NUU4bjgwZnRSOWsySE5XZDEyUFlneTlCWmZsREY1VW9aclkwTmVobU9XQVl1T0xZc1NVYm9ZREt2VkNOU1Z0Q3E3dGxTMnRSS1VPNXl4V2lQQ2V2anp0NnZwbzh2WVZkalA3OHBaNXhBRTBUY25yVlhhNXloaHgwQU1NT2fSAb8BQVVfeXFMTnRXc29jZ0l0UHNzZHJjVDB4Tkh2eFNmWUtoOEdfUV9YXzBfLVlZWHpLeklBLXhCa0RPSVJiQm4yTGhlOFdFMlI3MFFpM0UzMDN0QWJuSE5IakpHUEU3N1d2OVdydTJ0bmhxSmdDOTVGZV9MSDg3NGNvc2VtblVfd2xxeHc2bXMzSFRpdi1pZjlsMXppT3ljUzJBNTlTc2hoY21RQUZoa3Q4YzdyOUpfMjRnUWZBNmVOUTNTOWhlcVE?oc=5",
+        "date": "2026-12-19T17:19",
+        "source": "Al Jazeera",
+        "category": "社会"
+      },
+      {
+        "title": "アフリカの分離地域、イスラエルの独立承認を祝日に制定 中国・トルコ・サウジアラビアは承認を拒否",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWmd0NWVJSkc2YldOU0pUSEpXY2V3cUJucEpfdk93a1MteS1ZTTZOV2tKNDhEX1VRdWpneVhEN0lKRGtXblUzYjFvUVlRZzc1UGtMNmt0bG92UTc1U1k4R2ItRHloQ19pMUgxcTNMcXJCWWRJbUlJeUdrVjdpd0hTVkpjeWRKRnU1RU9TcWhiMUVRbjhMZWZrRGF4U2d5QUtQZXEtSnAydjF0a2lveGVlRXhTQ0M5bjFBR1NSOVg0ZTVzSHQ4RC1LbjR5UzlpVTJGZklz?oc=5",
+        "date": "2026-12-19T16:38",
+        "source": "Business Insider Africa",
+        "category": "政治"
+      },
       {
         "title": "フーシ派、サウジアラビア南西部の発電所3カ所への攻撃を主張",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlF2cDJSSmV6ekRoZnZQbUJoRmxQNFNMNE1oMzAzcnVnOTJ6WHB1TFZtVllQelFtQU54WkZGWXVUOEd2X3pxSzNOVWVNazRDOER1dzl1Zi00ODFCLUphcjBiOTNNSlhkR3luaTc5d3lEa3VLanVMQTFDel9QSm9rRmNFWkF6VERFSEN2d2dRR1plRUVKSEx6MlJ4enBvV1NTWHFLZDVacnJWazlETGJtQlRBeU5WZw?oc=5",
@@ -141,10 +155,17 @@
         "category": "その他"
       },
       {
-        "title": "サウジアラビア1週間の旅—アルウラの古代遺跡からアカ海での潜水まで",
+        "title": "サウジアラビア週間旅行ガイド　古代遺跡アルウラから紅海のダイビングまで",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CSGxCcWtGSGlQZW1GcEhITnM5Y2dJMGRZczZQVl9hM3JaVDlkZ2MzVkF4OWRMR2NvSDJ4eTNoaXdMZDQ1S1lEQ2REcVRVYVR3c2xWX21NOHBzUS10UWE2MHVkelRwRUtYcGpYMA?oc=5",
         "date": "2026-12-19T03:44",
         "source": "Travel + Leisure",
+        "category": "文化"
+      },
+      {
+        "title": "2026年ロガンの迷発言？",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUU9KWVloTno1WE5fMW9rLTFOOUtEM1EwaExPVVdFazg2T0ZkSlpEZFhpOG9QUUxPQ1RmRE03dWJCY2p1QkhsRnRTYk5zVVpoN2ZwY3JxZUlaYmtyOGdfcFg4RWJadGVlWmVlcUJ6WTMxUlRyUEFWcHktUVRaR0xsc3loY05CUGRwT1BCZVhldjZOZVBmdTkxZnZWS2RzWTN4ZkFVaUxwNHgxNFBFRzJxby1DZ0JlM0RHT1dSODV1VC0td2lFclFwWF90ZXVzOTRmU1lYNA?oc=5",
+        "date": "2026-12-19T01:30",
+        "source": "MMA Mania",
         "category": "文化"
       },
       {
@@ -167,39 +188,60 @@
         "date": "2026-12-18T15:14",
         "source": "Middle East Eye",
         "category": "その他"
-      },
-      {
-        "title": "ホワイトハウス、アイゼンコット氏の政権下でのイスラエル・サウジアラビア合意を模索",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkMGIwdUtyTG9JOXdlV3JtLUxhQnBwSlc4UWZjTzBvOVVQUlVidU1DTjVyYS1yU3VRRGtlcEtsd0NTMGdGSGdfWVZURFhIWThMcXppZ1NJWEhIN0s4Q19TXzlpT1V2N0tqQ3BsZi10ZldFOXhm?oc=5",
-        "date": "2026-12-18T14:15",
-        "source": "MS NOW",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア、ゲーム大手を設立",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV05NdFdBcE84QmxQTm9kWmRobjJFRzdIX3JZMzJEcEpTcHFWSlJQb0QtWV9KNm1JSzVENDRDc2Zrc2M4WHVwSjRwWFpxZ0ZQQ2tFWmFqMW1jYWtLNUxrNWljdXlybk9WT0dZTEN0Mk4xWGk1dV9UZ0s1QTJJZFVYdHBRWWR5b0RjYlNkazBTM3FINkhkc2V6dWk4WlE4QTMxYkE?oc=5",
-        "date": "2026-12-18T12:55",
-        "source": "Semafor",
-        "category": "経済"
-      },
-      {
-        "title": "核施設とF35戦闘機 イスラエルがサウジアラビア関係正常化で得る代償",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVMUN4ZXVtQ1dTYl9NY01NMTY0cmpOaGNhSEZhajFyVS1rQ1h5UE1ud0Z5NWpsR21wVEpEXzU0dGhSNEYwbnlVYmZOTVZnLXZzTS0zQ05HcjVFbGI0SUswMHZqSF8tUHVJMDFnQURtRQ?oc=5",
-        "date": "2026-12-18T00:51",
-        "source": "Ynetnews",
-        "category": "政治"
       }
     ]
   },
   "news_ar": {
-    "lastUpdated": "2026-12-19T18:27:25.470474+03:00",
+    "lastUpdated": "2026-12-19T22:20:00.198980+03:00",
     "items": [
+      {
+        "title": "連合軍、フーシ派支配下の港へ物資を密輸する3隻の船舶に対応",
+        "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQZTRCNHI0R016aGxQMEdfekt6WGc0aXI4bC1mOGhQa1lDTlF3TkFIaGlPT2VfZHp2Vm1EeFlBN09oSERlRXFhZ1N6MUotcjRmLU9BNFlFYXd3QWpaYXoybm9vMkpNZzdPeS1heHM5UmFtbHk3bFR6end6SC1uNWM5WXQ2aHVCWktXcU13Wm5ydWZIQVVQVW5lS0M1ODBoUjVyS1BDM2V3TnlVRFBaVFFhaUc3d3hUWVZibGdnUkhxUzVKUVZ4Rm9UV3F2VEZDN0o1S0FRQlVraXRHVXFOYUlGTnVvMHR4SjBmRHk2aUR2V09YdGFtV3BySzJ2US1aTHV0VHJMcklLV2htTFprd1dBSnBvQXFVWnkydW02dmIzZXh6dGFXbXRjVjlUZmdtandYN1dzaWl2THRkU2k2YVJKNERSVjJRVjRMaFZwLWdRVjJod25DNUE?oc=5",
+        "date": "2026-12-19T18:45",
+        "source": "صحيفة الوطن",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビアでモバイルバンキングアプリの利用が拡大",
+        "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQMjFwRVpQZ09RUEUxYkp3YVoyVGJDc2hkSEUzbXlYWVFGZy1jRFpGaXhHVzN2T3h4TlZXaTdITEZUcm8xR3ZYTFRoaVZXc1Y1aG5zZk90cGhLaHBfdkFMUmNoNU9mN3RiVkxWTjNwMWF0Qy1KR2Y3NGdPZk56TkV0c0g1bGlwaFlXT2RPWmlXMUpLLXctdElxOEFTZS1vMFJDeklwSExNUEdHQzladnByZFAxYTRseXAwbkx1MFc3Y0R0Sm0xZFVsUVlHbEtIZ2lfbURSYjY0VkE2YW5XazVRLVJ0SE9wWHdJY2FVRklpWDdOTkd3NE9hcVNVS0ZZNVBHVmF4LVRYTF9nS1pwRDYyU0ZvMkNjN3RpOWVZZFFBazRWSmctZHg0d1c4b1VlZ0dFYmlwc2tqc0Y4WkV4bGxnQkI0N3VuNjM2MS11SWxSQTJuOE1JUTMtSUdLbjhETWhlNVZSZE5mcGVBRnNyMC14aFdHQXlpMTczRk01bmVCbjNjMkpIeWY3LVpnVi1VYm00TVE1VklUVnlHdWljcmViTXhqaFdGRHE5NWZBYWh2b1lQeXMxNnlOLWJTUzlJNldmcF9fZW40MllBQUpKSC1wb1k0OEQ0UGVEM0I2cw?oc=5",
+        "date": "2026-12-19T18:35",
+        "source": "صحيفة الوطن",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビア女子代表、日曜日にマレーシアとの親善試合に臨む",
+        "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNaE5QNmVGYUd1YTdWaEFObmtkVUN1YXpSUExSLW13UWZZeVpNY05mVVZSODVGaEkyRWIzSWlzMGRGQVJTZmtWR3J2RlVuYjFlMGlfY0R1b2NwSFZ1S1puVk4zOHI0YjZZX1RJQzFXS3VzZ1owclJVMXNrWGt6WGdBNVFSQk16ekVvQVNKYzlEeWxxSTJteUlMYkIxdEZ0T0tiNVk5Xzh3NDd1TGVZNEFleVA0NmlaTmt5VFJoWlViUGcwbzVPRE1RWFFaOHBGX1F1NnMyd2Y0R3Z3ejgwekRZSTFqYmgzYUh6MXgtVUhZbjJSXzZyUERyU21SaDNNVG9ZLU80R1NWVHpBcThTcUZBclFpejNFckhjb2dialZPcC1WUnNIb2dUZHluZE5YN280ekY1bks2c2J6NHBkeHlZVFNFTndZanMyT1lGaHUwaDZ3RTZNNDhGUksweUlQakJuRGJhdkNsR0hhTTc4SnpUYW9FYjYxc1AwTUNVby1mdm5tMEZCeXFoaUFRQVVobjBsVGI5VmJfV29zaDNHWUlSaGF2RzViMjdSc1FteU1MdHQ1X2tjMGlwNkFxV3RjdVdnOTVwd3psS09jdjJnMGVxXzhTcldKMGk5WmFZZUdZY0J6VHBHM2tha3MxcU0zZURZQnBacFY0R3ZiVUE?oc=5",
+        "date": "2026-12-19T17:42",
+        "source": "الشرق الأوسط",
+        "category": "スポーツ"
+      },
+      {
+        "title": "アル・アハリがアル・カドシーヤを破り、サウジ・スーパーカップ決勝進出",
+        "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxOUFZRVUpMU2JpSmp2MGZXM1RWTGI1UFYwZ0p2U2N3X3RPV3hIMVhQUzkwM3ZLMFo1cFBBNE01QzdMUTAwZVQ4ZTJvanVnZms3MElsVXkzT09pRHpiWFZJUllGR3lLMmYzY01PdTFpTkFrQUk3M1FPYW1HT2hQZTUwQ2JPYzY2eG9OanpLNlRuZEd3ZlNRWk5CTUdFclVPWUxrVnRoUXZsT3N1VlJvT2hJWnFuQzBSZDI4a1NfUEFQZDNQeGV4V2pPeGRiYWI1Rjl4d3o2RTJRazdmWGhfNkhXenhjdzZ3WDdQcGwybTQya2lfOTFXMW9lcHNEQ1A0NkkxVzB0VVJiTjRTbVU0WUJVcndVM2ZzQWRSMFNkQkVSN0taR2ZPTWtEeGpzbWl6eXk5WjBEbms3ZmxiOV9CVW9fcWtBUmxITkxrTm9Jekt5M3pCOGRJdU1JWTlGOFk1eVhJaVFpWkZwcThwYjN6T1MzckpCTWxzbUVBeUdNelhrQ3E5SndPRUFJbHpuRnFLTzBYTmdpcEFWT3l5UV9iWTM2NkdfeUR2SXdnS0lKbHJwVHZESnR6eVNVVl9NNDBCcWVoWjZmTEVjODgyTEZ3Y0xQRGZPOUdiQzVBUjMxUnJvNHNkNzJYdmN2adIB7gNBVV95cUxQRHdaOUhteDI5QlJnVkRaN3F0UTRuMFhsLTl1Y3k5VzZ3WEcycGVNMWlHanl5d0JpNUtJeVVaRWZfQVpIWkRXZEpUVjRNTWNDTElmWHVmVUlRUHdnVW4ya2NHd1J3Y2tnVTJCbmxic3R0Z1V4MUl1cXVpa0MwamJjRi1jdm0wZTUwMkUzblV4MHZSSVlJeFRUdGVGSmg1MXgzWjkwckZMelgwXzdXRThkNlJZY2JPR3lnQV94SmNDUHpveG8wNFY4d2VuSWF6aGtKdU9qdXkyME9renRsaE1ERWRvcVlkSzRtR0laazlTdjMzUWRpN0ZLQWxvZllYajY4Z3dyczRFTG5CSkVHVWQ4SDA3WTcxT2w3WUY2V1dDNWJ4cjVaX1hSX3pXb3hDcDJ3S1d6aVBQWTZnTlJUSHRYWVp5T0I5eXplUURDRUZFTVJCRXVNeGNxTEVBUV9oQXhQQkhNcUZtc3g1UjFDVkxTclg2ajJjbFVGZWk3YTZ5Wmkwdld0M01TWnFuZHJQc1dfLW1ISUJtM05sRU1oYWhQeUNQWVpLX3NRYy1GdnpHajBtRWllTm5fblNmWVUtX09Ibkt5a3N5Z1dNVk5ic2Vmb3o3eVVPT2NkSm9JZU9TNkc0dDc2RlREUnR3UVFKUQ?oc=5",
+        "date": "2026-12-19T17:22",
+        "source": "العربية",
+        "category": "スポーツ"
+      },
+      {
+        "title": "サウジアラビアの総合格闘技クラブ、2026年の選手代理人費用が前年比16.2%減の6740万ドルに",
+        "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxOVUNPYThNUjllaDZrdm1GSGpzWGVVOU5tRFZpdjhLZzB5RDZUVUlESDVFNEo3VjVqbFk4SGl3cWVYX0NSck5EWGJrVWVWZjVSSDQ1SFBTSHFYaEtaRS1YYkdrVmR0QWRHQnJSRzM1UHFSYUt4M2xtRnNObzZEM3YwQ090QXdKdkVNT1lNa3B4ZXlwNFNZRVdpWTNIVlVITmY4amY1R2RlaDVZdTF0b3hlV2NST29oQnRhZThGTWRIVkc3ZTFCbzZRZUxJdTNYZUdDLWNMRGl1QTBwSXRjYU9hMm9ySFQ0VnhPcHdHTHFmVXhOYnp1Sk5mNlVtWEkwbWN0STRHTkV3cHVBTjg2dy1vY0FyYm1tTmxCRVFyVkNRQWdWYkxwbjdzOE14MkpOY19jNWVMMUxwaHVteFVieEF0cjdKbkxWVUN0M2FVZG1zVFlTSHNlZU1fbEhwRkZEeVlmQmROeFNHc245NW5MRnZKMUVxUG1xUFV1Tmd4ZnZWa19ZdWR6VFNDZW9acjVHSHNzVll1RnBQSkw3d1dxbFZqMU9XY3RrTEZ0dUtSV1dsTE9hV0RnZlI1TWdFTU54cC1wdVpPQkpsMV9STjhjNWlrZ1NmdFkzNHFMOWhDcHRCZVdsVW9ESFprRl8ydDQ5ZU5BcHBTdzRORWNWV2U1Q1JDWDc0by1JNDRDRHNRZ011Tm5MV0xlUFg5d2tuQzhpOVFnMlEwTEdyQ3ByRXJqLUFscTRoOVZSWU9zNFE5dGd6bTBfYlRQY3pLajZkT2NqSm1xUW5qRmR4OXpoN2JZNi1tdTNR?oc=5",
+        "date": "2026-12-19T17:11",
+        "source": "الاقتصادية",
+        "category": "スポーツ"
+      },
       {
         "title": "第2回財務監視フォーラムがリヤドで開幕",
         "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPZU90TUZpaW1TWXF3TEM0WFBudkVZekdsN01GNXp5R2FiVVotY0ljeUFVekJubUxFOF9Jb1I1dHBIRmtoX041OS1nUnhLZTNfSjRwNUxpWUlselVWV0l6ejdRZG1WVDQxSVRlSGM4SEF5ZDRpWERJckh6OW5vUWlOYjdmTlFVektWLVpNdnl0enl4UUk4dERqc3NoVnMzQkNYa3pnbVFOU19xeDdlckduTlZjeDEwV3lKaTN6RDgzWnNIQVdpTDRROFRFb1BaNUdtcVFkdGJya0hZeFY1Z0hnbnE0clFZQXE3S254MjhJSTBGUEl2dFRVd0ZBZTBPZHJwRWJ0RHdXV3B0dmRqa0Zhb3d2elJhOHJyanJEaGR6dXdtWXpNS0tzMVE3aDRtVWtQ?oc=5",
         "date": "2026-12-19T14:43",
         "source": "صحيفة الوطن",
         "category": "経済"
+      },
+      {
+        "title": "サウジアラビアのジーザン州で発電所が攻撃され、フーシ派が声明",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSUVBQWM4UU12bTNvRl9fSV9XU0FxWjFpV0tNaV9oNnVzWXdMTWdVSDZDMnVxelFhUWJUT05vTkJ2QnRJdmJwN0VFMDNUeFY3ZUVOb0R6TnBJRTNsMVBNUW1OVEN2ZVAtVWhHXy1KRmtEY2pZRzE4MlMyOVA4T0JuYTU2elhWbm9xNGdxb1FfenA4M1lwZVVqYjFNTDZHSHJOdlZDdm45QVFXTWpfdmR2MlJR?oc=5",
+        "date": "2026-12-19T13:55",
+        "source": "CNN Arabic",
+        "category": "社会"
       },
       {
         "title": "サウジアラビアの食卓　リヤド国際書籍展で文化と地域性を紹介",
@@ -216,63 +258,21 @@
         "category": "政治"
       },
       {
-        "title": "サウジアラビア、没収資産の管理・運用と国庫への収益納付の仕組みを導入",
-        "url": "https://news.google.com/rss/articles/CBMirgVBVV95cUxNVFNMNlRLNzJCNWhoT21GTVZTa044YmFBRUhaeUxCOVI5R3diQ3p2a0k3RHRUbGFXcG1MeEl6cHdMS2VVUkNLcUc2ZmM0M28tcWNmTThyekViYWJ3TGNrQlhBczFLVWtudjRvelVUdDQyQWxOT1RualJVTHZXbzFpSHN1VjM5QnBDakZjMktJSDJCMDN1Wnl1aU10b0hEVVZzaURHazE5VS1yeFhSTHE3Nm9RSWFvT1NJNEFTbWUwa1hjRHV3cTZQbE5IMVBFSzgteGtjYjZORlBscndUa1JrUDZmck5NOHNfbjFTZGNRR1Vhaktld3h1elBqV3FDNnlDVTl0dEcybzVVdDI2SFRVUjF0bGxyNDVxVmFJeWN2NnEzTkZEbnZEekxmWmFrRVVhaFBNZG9naE1VcG9uREIzSkFaQ0RWaXlBZ1ZoR01sS1NYeTVxRTUwNDJ5Nm5RcHpCWTRXOXBUVmxFWElqZGtGNTlZcHFFdEFZLTVYSUtITUdnT3ZQQXRDM3hsS2c4R0Jla2sxLXhfRWJJVUVJdjhvcktkRDlMM3N1VndtVEU4Sm5XTFFrZW9QdjR2QXFGWFFTSVdqOGltbjZiVVdXd1lfYVF1RFFBSGd1QUZrR3BpLS1qUUY4SVpqVkZQNlB1SFJ2WVpZTGFtVFM2RlBYRzA2VVM2d1d2Vm5NSlp1eU13dXNwODZpd3Q4THhIbUplcVFWcW5YSllfcEl5MG1MT1pXUFYydW1HcjFpTXo0cGxxQ3I4cHdtbGRsWVZPT2FQRDVFanViWkRnUDkycExadUFuTEU5YWtXSkR3R2xXN0kyWWhyajlZd09LTGF5XzhNU0k4cWZvaVJRM29vRWhRS2pZQW5jRHBsWWVEUTd0eF8xY09NQ0ZxVUVLTkpMS0Vmdw?oc=5",
-        "date": "2026-12-19T08:03",
-        "source": "الشرق الأوسط",
+        "title": "サウジアラビアのSTC、旅行者向けに銀行・デジタルウォレットサイトの無料アクセスを提供",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SdkRHWW1oVkVsemZHNTlVaTNoQmhOTTNHUkdoeGxhODcyaDBReGNwRF9EVXFTOS1sOFRGcnhHXzJMYk42U1BJ?oc=5",
+        "date": "2026-12-19T11:42",
+        "source": "صحيفة سبق الإلكترونية",
         "category": "経済"
-      },
-      {
-        "title": "バーレーン、フーシ派の攻撃を非難 「サウジアラビアの安全は我々の安全」",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aM19uSlp5enA4bHJBV3d0a1l1UGJhZnFucEhLUC1kVmY2VFlHb2JLcHhDYnN1ZVoxWnJyUjlySFloQTNlNXVUbnN5WmZyNkxiQVHSAVRBVV95cUxOdTZ0cW9scnJiSS1sSzFlczZhM0cwZmhGRlZTNG5raXQtSGRyUzFiWmZIUmtGRTh4bFNZaE9FQmJteWtSamJtWWpyUnRiUHNTZldKN2Q?oc=5",
-        "date": "2026-12-18T22:41",
-        "source": "عكاظ",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア、ガザ地区の洪水被害者への緊急支援を実施",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zcUtXR0hKdDIwbWFkVEU4UGFkRU9QSEZ0b0Y3QXdGSzJobWhMU3hMLTVldDlKNWgwQ1RyS2VwVXpxUEpBRWE4?oc=5",
-        "date": "2026-12-18T22:08",
-        "source": "جريدة الرياض",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビア、押収したマネーロンダリング資金を数十億リアル規模で投資へ",
-        "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQbnpnMXY3SlIzbDhrU2NMbHVGbElHci1QSUtmXy0yNjJFczU1Y0xTbmdNRlliTE5mS19IUEFaZWFFanZMdmZGMEs4X2UzRkVfVHJFR3dialdGSEtZVFYwUG1CUlI3X1ZjeGs2LXpTS1pVQlBQNzhndENvUTE4bHc1WXYtTDMzS2JUTFVtY3FPb29MS2c4bmZrdTBBdklKWGJBWmxXS2JNdTk2UnVIREp3YzBpb3pRcHRfY3RnQWp3UkdSQl9XeHNyNmZHUUExQmZlS0pBRDdNdU9RMXhUUHRtZ2QxSEtpZ2I0eHoyRmxLbENPNW5NWUY1MWltQWE4U2ZQdkFZSk0xbEUyQzN3WUF4cHJ3OXVoZnBKcndwZldULVNOcERLY0gzOEo1a245TnFac2RMVGdfUnpBTHF1RWJvUU9UdWlBMlN5WVQwWHY1QUhhVEF4S1gyUnF3M2hzVHY1NG1BXzh5eWt3Ql90OGFPVHNaMHcwZ2pSYW1aZVVUQ3UtVXoyRWlwa3M3LUhNUEhhY1E5MTFCeUk0X0FZcGt6LUNsTkhUMXJEYmZOVTdYRng?oc=5",
-        "date": "2026-12-18T19:27",
-        "source": "الشرق بلومبرغ",
-        "category": "経済"
-      },
-      {
-        "title": "イラン、ガザ、フーシ派攻撃について　ベルリンで8ヶ国が共同声明",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTm52TnpON0E4UlVIQXBJTGRnWlZWaHJGQlNCZ3lTcGRPbVZ3dHp5d013cTM3VjZIVmRNU2pXWmNTaTZvbmQ1dGFZWnJySHZrZnBsYXZPTXhuT1JmeUdzRmxuTm90ZktfbXNNZGV4VVMyMlp0blFWVU95R1NKX0hBR004alVVYUU4aWFNRFk3MDRfVlliYVRILWtualFiUQ?oc=5",
-        "date": "2026-12-18T18:35",
-        "source": "CNN Arabic",
-        "category": "政治"
-      },
-      {
-        "title": "速報：EU地域声明 サウジアラビアへのフーシ派攻撃を非難 海上輸送路の混乱が安全保障を脅かす",
-        "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxPMGhUaVk4VVdMcXozOGJHS2h5VlNZRFloTy1Ya2lFemp1ZWZpMDI2eXRja3RYUVlsemZqN3VlRTdXS2hxdUdWZzlsY0g1Qy1Ic1o1ZEtiX0hQMzV1WnZMLWdFaVQ3XzVuMUpoTFVsY3BYd3VPZWQxZnRMZFdTbXlnZTZ5ZkF2eXg4a0dwWjFBZFVudF9VYm5jb3lWSDJ4cktzelRrQkNrOXdPUVRuRWRPRWJEb1h6b05XV1JHVW10WXUwU2pRMTRPLUhxQlZWd3MtVWs2c1pMbE5oOWk2a2JzSmxNcWlQc19xbE9kWGR5d0t3bmpVdnBlSzl1dE51OHkxRU1JbzluODZYNVAzWjVQNnF2SXBSWng1dVJaWHlVSXZpamR1YnVFMzY0UExSTjRQTm5LazFFTDZZNFBpUS1VaUpPOWdYUXp0RWJ4dFFNWjhkR1Y0X1ZPRTNGSGVCX1RnSEh2SnIyN2pDY0tKZ2c3TkhsWXRQZXdOWGZzd2RkVHJ6dnFTNy1sQnhVV0lqS1paLWN0b3ZINWlsT055ZE04ZzcwV3I1OXhnTGMyaXdqTmE2cHdnQWVkTzFYU25oSGpLem53UllqdlFqLTR3Y1NzNGROckNiam51aktING5wY3pPVEV3Z1dHT2hfbGZMTm5tcVpxZnhkdjhHMVFpTl91VTVOWXd6WWRYTXNfclFhczJTWGRacGtFdUVfaXlvRzFXSDkzRzBuTnQtX18tdGlrc3RVRS1jWGdJdWNhUUZZR25leHkwbTBXNGFQcFRVY2VkVUpMTUhFd2lXdnBQRHdOb0pJeVZ6WkhRRGI4SkJaWTJKd200Nm5IV3Qxd1lkaVk3ZVA5OVRzdXgwUkVIS3pWNU1JMGJ0Y2lnT3RxTmRfVdIBpAVBVV95cUxNMGJWS2ZzYm91RGUwS0NNdDFJbTlUSmhPVHVyb0VSYUV6TG5CSDNZR004VERNMl9wX2lBQ0hvTVVKc0JVd0xGR2ZEang0czIydFpLSlp3ZF9CLUtlRGhEOFFGYUJUMTJudlRJU1o5cnJwOWVCbTJnWklCSURjb1ZiQmt6VlUyYWVYZjRFNFozd0VkZjN6UTZ3bG1ESU5XaXFwU0tCSlpzNWJqeVFUX0lTYnphdDBGeFMxWmdFYjM1S1BSUFVrd0xDai1MdVBnREpNZUtJMXF0aXRydlZVeVhTY3J3aUpqTndLT3ZvNU44OG1BbW9LdUkxa240MklEQUx5MkpKS0NmUHVXT2NOSzg1SzJJb2VnaUZ6bmh5ODJ0SWprNFExZFMxVUlZZE5IcUlkNDlZcnFxMXUzUDlPODdXYldkSUpFRXpzUFZVUFBYMEdHcndObW1lcm8xRk96VzNGYzYxdmtvU2J2dXpJYVQ4RDJOX2EtalFwTnBuYno1WnMtNlRZaG1EM1pBU1F6R1otT3ktdHdUQ1l5SVFwU05WWEdmV0NQSmJpTXVrSkoyaThhS1BKUlhEOTJKQjlNVWhKamRJWHU0ZzIyd3B3a0Y3YUhpMHRocTJlWE9obzJTUHZwU1QzSDh3WUtSZnFOcVhyb3NQdk03UGlBY09UTGJNeFJGN0dlM3czZUhZal80MHRtX2c5aTFCZEhuZjZ4SEVsMHV1aVlGU09KcXlkOFNZd29lTUpTYlFSVVdPdXhWMGlVNjFGNTY3RFJvaUdNeHB2NEQ2TlpFS0ZuZWRHY3QtVGFLRks2NFQ5R3NpdG45d0Z3MFdDRG5pS2xNMW9wX0g2M1cyZUgtdTYtRHp6RFgtRzBxeV8yYmRaME95TEZON1BSdjRv?oc=5",
-        "date": "2026-12-18T18:12",
-        "source": "العربية",
-        "category": "政治"
-      },
-      {
-        "title": "サウジ・スーパーカップ サッカーを通じた地域の競争と連携",
-        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPN1NQUU5SRDZoT0J2Unk1YUgzc2tYeVN4WC0wUDV5ZFlRZnhvNnN0ZlVCRlk5d1I1UEtnUU9mam1vNV9GdU9BbzltWmp1R1RpQ1RENU54ZU04RUdCazRiN0VXcHlZU3VCbWtIWUxadWltMlVOZW5ZYjhJV1h3SjJ4WmkwNTA2Nnh3bFQ2U1hHQXdpamJzUExoTzRaZWVKOGUySU9ud2tNMWJ0NFNOWVAwUm5XUHRwdUVnMmRUQUx2cDBxV3M1TXl5aEt3SUlSQ1NGaVJSaTZVZzN5YTFZSHlQdnZBQVpPODFjWUVuZzRlNDVZU2lQUnloeVY2N21PUWJfdm1vcnU1TmhET0w4YjluTURkOWR2ZkxSUklJYzVPaGN0RFdWbjVnSTlUTjU0YXcza0NwS2hPa2FGaG9KVUxIZFFaN0JaLVF6VVdYVUd2V2lrb0V1WjJUOWE1cVZkNmxPRk4xR1JERkFqUFZ2azlud2tyakc4MXNHM2owN29ZbjRMc2haVG1MdjNZTms5YWN4R0VBX3FLV1FrVlBkSThwR1NtZnQ?oc=5",
-        "date": "2026-12-18T17:20",
-        "source": "صحيفة الوطن",
-        "category": "スポーツ"
       }
     ]
   },
   "news_jp": {
-    "lastUpdated": "2026-12-19T18:27:25.470474+03:00",
+    "lastUpdated": "2026-12-19T22:20:00.198980+03:00",
     "items": [
       {
         "title": "サウジアラビアと地域パートナー諸国、地域危機の打開に向けた共通アプローチで合意",
         "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxQQ25LdUtkQjl3bVlxcVF3SU5Kb1NTcGU1VXI5dXdET1FQT240cGptTnJ4cTh0dkFTZDFjV1dhRW10T2pJcEgzS2Mwd2FuNExxeC1USS1HSWYway0zeGdIdkRxYkdRMDA3dTExcjl1NWJMQTFodTljUHAtSTRRYTdRREFxOXpRQzFSOUlwcmJaT2VIS0ZDOGhYelBDUlBMamhSdkR5dGJYclBJUm1EQ0lZLWdkNGI5ZUR2WnB3NU1JdVp4RzhobEtESC1reGNhOWhHRmZ5QnVVUE94Z3BWS3pMN3p3OGVfeHV2SjZPMUZsYVU5dFJ0SERheDNwMmRrZDI1d3Q5bUtnWC1OTEVBUmJpSG8xb3hIcGY1SjRiZnFYdXQ0VDNSNS13cmVhQ2lKVlY5QmIwYnNEUGFkdlpaZzZyaS1CUXNlTm1YdDhZdmN6UDR5Vnk4NlZCeHRmZjZlZW1JWXlmR2FsUFRJNHlqa1NDamhhUHVySmt6ZXhqbHZSX1N4N0c1ZlFlbGdRTm5OYTZxNHlfLXplOXc2ODExSTdXREZvS29hOF8wTko3bDJYdndBWlo5dWdoVm1PR200SkVRazFMUHdkNnR1bUxTaEtwa0VGdGNPMVVEdUYyeTJuV2Z4a1lkeHZTQmdGTnE2blN2emhRdTUzUG5pcmswcG9IZ2tBZVRnVXlWSTE0TDlOUHBUQnV5TFRFai1ySUFSUkly?oc=5",
-        "date": "2026-12-19T11:22",
+        "date": "2026-12-19T12:32",
         "source": "アラブニュース",
         "category": "政治"
       },
