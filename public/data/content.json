@@ -1,7 +1,7 @@
 {
-  "lastCollected": "2026-12-26T19:18:54.103373+03:00",
+  "lastCollected": "2026-12-26T22:43:21.706078+03:00",
   "security": {
-    "lastUpdated": "2026-12-26T19:18:54.103373+03:00",
+    "lastUpdated": "2026-12-26T22:43:21.706078+03:00",
     "mofa": {
       "title": "危険情報：レベル3 渡航は止めてください（渡航中止勧告）",
       "body": "海外安全ホームページ: 危険・スポット・広域情報",
@@ -32,14 +32,14 @@
     }
   },
   "news": {
-    "lastUpdated": "2026-12-26T19:18:54.103373+03:00",
+    "lastUpdated": "2026-12-26T22:43:21.706078+03:00",
     "items": [
       {
         "title": "大使館現地職員募集（次席（公使）秘書兼広報文化）2026年12月28日（月曜日）まで",
         "url": "https://www.ksa.emb-japan.go.jp/files/101135435.pdf",
         "date": "2026-12-14",
         "source": "在サウジ日本大使館",
-        "category": "政治",
+        "category": "その他",
         "is_safety": false
       },
       {
@@ -71,7 +71,7 @@
         "url": "https://www.ksa.emb-japan.go.jp/files/101086223.pdf",
         "date": "2026-09-13",
         "source": "在サウジ日本大使館",
-        "category": "社会",
+        "category": "政治",
         "is_safety": false
       },
       {
@@ -111,14 +111,49 @@
         "url": "https://www.ksa.emb-japan.go.jp/files/101033581.pdf",
         "date": "2026-05-25",
         "source": "在サウジ日本大使館",
-        "category": "社会",
+        "category": "政治",
         "is_safety": false
       }
     ]
   },
   "news_en": {
-    "lastUpdated": "2026-12-26T19:18:54.103373+03:00",
+    "lastUpdated": "2026-12-26T22:43:21.706078+03:00",
     "items": [
+      {
+        "title": "サウジアラビアの首都リヤドでフーシ派のミサイル破片が落下、2人が死亡24人が負傷",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSnZnV1I4d1dJSzVycjF6MnVFYjliZDFIeUlyRHY2WXBaUEpkLTlCck5vbXZEaUhsc3JnRWRQZWc5OFlfSG5IOU9Cbk9QbWJSdTN5bXdwVXRJU2xjeDZscmtnalp1QkR2S2xRTG1TRF80dmZwQ20zYXRZTEJrdWo3bjRVZnhzREo4NHhMR2xKbTjSAZABQVVfeXFMTVB1Y09fdVVYbTJBeFVRbDd2SFU0QkFmN0RuNGdOQ1FDSWRQdGxpVDlsWk8ya2xQbUxWU0hnUmlwMzdVUndPUVBIS1Y4QVhnN2EzaC1WTHdFQ1AwVGVBdlU5ZWpwUDVLV3Rpcmt5NVBscTJIWmJiVmJ0eFhfVldEUnVMNTRXdGlyNHYzcGlKRzdo?oc=5",
+        "date": "2026-12-26T17:22",
+        "source": "DW.com",
+        "category": "社会"
+      },
+      {
+        "title": "リヤドでフーシ派ミサイルの迎撃破片により女性2人が死亡",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZVBlWHZuY0RhLWVqYXlBMlJ6bmNjaml1cDRVR3NEYjJOM281Tk9oSXRhQnc0SG40VnpvQ0gxa1hPN2FZY1ZSM2w0aFF6NmdteEVtN1MyQUctM0RNMDJTWUVJdlJ2ZEl1M3BndFdXa3kzMGZuMjJxTVFVNVRCbGQyT2Z6b1FaWDBqSXNPbndFMVVjYV85WmY3WFRkaWNKaHlLN1dMMm5XYw?oc=5",
+        "date": "2026-12-26T17:11",
+        "source": "Al-Monitor",
+        "category": "その他"
+      },
+      {
+        "title": "サウジアラビア・リヤド、フーシ派ミサイルの迎撃時に破片で女性2人が死亡",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+        "date": "2026-12-26T17:11",
+        "source": "Reuters",
+        "category": "社会"
+      },
+      {
+        "title": "サウジアラビアの社会資本　伝統的な強みが新時代へ",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQjdZVVVMMXJDM2N2bVJBVDRXNGxSR0RycG4wWjNsXzVHSGxfcm4tZ2hrS09yQzhxSEdVZnlKS29MR3loNnBhRnA4eGtmS0ZjSHZGQWkzSHdtMXc3VFdrbC1tVmpGVDRKd3J5R2NFZ0ZZdW1lVmZ6LUF6aUYzRWRGdm1yUzc2WXFTaU5TOC14cEdxYjF1Zi1VQngzelo4dnNDVktr?oc=5",
+        "date": "2026-12-26T17:04",
+        "source": "Arab News",
+        "category": "経済"
+      },
+      {
+        "title": "フーシ派、サウジアラビアの発電所2カ所とレーダー施設への攻撃を表明",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHpDZVJieHNfSzlfb0lwT2NnU3cyR3ZqYkxLbmtwMXZ3NmlxTWdEMFh0NnpidjlFVW9zSjF4UkZQcVllYnJQd19mQ2pCM3BoNFRON29wMTlqRVczZE4wenBWUS1WUXJWcjVLb3c4VmNiRGpXd3lWTVJET3FTZGxZN3FDM0Mtel9mZ2hUN3pfQ0tGZ0RldjRRYVZJald2WEZhcTA5TGF0dnozRHY1RHBKOQ?oc=5",
+        "date": "2026-12-26T16:17",
+        "source": "Anadolu Ajansı",
+        "category": "その他"
+      },
       {
         "title": "サウジアラビア・リヤドで、迎撃したフーシ派ミサイルの破片により女性2人が死亡",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcllCUE5KbDRSUVAxek5GMWpoMVg5LWlFRlAwOWVGUVdOX0lLR0Q1Z2hfcm5HT205SXp5WWRMX0NNZnZzZ09kbGhBR3JqeFVBbnAwN3N0bVRvTEZSS1BkQzRra00xaW0tVWFUSExZUnBRMEQzU0daVGRaTWFkODZKa2tHWnMyREphTmEyNlF1ZEU1Mk9GSUxjdVIxazI1Zm5FTFhFZnB2d3NFdWdKWUw3T3U3dTZ1ZW8?oc=5",
@@ -134,6 +169,13 @@
         "category": "社会"
       },
       {
+        "title": "サウジアラビアでミサイル迎撃後、女性2人が死亡",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR092cjFySlg0ZVR5QWxSWDE1VGVMYWlCcDFENTV6bVBlRVZqZTRIN1o1S1o0VUhpWVdwcXdNMFR5akVqOE85WWxyOVpCT2FyVVB5ckR2MW5kM1paUlduendaQ2MxUEhYVDNsSklWLXB3eEhjRFBpZXVXMEhLMFhhU1l4YWNzc1hRdTdKdFIxNlBDNFdKcV90SzY0WE1GX3Z6eTZwbkhWSzZ0ektFT3VlcVVWNA?oc=5",
+        "date": "2026-12-26T15:34",
+        "source": "Middle East Eye",
+        "category": "その他"
+      },
+      {
         "title": "サウジアラビアの首都でミサイル破片により女性2人が死亡 フーシ派の攻撃と指摘",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVHJPc3NheE1xQllMNk5qcWJXeVBVQjZmVlNWUkVoNnRIV3B3NmxsS2RXNEUtREJ3ZnZhcVpnMHFMTEdUTXVpbXdsS09mdTZwODdWWmNKbzlVV3N0enNhMkZOMzBIYmFPSWQ1OXNYSFVGSndmcDBhQzNxdklvS0otd25vNGNWeUd1cUlxeVFXaXNLVUNqM3d0TzRPc2pvTXdsX0tGYmwzZUI2ZEpHem10UWdmdmFRSlBRMmpfaGVidzh1bU96NFM0TW91QW5tcjdHTlk0cDd0amIwX1NMN2ZKdloxcGPSAeoBQVVfeXFMT3hHcmR5SXlMT3hPSGVSS1YwZThHcktjQkx0RTlIYVVHRC03T2ZVMk9kY2dkZGNiV1ZWOWRYT2tfS3V1OEVrbWVMUjV0dGVUWHRJQ1NDM1J0VlBvNGN4X2Jka01zX1hvejJHM1NBUmttMm1DalRUU2VkMUp4WGxGNHJ1bUdqaDZaclJtaVRYSzduSWliSHVYNy1tQlBtdGZXWTlwaXJNeFFxdWI5bjRnT3hPUkZJSnV5UVZQdTJjWUNNS1d2TFViMmdVNVI1OExDaENCMDZXLW1ESTFfaktDUGs3SjB5eWsxY2hn?oc=5",
         "date": "2026-12-26T15:10",
@@ -146,60 +188,39 @@
         "date": "2026-12-26T14:54",
         "source": "Click2Houston",
         "category": "社会"
-      },
-      {
-        "title": "イエメン・フーシ派、リヤドの発電所2カ所を攻撃したと発表 タイズでの空爆で7人死亡",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JX1BWVmxZaFJNNnB6T0tFU05ydzJFQjdFaWY1NVlSVnk0NVFFMkRwUlZMOXk1VnJGaEFKXzRmLV9oNjY4VUdhYTFRQ0JMWWZ0T1lZZVRBNDBBTGk1?oc=5",
-        "date": "2026-12-26T14:53",
-        "source": "The Jerusalem Post",
-        "category": "政治"
-      },
-      {
-        "title": "中東情勢、UAE はBRICS と イスラエルに軸足、サウジアラビアは四つの陣営で均衡外交",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjZSUTdweUNKUDJIc2tCRjRtT3FQMlhZdmtsT1FoWldRM2tWb1MxeWNMZllhQUtlNGZyTWVteFNudno0eVNScjMtWVF6Ql9uMjlDV2NtTW54MkV2VW1Tc192Sk9INHhXV0RIcS1tOXpZMGZUeW1rVm9lMlpGbFgyYWRRb1diQjVianVoRg?oc=5",
-        "date": "2026-12-26T13:06",
-        "source": "Yahoo",
-        "category": "政治"
-      },
-      {
-        "title": "フーシ派、サウジアラビアのイエメン・ラス・イーサ港攻撃で2人が死亡と発表、サウジ沖で船舶被弾",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRkVFQ051MWVhMFZqalJsVjVIQTc1ZFFYRjh4dnJrbjJlLWlJWE9NS2FjWVhoajdDdXpOSVJqelZiVDltSXpaZU5Qbml1VEh5dnpYS2lvSU5rbzRz?oc=5",
-        "date": "2026-12-25T20:28",
-        "source": "The Jerusalem Post",
-        "category": "その他"
-      },
-      {
-        "title": "イエメン勢力、サウジアラビアのエネルギー施設を攻撃 タイズ周辺で敵軍を撃破",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbklpLWJtOHctbk53M3ZMS3JWX1ZkMFI0TmZuSy1aOUxnUVJubUZGQUFhS1J2bnVTeGtSNlF2LWFWc2FBcDducFZ6ZnQyTHRnckNPeUVUY0lkYTl3aHNDRGVUb3E0V0w3NERWamp1WHhjTjdkX2hiWkNZZDQtelpIY29ZLTgzOFFLUm5BMnR4VnJYdnFJWDllSm11OV90b2pZdkp0U1F3?oc=5",
-        "date": "2026-12-25T16:47",
-        "source": "Tehran Times",
-        "category": "その他"
-      },
-      {
-        "title": "サウジアラビア沖でタンカーが被弾 国際海事機関が報告",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWGNoWTJ2T3M0VDE3X2VZdnlZajcyei1zQWRfNVNfMkltRTZFNnRSWDA4OVpXZmV3SXdOX1BkRmhOYmJyRndYcjNjZmdnZ0U3NnhTS25SQ01YRUY3S2cxekJ2MHA5OUtDS1hkZG40bnNjUGNBSV9FdVUwVm5CR0JJcjRTTy1YbFljZ2ZWYl9YT1NDNzJrUHVNWS00alh5YnhvMm9ZUDhlMWR0M1Zwc05udjFTYw?oc=5",
-        "date": "2026-12-25T15:38",
-        "source": "Middle East Eye",
-        "category": "その他"
-      },
-      {
-        "title": "イワン・トーニーはクリスティアーノ・ロナウドのサウジプロリーグシーズン得点記録を更新できるか",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbnVfZVh1RmV5UG9MMDV5TEtKR2kxT2I3Wm9lSlRQZUFnekZhTnBEOC0zQmQwNUhpTDNzaUJLRklCUUdkcDhwcHNReC15V2phNVR2cUN2c01lNzk4c2RGMVA5LXgxVFJyMXNycnJQd1hoWGh1T0ktSFRMWXU2R3ZCUkhranNWUkdvZ0RVbldtYm85UkUxbkFybnJIaGJaRGthbzkzY0hPWENtZXNzN3pYT0lDXzZmM1Q5YkZROVFPelluOUNNaGpMVG0xQ0w2N1HSAdQBQVVfeXFMT25iWldQQTBsX2c0bVFZSEtyWnh4c1lnckc3S3lPbHlCSFVLcjNEbTB3NndGRFBFWjZzSDZtY3ZvZnFfXzVBaFRTMzloNi15TGI4NGxEd2NTVl9uOE1YLUcwX2ZvdVM3RWY3bll6UFZnVGZGVktpNk12UTRROFA0WXNWZW1MRy00TUlqVkNZbzROOEpZeU1UOTI4a2E3cnM2OTBWSEEzaXVVUWtpZHNZS3ROT0F2RW4yeVY2WUVoZ1V1QlNncEV2clRJZDEzUkhPbWIzdnI?oc=5",
-        "date": "2026-12-25T13:52",
-        "source": "Al Arabiya English",
-        "category": "スポーツ"
       }
     ]
   },
   "news_ar": {
-    "lastUpdated": "2026-12-26T19:18:54.103373+03:00",
+    "lastUpdated": "2026-12-26T22:43:21.706078+03:00",
     "items": [
       {
-        "title": "デジタル化の波の中、書道文化が健在　サウジアラビアの筆記具売上が14%増加",
+        "title": "サウジアラビアの支援トラック6台、食糧2,160箱をイエメンのハッジ県に搬入",
+        "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOcjdmMVFoeVNIVVo3REdzNFRTVVJvWXl2ajBMSUJiV09vSUhJVjZSd2Rpa2RnQ2pobWR1Wl9PemNSTHJGTXJuUlk5SExFNHJGQjRIemgzQnpVRmNhZllNd0tpWTdUTHNaRjBfcTNiajNJTjd6bmJIaG85LW8yYmhxdzUzNHBWUS1OckVlS3ZZWEU2V1pGX1hlczVnTlJhV0xhd3JPemtYbVN6dWpUdUFHZTlrQktodHpqMFZSNGx5YXpjdUM0R2RfSVpHMkdWLUhyRTlKOTBtVWMyR1lWVlRTOWRHWFFsYUpGV3Fva2tEbDRKTFRWOVcxNlZ6c0toQVNFSV9icjh1ZUN4Sk8tU0NWdkFzS2ktQktOV1lQTVZ3T1JVNTB3NlFUNUs3b3hYZHJ6X05LekQ1Y2ZwbURHdzlLU1p3UzR3MGQ2UUtmWlRJMERHV0hfRjQtX2JKS0xGVHdlOUpNeEJXNGEtTUtsRE5yU2FCNjlMZjV1SnB5MzdB?oc=5",
+        "date": "2026-12-26T19:20",
+        "source": "صحيفة الوطن",
+        "category": "社会"
+      },
+      {
+        "title": "フーシ派の攻撃を非難 各国と国際機関がサウジアラビアへの連帯を表明",
+        "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQbWpMNlg3Q3k5TjZ2VHlrQlZoN1hJQjFhbm1QM1VpME94Q1h1TEFySU9sczNrSVhWZlUxMG1tOXJkZEM4OWZ1VHIyRE91bmxpSndoVUU3SGZnWHlaN3F6TnZjUkdKdjIybmhoSEZnMVV6eks1TkJMX09mdTVNdGRlelJ3TlpJVkNrMGE3U3RVak1mODFjb2pnVjNDVzBYeTAzQm9MelI4Ml94bmhEMXRDTlFHOHphMWxnd2ZtQVlVUUw0N18zU2N4eGM5QWtKMWtOYnhUOGJXOHlIYll0S1JHLWlqSk5lLTNsRlh6aGhRelpOR0F2UlJ5cTJNaUU0a1BnMHVjb25ISFU5dXI3V3c1Z3NjdUpnUGZoNEhZY1ZwTzZJTkdIMVBBN1VMNXJ3dDlFU1NVWnJ6MXdPVWVoQ3J2dGEzZHB3czUxaWxGZTQ4OGs5UHhwRVJXV3g2RlpHN1dkX3hoRjhIanF1YzQ5QWRmRmh6ODk1QlJzOWlmNVBlUzFDcDBFazFHYlpoYzJ2VDJ5YUhSa2VQQjJabWZHMjU1VEx5ejRWLUR4WUxZcGZabmUwTlhBbjNkdk5WY3MzWXYxQ0pUdFlCR2p0dks3dGdfNGlvRU42QVN1bVctS0p5dnhrYWpOc3AwbTFlSEFNc0JVWXJuUENTUFlrRm14cWE2WW8ybklOWmJJVll6STVPYnZnSjZrYkZ0aW9PbmZDYjZ0bXptWmQ1UHBzMGNNcURxTktzbHo5LVRyU3hBdTJvYWU1VXhPOXpNWkpLQVJyMmlHOGwzal9tbU5YZTY3aVZZVkd0WlR4SzF4MmFyZGdFVHViTDZqdXAweXpSVGRzMllHNVExUW5qMA?oc=5",
+        "date": "2026-12-26T19:00",
+        "source": "الشرق الأوسط",
+        "category": "政治"
+      },
+      {
+        "title": "カミラ・カベロがサウジアラビアでコンサート開催か、動画が拡散 真実は",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaVR4dEs2Vk1HN0ZWamc4bmotakR3azRiNDQ4NjhYRXFGSTEzNzBwT0NJbjFpSWZERkZ0elJJcGxkNGxFUF93WTBhN1VFWnlETFIzMV96NjRqY28zclBmaURJSm1LbnFkVVlBT0JYTTV1T0loRGFNS2xmbU92S01VWUNCZ002S0F1VXg0T2NmRDROa1NBY0tnVW5XSmNoTkdOREYzSm55VmkwSDlaOFNSdFBGcW5JOU56YzhZLXQ1emZNZw?oc=5",
+        "date": "2026-12-26T17:40",
+        "source": "CNN Arabic",
+        "category": "文化"
+      },
+      {
+        "title": "サウジアラビアの書道用具販売が14%の成長 デジタル化の中でも根強い需要",
         "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPUEJGanFFa3NpWXlyRkJiUjBvaWwtUFlJYUVfaDJKRi1CRXBuaktDeWR0b1NMZmxTSXhBNzdydWtycFBZcXpHMWNzZVBwM3c5aUFsU0FGQXhneVkydlhZVXBKY3lVSmQzN1ZmclpDLUQtVjBTRG1XNl9ncGJ3N0M0V2tXR21yaGZBX0ZIZUtpQVo0QW1UbkxGR25sM0F4am1FdEV2alVGcnp3X01JUTRUTTBLSFZ3M0ZlSjMwUkVUZVIxZ19rZ3NrOWhrWU5OdmhxTlFyY2pLVDJmczZ0X1lnV3VwVkYzZmxveGVyeU5ZNW54b2ZRVTM1b1dvU0d4NjNkUGtxRUl4U01JeFRHSUZJUXhRRFlzbzZKejBLZFV1ZGUySjdjTGdkVEJMVFhMWGRTVHYtWDdmV1dOY0NzeE1kOTkyemhXUW5sdzJmblhsZ2pERWRTSGpzSnpGZ3h1dUs3aHh3Nk1rWkdZZlk4eGlGc3FTaGwteHBDbWRYOFZIZkJ2MUg4S3BsdkMyMFpGMm5LRDVnYTl6WjVXNG00XzFyUnFSTUk3UFlXcnVnVnRiODFsdEJYZE9oTFAwNmNtaFluTllueWdKYUdGbUR4b25tSXZsMFQzUThqUU5iQkxtU2VQajMtaHUzcXJoV1Y5SFhTMjVWazZwYkw1dkp3cThUTjN6RGo2YUk4d3JxYVVkWHVOVXREQlFlQnB1TmJFRUJpWERfRFktZEVESW9LUjgzY3VUaVNOM3R3X3ljbkxuYzN1QkFQVzd4aVQ5NzBCVE1qZjFqVkhLTQ?oc=5",
         "date": "2026-12-26T16:10",
         "source": "الاقتصادية",
-        "category": "文化"
+        "category": "経済"
       },
       {
         "title": "ヨルダン、フーシ派によるリヤドへの攻撃を非難 サウジアラビアに連帯を表明",
@@ -216,11 +237,25 @@
         "category": "社会"
       },
       {
-        "title": "環境保全部門が砂漠化と絶滅危惧種対策に注力 サウジアラビアの緑化構想へ",
+        "title": "サウジアラビア：リヤドでフーシ派のミサイル攻撃により、エジプト人とシリア人の女性2人が死亡",
+        "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxOT2tEZUNTMERBSmp5Sl8xRWhUcWxKWC1DcXRBVDU5NTB2X0VrZEFQdFluMEdEbkdTMmJlTnlZOUJaRkRObE5QdjhtM1VFalBTdlFqUThXUjkxUGNZWnBQeWR1Nzd5enRlSnA2S0FwUDVrMTQtcWpEaTdQYTZxR3A4T0hLcDBWRlZoaURyOXdrbFRqREpLQU0xZnRDMHJ2SnQ5MjVNZlJjUjJJNFpKcHEzY3dCRDJoRTVfYzRpN25lb09vVU80SFlkMTNjeENxUk5Fb1JCVzE2LV9Kc1BtN2p5ZjJHUkxWMllYcWhuSHJ6ZEJ2Mk10SklJa1RkWnF0ZHJIWmJFQXExcERoUEVaVzdsS2d5dUdkUWZoYW1tT0tpeDl4bjc1ZWZWYjVvS3dQLXlUVVJjTzFacHczenpORjQ1QldGTE9tNWlWbk9CbTFsM005U0Q1UzJTT0ZfbHZ1WFZCZnByNEhFcnJweERCRE9nM200YXRxVzF4X0I4Rmc2eHlwaUZxeFlqYVBJVFFZQWdDc3NSMkV3YmhpYXA3RDBNTU9vSGk5YVpzTWhiWmo5SmZ1X1ptTW9zZ1VEVGFNUzU1bzZXa0k2S29LZHBWR01hTW5sUUNrcDA1WVBPX1VuLTlQQkFkY2dUbE1aZXhCSUhscXNuRlFyTkI4d3ZiMWxNdzVJSEc0MVFCNjZKVlBZSnhJLXlPQVI3NFlob2RyTW9CV3JSTUNRNWJUaFJPTk5FVnZGX3hCZnlNV3poOURLUUc2TjRPWlQ1WHVBMThhVmVlQ19adERKZjhRM1hzNThUS0hQOVF3elnSAewEQVVfeXFMTnhBZjBjSW5SUk93N3Zla29DWmZSb1YwMGs3TkltYmNCTldSSzVRUjNTSG9zTzJINFBQOENkM1dyV2ozNWtvTkRPMGJZei1NeG8zVGhyYWZuWVI4WkU3NWhJNW5hNTRWN3l5RkptbXB3cnMtUXM1QXJwNXF0QVZ1bFk3aTZvQWJuVmtNSHJxMVExejZ1ZVEwTmJzOGJJdWtxZHU0NWZsRVZ3eVRTbHlMczNjbFU5blp6YllzOWlIT1RKRzV4NEZ4Sm5WUERvS2RFRWhmbmlKd3E0TGJkSGtEOTlhYVpfOGowMW80cG1lQk0yLTRBM3FPR3V6MVA5a1BmYzZDb05oRTVxLU1UN0hpWDVBdkw3bTRDMGgtWWdMTGxwUWdRMUJQQ1R1M2JraWFpaVRDYVVLcDRKV1RPWGZ3bUxqVmMtOHRNa1RHdzUyOGg3WnhQeE54S3ZXRVpYMjIwV2tJRGRTRi1pcFVUem1PcWg1dVdsOWI5bS1Ud0NWUk1tQXRlV29TQlU3MXJwb09NdWN4VWR6Q0syQm1nVEtpRkdNVjNiYnRvdDlQOGU1U25lbk9sNHF1T0FYVFNmNFNGdEQ4T3dENTRBbUF4OXdsSXZybDhKUHRtZHVEcEx6OEJKd05jcTRZcHpWbm5tMTVqU1VsT2lEMDM1R1hDNU5vVVB4MFhQWlRySkt0WTNVZWk3dDNuQ3VDd3RyMGxHV24zTTViUnJHRm1WY3ZrT0xHWFZ1XzJwNEo5VkZHeThOZWZnV016ZDBEMjF5WUdFNDU5b2lFaWhIckplN2ZaV19RdTQteGFzT0xxUXFEbkU?oc=5",
+        "date": "2026-12-26T14:44",
+        "source": "العربية",
+        "category": "社会"
+      },
+      {
+        "title": "環境安全部門が砂漠化と絶滅危惧種対策を推進　サウジアラビアの緑化構想へ",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40bVAzU3g1OURWdFRIdEQycEc4WG9sMFZJb0NLLVFIS2xsb1RjeXJfLW0xX0RsUUZPZVF5cnJ6aUJtbm54c3Fr?oc=5",
         "date": "2026-12-26T13:42",
         "source": "جريدة الرياض",
         "category": "社会"
+      },
+      {
+        "title": "チュニジア、サウジアラビアを歴史的新イニシアチブで表彰",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zTHg2VTNWREZ5NjhmNThjLWlIdTh3WGF4ZXZwS1lUZ2ZKa1dyUkYwdGtNYVJlWFZ1UmFnbzctSGxTU1ZMVVhZ?oc=5",
+        "date": "2026-12-26T11:00",
+        "source": "صحيفة سبق الإلكترونية",
+        "category": "政治"
       },
       {
         "title": "サウジアラビア、観光ビザの滞在期間を90日に延長",
@@ -228,46 +263,11 @@
         "date": "2026-12-26T07:17",
         "source": "أريبيان بزنس",
         "category": "経済"
-      },
-      {
-        "title": "サウジアラビア主導の有志連合、イエメンの反政府勢力フーシ派のミサイル製造施設への攻撃映像を公開",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWmk4cmlpVWVWTmZMT0laTHhmLU02eUJkUTZ4VENPN1VfOVhKaW0yWUczY0IxUjVHTmNRa0RlTnJXOUtZSzU5UXQwR0JnUjZrX3pEajNyWUZFMmRLNWgxajRqVGVsOW9iOTBZbEVpYUFqRVpYUFgwXzNUaDhlY3hWNEoxYVJSTVI3MC1yTWpaS1RvT0UyZjkyR3hUNA?oc=5",
-        "date": "2026-12-26T06:16",
-        "source": "CNN Arabic",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビア、クウェートへの攻撃は主権侵害であり地域の安定を脅かす危険な行為だと非難",
-        "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxQS3Qzb0pWWjdnUXJySktvWGI5dF9TSXZuQnBmRmZDYnFJbG1mbFhhWFBhOW5IMXphUmJYcWlQVi1TVnZ1NmRITVgxbWthZ2ZNaVdqandJUHZma0dkUmxtNFY0eXFJNl9ZaF9HU0lOOGJiYW1HVDRjbnIxNUtMT09TcGRady0zdlBPUVE1UmdIa2dkYW1sM2FkV1phaFpHNVdXbnRXeDQtWkxXYVZ3dXhMUWZIa0x2M0VSeFdCZFp0TmYzM2p4RXpISUFsZWczMVVSUnhkeFhBQnVZZ1ZjT2tfM05TSExuelh4bnM4dW0tUDJ0UEZKY2VIZWtuY2U3R3VuakZ4anIxY0k5NXV0ZWUzQndld2dYdDVPRnZLMDhUSWJDalF4Y1hPaDlJQ0s3UUdMX1Q0WHdKb1o1Tl91djNLNEQtS1dlenFlbFVkNEZ6NWpCa3Jlb24ybkVMNTZVamc3UExHdmpiMWk0eXpwRjIxZG9wRjg3N0lHSlVXaV9USmc3ZGNWNDBwVU9ZUVJscWFFZ3R0Q2VCdzVqUXM3b3hhSWEtV1E2c2hCTzExWWtRSTdCNFJ5akprX2NPMFBpWUJ0Yk9VZVpkN3Q3MzloeWdISnZxeVpSUU02S3QzR3lzbUhBb1VMVkRuMmZGUktRMzlzczNxMmVJUHhzNTZyakZfTk0xUWlnTl81VDJWQUtGdWRrNVprS2EzXzFwQ3pUTVBuSkFPam42eUgwb1BWZnVJLWtlYzB4eTE2eUF0MzRBalBaSGFSZDc4eVoxbFQ0M2wxb2g3YWRDNm4wMURDb1Zla2xjcU04Y2sxclVZeNIB8gRBVV95cUxQS2dGS29zVWxzcXhMamZma3hWdnhpN1R5V2tCRWsybDh1YU1WVHhtVmRnYm91MlhJTXFvU1JFM1pGLWFqemEwWnl0ZDBfamVOeU9tal8tMGx5eTRvbkdMdHdQYTEyRXdUTEdiX0F0cGROMVd2QkoySjVuNFllM2xBbDV1Tmc1YzA4eGx3Z0k5NVFNN3Z5TTRrU3Q3N25HZ05fWkJIOXVnWHJzb0RMY2tUdzNyckg3TGtpekRuZTNPUG85TW9USkQ4bEhuUE5YOTNBZzJFVDBhMXQtUjBIaTFHUWJfa0t6MTM4a3ZVT3kxN0RpNzVRLVR0Z2lSMGc4cWUwNGRIcl90SDRTb1J0bkJHMy1BaG9sYUpaSlJRUVZJU29LTFF4M2phcHF0RGtKWmNwbFdSYkc3TkJRcHllVUNtNWtsUDl6QXFDM1BRbmd5TzZSaWhreUg4Q3RoSlQxVnF2cHdRZXYwQ0lNcXNqVmtnOXJKenpJMTVZTzE1X2hQbGJpMThwTlhmbzUwYkwxZEdDb214MHE2aWpNNXA2X0taR0djSWlwb09odEtxZkFvMHhrVHp1aGZHNnJaYWFNSjBzVTdYajZJMmQtN3hYYzV6UXNIcEFCdmpXSnJxRjNhZHpjallXUndqSmFjampKM3JUM0RCOEU4WWctTFB0Y09lb3NsS3Zlei05NThmbnRWVFJBcjNxTTh1eWpHRXpPclRfczIyX1dKdm1ybEdxaHdONE9ETWg2UFhoN1hKTkxpbnQzYy0tSU1xMW0tZWh4aTRCeFlwcG5JYWJYajZUUFVpWG5SLXpwMjJHMHhXdFMzaW90Zw?oc=5",
-        "date": "2026-12-25T20:02",
-        "source": "العربية",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア クウェート攻撃は地域の安全保障を脅かす危機的なエスカレーション",
-        "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxQdmpKbnN4S0ZDUmFqb21OUDlPWk51eDVockktdVUwZFRMclhZZ21jZ3NlZFM1cDR5cnNFYmczRHhQd3d4ZWl5U0JBSFZnVkdJNkNxLUF4b1ZUZlo3djF5dFFxQjlhVDhmZnBtM2pvdU1mal9kMmtQdHVFODdIaE9uMl9VbkRqcE1fZGJSa0t3bm9YM29KNGxBSXJyUkI0d1R5NTUtZDVjX3pDNHFFYVRwU2dfWUJ6YVpqUEcwaE1kb3d6OTAzYmZzdGxWcWlvT1FsZloycXo3MFhxdnhuNzM5UTBpaXotbW9ZS092OFZRWndYbjNURnJlZDZDdmJmNmtuQlJPR0JQT0JtRFh1TzN4LWQxbE9rcHE1UGlXRUR3WkU5U0xVNEcwX1lONm1nY0NObXVhOWtKWTAzcS1SNF9uY0xDTkxOUnhmdDlLNVQtZkFwaTRXTFFJdzRmTE0ybjdXWDFMelJENFNLeG5SYk9rTkZfZE1ZWEZVOTNXVG0yMHhsckhDTVBobkFlTkp0LWNLRWkybHNTNUg5cEgzR3ZfRTV1ZnVNS2lFbjNHb1RHQUhHVFNDRlZLczZkU0dUMUs4RTJmZTl5ZFR3SzltYlJHWDFuM3RheEV0Q2dDcHVZcVZmNXBVeWlyMU1mZjFBTmNwLWNuc3hwanFfQWthbU56b1h3cHA2RldKVE5qRXFNWVllQjBiTmJNYmRhUHlCRFp3T1M4bU10NElqLVNiNVhpVmdsTDdqdWtPS0k4ekt3?oc=5",
-        "date": "2026-12-25T19:17",
-        "source": "الشرق الأوسط",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビアから支援物資8台分がハドラマウト州に到着",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEX2RZQ3hKMnVvZUFyS1FrX1BLVGJKUk4tLVl2N19oUHNIMTF0Sm43UzVGUzFBREFGcjV1dkZjOFhtYk1RcUNJ?oc=5",
-        "date": "2026-12-25T18:40",
-        "source": "جريدة الرياض",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビア、観光ビザの対象国を拡大",
-        "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxNbktvNWdmanpBR3NKUUxhVEprQXUxeXM1UEgtV05XUjRYS3doeWRRU3RLZl96QlJieG5GRzVwRWtqSWdtNHB0dWFWT2xvMTFacE11NW1FWDFiOURzbUVNR1FZb2xGRGVMcU1JRWZpbDQxbTM0di1wQnJUanVLTURrejRTdlVsTXpFaEwtcmJiYWxxQWZYOU5DdG40UExLVjI3dHp4cW93WHVNcFdJQkJVMWppazJUZmZzTmhnSmV1ZTFZWUVvbC12VG9kWE5wU01VaklFNkdnU3piUmt0MnBNSk50RWJaeGFlQmh2VzZ4ZDg5ZGF6N3BVSUVoaWpOTF9GWUVYT2ZITllXcWNZcjcxRjk4dWJqTVdZUnMtYVVYd18zZFJkc3pweUVBRTlyTmxfMlFuNXJzaEhDaklsamxrWnVqWUFNYUp5eW9ZWXFWdzF4Zy0tODZ3bVNRM18xQzFqMUhrVHZQcUt2SVdpMjhhNkZnNGtIanJMWjlmeHhxck5Ta3NIQUtzZlJZTUNSb0tmMVhMb3RkaFFBUUJ6M2huUEswdnpXMmNEZlZERjd6X1BubXVzLTFpTjVGbUxHelJPMzdiQTBjQW00M2V4X3BXTXFDYXB1cS1sWWRiUnYtQl9POUxqdE5YWmJWNjNvYl9FeVRweDk3OWJ2WnRxYjUxSVlSWHcwbzA4Qm4xTW5jRmlhWFJTMlNPYm81TXFlZ1Zpdm0xOWxIU01IRkHSAbAEQVVfeXFMTUVZcWk2Vnc5RGphUFYzTUhVbTg2NXhrckRmVkRNYXhmNmFiRF9wOURCZG5odFVVRjNjeEptNERWRDM0MjJXXzZZMmd0ZDVYUE9yODNmNGlEM1hyZFhNLU55Sk5kaG1vQkNzYzdxMlVKb3FIQVRSZ1EwQXpDQkpOdVBuU3ExN2NjRGJRUGVuNl96UWJibXRQUXJudTZ6RTVHSnM1QkxBM3dyd3hZZ1paNlRUc19FLWxBcXRlbWJQTG9OTEdneWFGeFNhM1M0Z3FrYnFQNVIyaWRVMWhacTY1dzFfUF9SOFgtSGxDOFA1SnYxSEhNSnp6eWtXbjFjRXFtRzd4eFc4ZWFXZ3l5OGYxWmZzZnpBN0hKVUtqZi12c2MtRW80NlNBcXVkYWJ3QTE2WHZVREZzU2V6dXVPbDVYVi1mNHE3OTdPSnUxNlk1MGhVT3BTZW9mWk5MUVRHM20tdGo4bmFEV21MV0ctaDlBU0NwaG1yZzgzTDNNR1lqY3h6eXYzc2FZei01c3JyQkc2SzF4WC05SHdQVnlLUWpmTzVuU2ZBMUw1MnJld1JhS05hWlJFRWgwczMwVjZIbmdUWlI1OG5DSFo4XzNGV284cjZmM3h4TWc3ZWlJYWMtODdmYWZhUURXMDhVNG9ITnZJcFl6RnU4WDd2anBOcGpudzJ2WHd3Q2RBOTFlNmpocGo4TXZxM08zVUhsN3ZQb1BYRzd2QXlvZWRnMlJ4MXNPcEI?oc=5",
-        "date": "2026-12-25T15:11",
-        "source": "العربية",
-        "category": "経済"
       }
     ]
   },
   "news_jp": {
-    "lastUpdated": "2026-12-26T19:18:54.103373+03:00",
+    "lastUpdated": "2026-12-26T22:43:21.706078+03:00",
     "items": [
       {
         "title": "サウジアラビア、クウェートへの無人機攻撃を非難",
