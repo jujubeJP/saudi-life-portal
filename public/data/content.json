@@ -1,7 +1,7 @@
 {
-  "lastCollected": "2026-12-28T23:47:48.300132+03:00",
+  "lastCollected": "2026-12-29T03:18:19.204678+03:00",
   "security": {
-    "lastUpdated": "2026-12-28T23:47:48.300132+03:00",
+    "lastUpdated": "2026-12-29T03:18:19.204678+03:00",
     "mofa": {
       "title": "危険情報：レベル3 渡航は止めてください（渡航中止勧告）",
       "body": "海外安全ホームページ: 危険・スポット・広域情報",
@@ -32,16 +32,8 @@
     }
   },
   "news": {
-    "lastUpdated": "2026-12-28T23:47:48.300132+03:00",
+    "lastUpdated": "2026-12-29T03:18:19.204678+03:00",
     "items": [
-      {
-        "title": "大使館現地職員募集（次席（公使）秘書兼広報文化）2026年12月28日（月曜日）まで",
-        "url": "https://www.ksa.emb-japan.go.jp/files/101135435.pdf",
-        "date": "2026-12-14",
-        "source": "在サウジ日本大使館",
-        "category": "政治",
-        "is_safety": false
-      },
       {
         "title": "ホーシー派の攻撃予告に対する注意喚起",
         "url": "https://www.ksa.emb-japan.go.jp/files/101122799.pdf",
@@ -71,7 +63,7 @@
         "url": "https://www.ksa.emb-japan.go.jp/files/101086223.pdf",
         "date": "2026-09-13",
         "source": "在サウジ日本大使館",
-        "category": "社会",
+        "category": "政治",
         "is_safety": false
       },
       {
@@ -111,14 +103,29 @@
         "url": "https://www.ksa.emb-japan.go.jp/files/101033581.pdf",
         "date": "2026-05-25",
         "source": "在サウジ日本大使館",
+        "category": "社会",
+        "is_safety": false
+      },
+      {
+        "title": "【大使館からのお知らせ】令和8年度後期用教科書無償配布の申込みについて",
+        "url": "https://www.ksa.emb-japan.go.jp/files/101029703.pdf",
+        "date": "2026-05-17",
+        "source": "在サウジ日本大使館",
         "category": "政治",
         "is_safety": false
       }
     ]
   },
   "news_en": {
-    "lastUpdated": "2026-12-28T23:47:48.300132+03:00",
+    "lastUpdated": "2026-12-29T03:18:19.204678+03:00",
     "items": [
+      {
+        "title": "サウジアラビアの砂漠で発見、1万2800年前の巨大な岩面彫刻",
+        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQM3hvd1doRGFCNXFDbWlsNm05aDY4WDNNV0NfX19ISkZPb3hMaWFWcmhqcmdyM2Y5T2hzY2dqcHltVXFIWDJwSHR2SG5MOGtCQ2NMTUFMVkhqOExodkRfWVNYOXVIQUZpbTVlUFgwa011NDdDdmJEVnJjalRfQjBVT2dTcFkyMndraGpCRmJSQWh0ZFIzRGdVd0x6a3NLX3FNTGg4aEN2d3o2aG14MEN0NGFSdncwTUVFRFRmMXpYOHgtLWFxaWs3d2tzd2ZwbjUxLXBCa2NKWl9vMUZhWTMyeUlfd29Wb01oTmI3OTJ0VnJvdkQ1ZTRIT0RDVUJleFlEMllLQWFjQjRJVVlUeTRUNjFRUGtyM0xmLWt6c3YtcHRMV3AyWGlBRzQwdw?oc=5",
+        "date": "2026-12-28T22:13",
+        "source": "Futura, le média qui explore le monde",
+        "category": "文化"
+      },
       {
         "title": "F1、2027年のサウジアラビアとカタールGP開催地の変更を検討",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUkxVQ3lyelVWbjQ0V1VuWUVZaVQzYUNkNE1PZWxxSEFVRi1CMmtRcmtVRjNhTjhPcW9jWnJjdE9KclJrMFhGQ1lEdjR0Z21Ja0RtZ1hDX3I1YkNKYlNIQUJSeEQ0YkgybTI4cDk2Q2ZXbFVZM29oMnVQeXFXZjk4X05vbEtZME1aUlZSZzM4WQ?oc=5",
@@ -169,31 +176,38 @@
         "category": "経済"
       },
       {
+        "title": "サウジアラビアの砂漠が白く　稀な霜が砂丘を覆う",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWmZLNENjdVZKMzhjX3NPbmJFNGVCcW5GQ0VJRGJ5QkUwNWpjOGRSa056bEp2TWdyak9MR0RMX0k2UzZiQVdVdXl1VEU4cXNoMnZzTFNJay1DYWlReEVTWGhMRkVvVGJ3eG9GbTNhLWJLc0JPOGZFSnBWTkdIMUt0bTNVOUNhTHIzVjFpN1pMWHlSZlR4N1BmejNWdUZ4cmJ1eFM1dk15NUFjVzZuaHIxcDE2UG9Uc3dCdkIwMWNreEbSAdYBQVVfeXFMUG1NS0ozVEtoS0k3Mm9fTWdBeTl1VHRULVVaZHVoNl9Id3RvOWtieE9ZNXBlX0NJTGI4OE52Z3I4Z21CUWZxekNrQjNwc3FyVVIzdTBuckx3UnFvSWtyM0w2dTlTMTNiNUNHaEJ0NWExM043NWd0cGxFY2tiRDFOLVZmOFktUUc2dEJtV0NNbndaYXlJWUNFWWY4bVZoMmpyWnN3T3EzUC1IN1JQZkdnRlFTeElrX2FRSE5JSXM3c3gzREppRlNEQkl0Z2ZHSThnQUZfaUxSZw?oc=5",
+        "date": "2026-12-27T18:57",
+        "source": "Gulf News",
+        "category": "社会"
+      },
+      {
         "title": "サウジアラビア主導の連合軍、フーシ派への物資供給船4隻を標的に",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVjVRQzRTb2RUVlB0SGhKemcwTmNIN2NYRkZyS2loYW1LazVuU1RNWFpLSm1nOWd0M0dxQmxOVThlSVpEeHJZb1h6T1MwWS1RbGJHd1NKRng3ZV94ZnZQTFh3dmZLVmh6UDRiWVA5QmF5ZjVsOXVueFpNTnh0MnFid3hsYUZtVEJPTGdHaEpiVTdkZm1CV19SeElR?oc=5",
         "date": "2026-12-27T18:21",
         "source": "gCaptain",
         "category": "その他"
-      },
-      {
-        "title": "中東情勢 速報：サウジ主導連合、フーシ派がジェッダの変電設備を攻撃したと発表",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmZOQ3hBSnZrcTMxNkFPRFlSMjl0M3FGcUhWMFhYR095REJrTzhmb0JGSENOeWZFMTZ1bGxUZjhRUDA2Ry1LVDBvM0QzcEJQVUcxZmpnRmZEbHBqUkdVc21OODhYdDBIbVk3aGRWSjhtQURFVXQ4ZzduTExvT2kyU1VDYVBvMVFYZEhpMlQzQkNwcHRNQzkxQlJzYw?oc=5",
-        "date": "2026-12-27T16:51",
-        "source": "The National",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビアの空爆でイエメンで11人死亡 フーシ派系メディアが報道",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUy16c0wzVWRDU3p3bzRiSjFFNHZrZGZaWjN0QTk1MXNVem44SC1vQUhkR2thcVpHS0NkYUViXzdnVG84alRCTVpLSDRqZ2NjTkozcGNyNEU4bVBnM3ZqMnZMa05hY2JQcXY3M3ZRQlU1QVBETE1xbmNSbXExZWlac19tWDFPZUVaZGhVaFhzelM4MHJNVlJhYjFKaTFaSkNNLUFEUXdjWXRfblNzdmZqbThtdU8?oc=5",
-        "date": "2026-12-27T16:47",
-        "source": "U.S. News & World Report",
-        "category": "社会"
       }
     ]
   },
   "news_ar": {
-    "lastUpdated": "2026-12-28T23:47:48.300132+03:00",
+    "lastUpdated": "2026-12-29T03:18:19.204678+03:00",
     "items": [
+      {
+        "title": "2027年のサウジアラビア　不安定な中東地域における安定維持の課題",
+        "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPY3hvTW1jcWcxMzRpT1V5cnNpZDFaSXdqZm1DUW5XVFhvTW9IOGpONm1FSmUzUzYxTnRVZmJWbTlXcDFCZTBMVGY3T203b3c1LS1NTGFnUjN2WUI0Zllac1FodzYtNWxxUnlnZ3hMQkZEc2UwUmF5RmJEMTBhZXR6RXl6ZUlyQ0RBU3c0NVRaZXBzcDBuZEozWHpkRWxySUYxMHV5WXpFMFkxOHgyMW5oYmhtRTJxU2RNQ3dTczJZaU51SVFjR29LTEl5WGt5QmJTZ3lnWHp3endnNGhNYkNaOTRoZkV4WGxnbklGbWs5MU5ZNkFVbE5vYmRDTlQtSjNKMHFzQm1mX0lmcU5HMXVVUVR3S3dCV3A3UXVVMkRORWpURVZtLTM5SGJnLXZib1JEbmYwdWpRM0U0ei01ek9Pb0htNVQtdF9vdU9TNWpMREZDdlR3M3FoMFNCSjJuOURVVkVRSFlVZXdUZzBiVUg4SXVINDQ4YW5XOUZXejliWUVDYXB2Rksw?oc=5",
+        "date": "2026-12-29T00:05",
+        "source": "الشرق الأوسط",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビアの商品貿易額が213億リアルを超え増加",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9lMzdDcTlRLVowZ0FNYkNfVnctX1RfU3pfdS1ZNTBDejlrbnhwODRVLTg5Q0ZUcWEwNERoVnhxQS1MdnU0RVdV?oc=5",
+        "date": "2026-12-28T22:59",
+        "source": "جريدة الرياض",
+        "category": "経済"
+      },
       {
         "title": "サウジアラビア副皇太子、アラブ連盟憲章委員会で人権改革を強調",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xTV9sakhHUklMR0szcHJjQWE2N1FkQl9ON3JNMTZTQjBHcGp2RHBxaG1wU2l2bldzTHZkVWVCQnJ6Qk9jTThF?oc=5",
@@ -202,7 +216,7 @@
         "category": "政治"
       },
       {
-        "title": "サウジアラビア映画産業、興行収入1億ドルを突破",
+        "title": "サウジアラビア映画が1億ドルの壁を突破",
         "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOeU1ac3RBbk1yYThDSFpfd2d5bXFlSTRwQmo2T21vbDlVVXdZWUZOamp3aENuZDIzRDF4UlBHX2E4Qi0tZ1p1V1FoRmVMZzVSNmdZVy1Pam5mQTJEci1RUjlENDVGekNlM1M5b0c3RmRPdnY4UDJqU1dLRExnTy0ycjVIWGhabmdGbDBTSUlUMVJSSmxrSENJUGlrM2VTb1NhdU5TQTFZZzlBd1Zkb2h1VmJ0UlpYRlhlaVRFRTV1MlFUZWZ1RWxoRHVpNUZpLV93RGl4bGxLcEdPS0IwVHBuYXhIdW0tU3VwdHFua1pKQ3p5a0ljTWFJdUtCSzcwdmdHcUxKTldPR0JmUWlSekE4TkRZVFY1QW1tWnk0clpmSVJVU25FUGZqVU1GdmxEbVI4emFlRUZSWGZFUW9LcTJqYjJncTJUQ080UmFpNFhveHhMOVk?oc=5",
         "date": "2026-12-28T19:57",
         "source": "صحيفة الرياضية",
@@ -216,11 +230,25 @@
         "category": "経済"
       },
       {
-        "title": "サウジアラビア株式市場、2027年は経済成長加速も企業利益に明暗",
+        "title": "サウジアラビア株式市場、2027年は経済成長加速も企業収益に明暗",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6VHlZcktTcXNUMWNhM094TGZlMWQyOWJrMTRiWTJJRWhJZzJkekZoeUExb1N4R0l5RmdXYkFYYTNCR21jMGpwODdXd21QODB5TnVobtIBVEFVX3lxTE5qc29ZT1hKbVRIXzZOUEtWTm0zSXk4RnFpVU1xLU5hVnIySVVZQXhYUEY0MnRyTU9uNnpjUFhJd21lUTNhNGJLcGNobkQyR2xNNkpyOQ?oc=5",
         "date": "2026-12-28T16:58",
         "source": "عكاظ",
         "category": "経済"
+      },
+      {
+        "title": "サウジアラビア・リーグの外国人選手がイスラム教に改宗",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0FTRnFXNFVrWVhSeTBpRWZBWTFJckdoNEJURUhBQzRKQW9pS05ZZnpGcmVoYlh0QnBCT2I0OW1QT0RLUVVJNWpSS3VpbWJUWHpWNU5aTDl5QWk3YTcwdVRXV0ZoM3Y3VS01YV9ZR1lLZlZPQ3hvcVdBd1dXLXpYX0hVeTRaejZlYm1uR3R6NA?oc=5",
+        "date": "2026-12-28T16:47",
+        "source": "CNN Arabic",
+        "category": "スポーツ"
+      },
+      {
+        "title": "1月から3月にかけてサウジアラビア広域で平年を上回る降雨",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FUUtVOEY5bFVNMUJDcHB4dDZVdlRSX1g3Y3VXdENuZjNtTmZNa2RES25JM2RvX09mWnE1V0F6Z3E3azZaUW1ueU01UVRtVTBoZ3fSAVRBVV95cUxOWXZMb0U4bEV5bkhtTHR6WmhOd2VCVTZZWG41ZkNyQXFlaTRQOTlwS01uTHVaOHVITm5MdTBmYnJ5ZEU4T3g0M2wtT3pDUHdfUVVuQ2Y?oc=5",
+        "date": "2026-12-28T15:37",
+        "source": "عكاظ",
+        "category": "社会"
       },
       {
         "title": "サウジアラビアの農村部、天水農業の生産量が1100%増加し7万1000トンに達する",
@@ -230,44 +258,16 @@
         "category": "経済"
       },
       {
-        "title": "サウジアラビアのAIサービス「ヒューメイン」が応答速度で業界トップ",
-        "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxQUHVadzNUVUJySVNpSHR0NnRKVGJVS3c2UktxanNPTE9ZVjJZS3RnTlFuWDdBQTZyNDJ0ZnhCWXFVeUJBS2V0R2JRYkk5WmtWSTFzTHJtUUZVbGdlTldaMms1YUd0RV8zR3FKWkE0ZFdwQkF1R2pyNGhsdkVvZHpsdEFUTUVLNmt2amhMaTlWTkZTQWtROVFlMzU2Rl9kc0Q1cTEzbHlqZXNKRVZCU2lIQ3VGNk5udFNtdXRZaVpLY3Jjb3JQV0lUdVJkQUhnRWFSY0RsZldwVk4xVnNwUk5FN2E0elZCbmdCU3V1cnFwc2JfRl9NQjNsOExGc1dlUGtrNVhEU3UwSTNJU3ZVdkk4eU1QRkVGSEhKNGlMb0NOVk9DYU4tRXZoNlQwQ1VNVmNBNnJNbjBhelg5dVdfRkdEd3V5TmtRT0VpbXJFaEk2OXZMOEdrckJiRlNRcldnaGl2LVZLWkd5ZDZ5RkwxelF1WDRkN3Y4ajFRV0JVa1V5UVFWaEI3VWV2N1RTTzM4NFlib3daTlJsMDJrTkt0VzRkNE95T1E2MGY0MmRFQjFBMG1mT3ZpdU0wQzhWOG8zQWpvZThwY2U2LWk4WmFGUC1OUE5ELTdkLUxRR1U2YnZQT2NpM0VaQ2RQMjZlajEyV0dzNk92bnRwbmxpU2pESk5OSXVhSHNBeVAtUzNvd0lRdHdPcnVBNE1EY2pvTzJlcmFnMmU0R0FRLTlZakJFSFdndDRLcThTcjYwUms1YlZyRy1HZk1FSU9uWlBsN2RyTjVrV013M01qYlBRTTVpMUY5TUY5SFI3SUJ2QjdHeHpqSFF6bG1tZHdkOEFRWmd6M2lSQnNtVUJiaUprX1hRODYycC1Ra18xUUFmemVscFJuY1dFNmRn?oc=5",
-        "date": "2026-12-28T13:44",
-        "source": "الاقتصادية",
+        "title": "サウジアラビア株式市場が小幅下落、取引高19億リヤル",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02NDZyNkRYRE5vZTBXbmdJd0hZODFyVGFVY0M5QjBzNjdZZWpzZDFZTHF4UUx2LXRjS2l4bnEtRzEzSmtIT0xr?oc=5",
+        "date": "2026-12-28T13:45",
+        "source": "صحيفة سبق الإلكترونية",
         "category": "経済"
-      },
-      {
-        "title": "サウジアラビア金融監督局、ダール・アルアルカン株で被害を受けた1万6000人に補償金を支給",
-        "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxQMG5HcHU5Z0VSRXlJcTV0ZHYtdnpsUF9iNTViRnZQWXVVLXJ5cTZ4NWZDYnJlVEFvVjBNeTlwZ0lVWi1FTTZsN1E0amV5ck9IUEdMMS1CV1lIMWctSDVsYnk0dE5aNWs1YWtBZWttMHhPYjhSLV95MHBOdkR2TlBRQ2FWMXNaUERZWlJUSmtrcF8xTWp5U2IyU2J5Si1JRVdiekdrajljamE2c2RkMW5XX0puVnktVzZRR2YtZG5Ha0Y5ZG9oOXZ6ZE10Q3NabW9fckp6OFdBQmZuZFNKRzhHT0NBV3ZOQmJFWkFuSDAxZ096YXowM2VOYVJ1dFpLQ3EtQnBZZm1WUm1ZRGpqY2JlVGJzZ2x0TXUyZXZaSjNpLWRPWVRkZFdseTlZc18xcXVRU1BzRTctaEhoRXJ5SzN1WmptMG5DTGFmOTdFYklsNXFGalFKczN4dk9PVTh1d3hnQXBoY1Y2M2Y5WmRrcTRhaDhGSHltalVtODNadml0dU54WGl2bV9HMFZBWmk2SkJPWmQxbHNObDJ1Q0NBTmRoOXRDb3Y2NGV2a1VSR1pJY281bS1iaFpnNVpSTnhPOENsTWpfZElNdmFoaGt4WTFvaVlQd2JGTjgybF9sRk5FTVFJQXV0U1hVZ0M4VWdKeGhXOFJOQndmZzMwbzhsWWV3NThGdDhIZmlBbjZ1djVOdHpROGYyREFLbGR4a0JLeFQ0NGt4RldBSXlfNmlMblRVRzhfUndDZXVKMlBoOThaTmzSAcYEQVVfeXFMTnlyRk1NMEpsTWFGZjFaTU1PSHJuX3BzdzQ1OGI1dFRmazNUN1hVLXBKdExnblNsMlk3WkVnN0ZzS25MOVBkSTFEUkZWREtwb3dMY3hnbVRDcmV1VU9MMGphMkpEYUplcmttaHBWQWttZ0dpYWVFWmhOYU1BN1ZmUFp3TDVVZDNnVDIxSGh6Rk5QLUZmdWxtNEJyTWx3UFROczFpemJ5aW1kblZERTFNZDVzTDNsbUo1ZXZ4VG8xZVdobTBpZzVabFBYVVpHMDF6VlVfM0pVT1hEcEZqVDhpUk1KQk9XN0lUdWdFYmlaa0VMM1ZkcDZ6a2R1ZTRaU0xrLXQ3LTByUmxEU2lIVklXa2M5VWR4NFBsT29sbW12MVdsMkZYRDFJN0dDeHVKV0JENTlsWWowWkVad0VPUXo3TkxWLWtLZkxqR0drOE9hQmJ5ZW9VTHNwamFjQTFlaW9jOG92b3ZRNGdjenlqU2VPYXVPS25JYmhPRmd0eU9FcWFFck0yTXRHVVFMeWU3M0U3a2MtT1Q2Qkx6WGZWUHk1aVAzMC1uNVVuSUxQa3R1MGN3NnNWTzl6OC1LOThBekJ3TTZ3ampSdnBTMDd0cVI0NW11aklyOVI1QjlsNU50aW9xc0hSY2VqcnhBY0hDSGZzaEh1OTJWRVRFZnE4dHZMbl9QOC1aRk5kbnEwMW9iWHdpNmVNaVN0cjR6ZDc5dDdRU1R4aXhuZWVGQmlTZ1ZJQkNMV3hqRDRfUXk1RzRuanlRQ3BadVV3?oc=5",
-        "date": "2026-12-28T12:36",
-        "source": "العربية",
-        "category": "経済"
-      },
-      {
-        "title": "文化 / ジェッダ：音楽と文学の対話で探る、サウジアラビア歌謡の記憶",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1KZVl5Qk9VZkxSV1ZYdkx5M2IzZUNJbWJtbHRndUwwTUVTTENzX3dKVzdraXBQbWQ5cV9iSkhVaUdMcHBxMEE?oc=5",
-        "date": "2026-12-28T11:24",
-        "source": "وكالة الأنباء السعودية",
-        "category": "文化"
-      },
-      {
-        "title": "エジプト、サウジアラビアの援助に含まれる　小規模事業融資で5つの協定に署名",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVWVJTm56UFhncmpBS0E4MmJ4enEyeGNKaExHOEJtUTBYc3Y1bENfaWl5U2tBaWhHQlBtY2ItS1RPMG5TUk9hczVSLVNWMFc1cGIxMmxYMDBxay1NN3p4Q3YwZmRUNjNZRFRRWDA4R2JfMmJteE1uQVlMRXpZRFBSNHdtVlNKM2lNdjhRd1dWV3h1TjUyM1paYUFOT0gtUFV1NDVCS2dwYjVkRzA?oc=5",
-        "date": "2026-12-28T05:01",
-        "source": "CNN Arabic",
-        "category": "経済"
-      },
-      {
-        "title": "モウサイト選手が語る、サウジアラビアでの予想外の支援...アルカラス戦は大きな試練",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3RVBZamJPQ1BzcTBFS01rWXRHRG0xTWFSUjh0NzdjRms5RWN1c0tXSTNZRnJUaUNKaGZLdkY1U3BoYW9sM2Q3Yjg4Qmd0WU9aSmfSAVRBVV95cUxNZlNfaGVhYmNQOU9Fc2F0bUlueE9UU1Z0dWhma21RUWVzY2J5aXlFVzhFaTEtN05iQ0x5V2szVExmRkNWczhoNUwwVENSQXVQdmpHUGQ?oc=5",
-        "date": "2026-12-27T19:49",
-        "source": "عكاظ",
-        "category": "スポーツ"
       }
     ]
   },
   "news_jp": {
-    "lastUpdated": "2026-12-28T23:47:48.300132+03:00",
+    "lastUpdated": "2026-12-29T03:18:19.204678+03:00",
     "items": [
       {
         "title": "2026年総決算：外国人選手の支配を打ち破り脚光を浴びたサウジアラビア人スター7人",
