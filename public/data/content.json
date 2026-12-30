@@ -1,7 +1,7 @@
 {
-  "lastCollected": "2026-12-30T20:39:22.383127+03:00",
+  "lastCollected": "2026-12-31T00:41:15.017230+03:00",
   "security": {
-    "lastUpdated": "2026-12-30T20:39:22.383127+03:00",
+    "lastUpdated": "2026-12-31T00:41:15.017230+03:00",
     "mofa": {
       "title": "危険情報：レベル3 渡航は止めてください（渡航中止勧告）",
       "body": "海外安全ホームページ: 危険・スポット・広域情報",
@@ -32,14 +32,14 @@
     }
   },
   "news": {
-    "lastUpdated": "2026-12-30T20:39:22.383127+03:00",
+    "lastUpdated": "2026-12-31T00:41:15.017230+03:00",
     "items": [
       {
         "title": "ホーシー派の攻撃予告に対する注意喚起",
         "url": "https://www.ksa.emb-japan.go.jp/files/101122799.pdf",
         "date": "2026-11-20",
         "source": "在サウジ日本大使館",
-        "category": "政治",
+        "category": "社会",
         "is_safety": true
       },
       {
@@ -192,8 +192,43 @@
     ]
   },
   "news_ar": {
-    "lastUpdated": "2026-12-30T20:39:22.383127+03:00",
+    "lastUpdated": "2026-12-31T00:41:15.017230+03:00",
     "items": [
+      {
+        "title": "米国の在庫増加でサウジ原油が3%下落",
+        "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQcnF1QXVDVjdEWERnTTFJOTA1LXQ4YllONFVIbU9FZW1HVVIwdGdZazQycXNfY20wNzQ5eWRWNGdfOEFHN094WXQzdkw1eGdodGtxRTdyOXFZUEZ5bm5Ob1ZlUk9HRGYzUkI5NkRhQkVtVEdGSlNDRnhGZlhldmlRZWdRVWJxNmtsZ3JlazNfX21KUHN2Vi1nUklLUmxqdkg0czl2bFhXOThxeGVSVWRxNlUyRXFocWpHOXNrMF9ROVpxeGQycjJOcEJoOWd0YkdkbVNXRHRuWWY2OGZaZS1ObFU2SzhGN1ZseFg2UllmWThncTRmMXVmTUNLS3FIUkpyek1aUHhtcGgxTXk5UGxKVEZzU2hVc0dUYk84cm9wNmJuMjZYdjl5UV9oekdHanN6dEplM2FhSkV4c2NMNEF2WWxfeEwyX0JKajlMa05QYkIzVkZtY1lMdlktSVhIU1BSRGZXWmV0R2lXVEtvZDJFVU1XUjJfX1pCbjNKTXlVMnkzNHBoQldSY0RuY3FKejBpZXVUdW9CdjNTbmkxVDVpM0MzX2dWdjJL?oc=5",
+        "date": "2026-12-30T21:13",
+        "source": "الاقتصادية",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビア、新教育制度の運用を開始",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JQjkyWjY5cGpNUEJpNFcyaC1vMmQ3RDBrOE0wdXJfajZPeTZaVldyd0loNC11d3pvS2ZIUDZDUGx5dWM1VG1rRDVCb2RxS2FjUWfSAVRBVV95cUxPLTlobDNaek9hM0Jhc041S0ZZVUlDdjdZNzJvaFQ3eGVJZlZnT0liT2RSdFNTTXNvSDFKTjVjVDVfdVN0QzlMTUgtdkw0MzRaal81MFg?oc=5",
+        "date": "2026-12-30T21:02",
+        "source": "عكاظ",
+        "category": "社会"
+      },
+      {
+        "title": "モーリタニア大使が語る：政府から国民まで、サウジアラビアへの支持は一貫している",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fRk5kYjhoZ080NXFyQzdONWhyZElwRGx1TVJ5dnpLbzZrd244dW4wZ2JzdkZHS3BxamtRVDM2c1hmWncwRnNVRE14MkZlNUlNV1HSAVRBVV95cUxQYk5sTlpfcUJpMjhtekpVeldUTTVQZUpBUmRya2ZCREhOU1lzc0VZRWplNjZQMW1ORjdvTmlWcHhvS2huTV9RRUpObWlLM1hQY25YZ00?oc=5",
+        "date": "2026-12-30T21:02",
+        "source": "عكاظ",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア、建国300周年を国王の後援で祝う",
+        "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxNbTJNbkptVUkyNlVRZGk1ZFlJVXVJZHQwS0lFcTZUclFfVjZvS1ZsWDVlY203ODJEMC1sSTRveVRLWnhzdlhIV1RqUEV1WXlNTnVwOFlPYUdKSUxEOG1fYy05RlJWWUhQbTNoZjF2UDFQaTlFWmNlN2tLcEcyVmFzc0xLSFItSXJscjNDcm4xUDJ1b2lxVm15LVJGNHY5TUc2NnF5X1dnRW90b2Uyd1YyQzNoYWlPQkJoTWpzVXVPaFZYVGVZeG5FeFFVd2MxUzFBS1AxOXdpeFFPaUdGWTRQb1lvLUttQUpCMFo3SVozVHFoX1VRX1lUeVUwdDFobkR1c2hqVDUwdnpIeVg1aUdzRjZxdmZ2YnJMMVZlXzBHRzhWUFo0Y0pOaVh6eFBwTWJVd1VBcXVmM29McnA2RlJ6TkhENElrTWNoeUdwcno3Y2ZHZGV5RTNoWjdVTS1OMVRNcE5uMTBKQ0x5cldpZFBNaVFaQVBQd3FydGVqZHNwQlczSnlRZnB3NkZSRDFtSnF6WDdkUDloRUx4c3ZqVmR2M0V5Ym56S09xMkExTzhFQmhuTEpQU1pjWko0b1NQYUZrZEdXVXc3VFktR3MzaE5TcVFrM3dxQkxRanc0N3hRSXFSellIc3VpYjFFVm9DTnB5M1lWbTg2QXZVajN2ZDhwR3h2OE10Z1RPb1k4Vk92emlOOXN3Y1hRampsMGRVOVVLdENpQjhkdG53QlAzUWVpeHJjQVg4cndqOTh2RWpWQWtlZExTTzNzdUVBM0dQaXlfZjBPOQ?oc=5",
+        "date": "2026-12-30T20:01",
+        "source": "الشرق الأوسط",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア、ガザ地区北部で食糧券47万2000枚を配布",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Nc2VhNWd4amROZXNlTUVGQW9IRXhpUS1tcUhCVXI4MG91d3o5OWdtdVZ2R19ENEdSWmpMTllPdXFiSGVwLTdV?oc=5",
+        "date": "2026-12-30T19:05",
+        "source": "جريدة الرياض",
+        "category": "社会"
+      },
       {
         "title": "サウジアラビア環境基金、スタジアムでの環境啓発活動「環境リーグ」第2シーズン開始",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HVHRxODczQjRweWRDNmpTNmx3UFBvc0c0NGlscmJLcEE2cGoxZjc3dU5DNlliM1BISlZ4S004X0FVUXJtdkZj?oc=5",
@@ -209,7 +244,7 @@
         "category": "社会"
       },
       {
-        "title": "サウジアラビア株式市場、年末に反発 4銘柄が10%上昇",
+        "title": "サウジアラビア株が年末前に反発、4銘柄が10%超上昇",
         "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxORmVJZjhJeDY3WThmRVdhUGl2eVRZWldWOXdQajZMVGxmLXNLN1BTMkJQMS1GYlc4T0l3UmZkQVZ0LWd3cGhmY0FkLUJSNmZ3M1pqQWhEWjZRX2NlMTZIbHA4ZTZNNXB1Tkt0ZFBtbEJJc1ZhcUQ3OEZNaU1pSjMwcU9LTEU4YkxjdVVqcnU1NGVlNUdKekZyMy1lSHlmeUVrdDIzZUVPeF8xd0JQZlo5cGtkaEFwazY2YXlvV1dUNzg4cDlNSUduaUdKVFRTT3hEWmoteEQxd2xubHZ1TUFqMXFETlozc3hXX0FZWHN4TUlpMWhCN1JaVTI5VnpEWFBnbmdDa2xuSHJVRGtXZ29ib1RRbXRjaHdJN01uTEJRQWZhZjROVVB3ekJfVzZYN3gwNW5VeFpRczlUdnpyYjgxeFlsa0U4aGZ6YlV4TDg1S1BMWkZzTTMwNERhMDdCY2tsOW02bm56d1FocUwxRC1YcXlZZjlJaVR2YTd6THpOWWRPQkZPTEc3UmtMMERFS19nVFdPQWdfT2NXOGxMdWx3ZlRwdkZUSUFKT005WnAzRDlwQkVUcGxPWkNWNWJ6Ni1WVjFpN3ln?oc=5",
         "date": "2026-12-30T15:41",
         "source": "الاقتصادية",
@@ -228,47 +263,33 @@
         "date": "2026-12-30T13:43",
         "source": "صحيفة سبق الإلكترونية",
         "category": "経済"
-      },
-      {
-        "title": "サウジアラビア、建国300年記念式典を2月22日から開催",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fbXNDSTRVcHdESUowdWEtblBSMFVUSG1DYzdOR015My1BdndDb2dtRjhoZW9Kb05aN1BXY1Y5Ykc0Z2xjU0E?oc=5",
-        "date": "2026-12-30T12:53",
-        "source": "وكالة الأنباء السعودية",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア、建国300年を記念",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TE9MR2FnTnMtSFFlblVVVGc2M3NwNnhuYWJ5d19fSTEzdTZUVGVVVkMyeEZ0UG5sbUk4U3RXVFIyQXctM2ZYWWJhUVRQQXlDdFHSAVRBVV95cUxOZ2ZIOFE5YTMxelVaaFNmQTROQzdSSm04QXNrVUNMTmhCa09BdmxnRUxGenpXQzdESkR1RlRmblpTNU5iQ2xqX2I4OUpCU0xqUjZmZlY?oc=5",
-        "date": "2026-12-30T12:50",
-        "source": "عكاظ",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア建国300年を祝う",
-        "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQbkR1dVVET1N0NkpjM3NyVkZEN0ZFd19oZk81dFRuY1BKOUZ2eklDYmFkd1Y0dGZaTEhia2Zhdy16RzhuM2tUTHNSVERTM1RmOXNWSk9lcHNQNU9GSVB2bGFIY0luek9leE14Z0w1d2F1N3JITFJMY0gwRHN5eUdLdFBSWVBfY2V4bDdXNTJJUWFRWXo1STRMaDNpU3hPdVRxZHBFUG5RcHZUa3p5WEllaFlXb1c2Rzg0T3BGY3V2cWtiTWRuZ05TYXcxNGRXOXpuRWlWeUQxamxPbll6eVhiazczdVRLZHVUa1ZHRzY2cFJyTG5fdExuNUgxOFNOYWpuQ1ZEQWZqa2tOakw1QjJrcDhjZnNXMVBETTJCS09reEd0LU11VGpwVmhoZ1gydVpiU1NHZmdVQnZFVVpnQlZnYlZvVW1uQVFJWlNpMWdXenpuWlNfNndqS0JmQ0lGNHU5N1JKQW9iYXpDSVdnajV6WDRieklhd2lSTlZGcEV0WDZpVklfMUJJbVhETzlzblB1OFNIZmlidnFadTkwMFU5eDQ0dUZLRGxOamczWmNHQWtac29rdkdPbXlzdkh0V1dDV3dKQTdtWjF6UzlRUVZJcHQzSFBBcWVZNkxzSlc2Mktkb05QVTM0YmVseHAzM3JnZ1RERlpHNkNySTBTdXV3TTBJZERuZzJWT3dzWjhadURnY1VqRVNJNElYLWVVRUVNa013U0FGVFhmRW8?oc=5",
-        "date": "2026-12-30T12:46",
-        "source": "العربية",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア方面へのフーシ派による攻撃を連合軍が阻止、軍事的な報復を確認",
-        "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQM2lleE5MZmQ1ZW9lVVAtSy1FdThCVGhGenVyZUFLZTl2RURidVMyN1Fpc2FhUFJTRV9KejFaS1dQYVV4cVZlNFdqalJ4U3g4bHdJelhpamVxbDhscGRfWUVUdzcyV1dVZGNfZ0JZRkhtSE5Xa2R0bEdBMW9XZV9fLWdiMEw4OTV4YTF6Z0U5RU1SXzdKbFFERFJDZ1V2SVBZVnRZRGQtYUtKaUdDcndGNFI4aVZid042ZHQwTEk2UUF3WXJqWk82VlpIMENZQUlhS2FPTmwwZ2dHUFluRnI4MFFQZ05TSHlfbUdlVkMwa3Fxd2t1Nkl0b0dIaGhjMERzYVlMbS1iMWlyWlF4Y1d2NHc5RF9OTkgxWFhVbURnTlc2ckZCUnRzUkQ5NjVKWk5hSEhDU29zTXF2bTdleV9yMUVpRFhSME5TX2UwbnJiNWw2NDVPUWRZcXNYWEJSVm10c19lN21SajI0bWFwUkI1Vk9XWHVBeDFvRmdHemY4TjBfbXJ6M1JQQ19lLUZNS2MzUjJQNlJqc250U1JYZ3pWWHVFNi12UHBOYWRlUlRZc051Qlp6RU5rY3dzN2xyRlFwREdzQW1fcXk1d2M3aExmaVF5bG9HcnBoZzl1cWZ2eEM4bTJtVFNlLUpfOWI3eWFqUUtqYlhYMHhCOXFFM25CR2hneThLOGt3WDQ1ZEpET2lVSnF5eWpfTy1n0gGfBEFVX3lxTFAwcDNzRzkyc2c3XzUtVnFoZnhxXzNZMkFDcnI3ZG9tNHdHLXVuY1pwSnhrWXR2ZkloaTd2LWg4TmVDVE00WmxLV0hWWEhDZ0pRWXZqZGNkQVphYUZIRGtOcXpUZGFiaGNub3VMSWhHNEd0OVFxZUxGakw2TFNRd2tpN0RpZVFwemh3WmtuUHZJNVhrSEtxOHhpVkc3Mm5sMXVzUlFGcGFUY0JodzJ6Q2NYX2sxWUxTaEM3ejFBX0RoSUdNaWdydXltamxBT0VGLXdzVEcwVUtYMHpzUHZIU2h0TjJfX2xqN0sxRmRrOEhrb2hnNGN0Nm0xUnZKNUs3bjhlelRUU0o2eENFZzFqMDRLc3RzTVltbjJSRC1kSW0wajZ2SmlBQ0U4NTFTX3pFeVhFdEhEWnFsNGh3RUdZc1BxbE9ZQ2RTdnJsbjFiNkpWYUVkdkJYMHFFemJpWUxvelBGQ2xsU3ZETlpTdnlpdGx2VlRKVnlKek1icUU3S1dWWEU3dVZXaVBKYXcwMTRCYk1idlpJcmRkekZTMDlkOXBsYW5feTJPNUlLdHFwaUVjM2pSSnpsRU5KeDNocHlIdnJFcE5pU2c0VzBDVUtlTDF6VE5XQU11R04wOHkwTmxDd3BBWF9naEc5eldUZTZtRkVjRm94RzVHb1JaemNEaWczWk5fcWdBdlppVm1BNlh3VjVJWXN0TU1GdktXYlhSNA?oc=5",
-        "date": "2026-12-30T08:10",
-        "source": "العربية",
-        "category": "政治"
-      },
-      {
-        "title": "野党なき国家",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zb19XREpaR3V1amN5WGNaa1NtN3owd05QNDVBM0s1MjEyNURhTFdSM3VWQWthUVl6azZjdE9lWWVRR0N4MkpIbnRkTGlxdm9YMlHSAVRBVV95cUxQOWw3eGJpYzY1LXdja1FwWWl4RHAyNkVNZEJiYmJQTklnYk53NDR4aVN6cHJRUDlnSVNzM3R5dUV3T01KMmtZT3Y2Y25VMXotZlpCa0c?oc=5",
-        "date": "2026-12-29T21:10",
-        "source": "عكاظ",
-        "category": "政治"
       }
     ]
   },
   "news_jp": {
-    "lastUpdated": "2026-12-30T20:39:22.383127+03:00",
+    "lastUpdated": "2026-12-31T00:41:15.017230+03:00",
     "items": [
+      {
+        "title": "サウジアラビアのレストラン・カフェ支出、前年比8.9％増",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2hsMTQzZmM4RzZUUFF1dTY0UEFHdGFZTDZLZ1p4RFlhZXJJdFhEdVIyYl9kZC03UGM0MDFYak0xTjF0cjFSbENnTjJlaW5pc29pRWFETEVfdUVvN0FKN1JCQU1kTEllbTYwQUFxZWRjcnNWRkVzcXhNdEpISmQ3c1hDSUhIQV85YmZpOWhyTFFlc2RFQl9kaDBqWlRmTTdaakVYNGNiYjJOVHFmTFItU2lSX0nSAboBQVVfeXFMUE1BTmxyUFhHbUQ2OUpxMnoxTEJHcFN0WGVxNjFqSjVfWFhBZ3cwa3JKaVo0eVFmQTJxLTYxMVJvU0pvSW5QR29fWDJtTE9HbURpTXZRT0ozNU1CNTdxZ1lVZFIxSFBoUWtqQmxCS0RtczkxRDNSN0JsNk00M3RSR1ZLZjBhd0RlV2RjeEJFLWFxZXBpTHNYVDBUY0FTTVc2dHVCeHZxM00ycUZsZ0xSdkdCTDhwdERyOUZB?oc=5",
+        "date": "2026-12-30T21:24",
+        "source": "Vinetur",
+        "category": "経済"
+      },
+      {
+        "title": "イエメンのフーシ派 サウジアラビアの4か所を攻撃と発表 発電所や空港・港など標的に（TBS NEWS DIG Powered by JNN）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nYVVmSWdDVHNTQjA4YThsalBvSWlCWFhjTExYRElpQXFLMTE3NFB0RlFwNjQ2Tzg5Mm9vQ2lXcEVSVW9COERwU2dHaVF0SWdmcjY5bUotd3BERklMQmFXd3h6SkZtdXFRRmxMZmNNbVVCR0IxME5kRWtocFNITjg?oc=5",
+        "date": "2026-12-30T18:40",
+        "source": "Yahoo!ニュース",
+        "category": "政治"
+      },
+      {
+        "title": "【画像】イエメンのフーシ派 サウジアラビアの4か所を攻撃と発表 発電所や空港・港など標的に",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpRTdQZEI0d0lZQUNjdmUtRGU0MmJISXJPekRrVDEwNGwzc3h4NEJ2ak9SVGlabEhoS016eWpQTjZtVEJ2QV91UElNNU1kdWI1YjE3eElZaTJ0OHl0TkJLQm0wbFFQYmYydk1ubmRiTVcxQ1BfMFJZNkpJanc?oc=5",
+        "date": "2026-12-30T18:04",
+        "source": "ライブドアニュース",
+        "category": "社会"
+      },
       {
         "title": "サウジアラビアのstcがヨルダン参入、バーレーンのBeyonからUmniahの買収で",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lNkZNYkR4anZ6RE94VTJLc1NmcmpnX2ZidTk2NlpBYlFSeUIyaXN4dC1xYVZPS2laOEV4T1NwS3N6czR1N25hTkJoaWZWbzhv?oc=5",
@@ -317,27 +338,6 @@
         "date": "2026-12-29T12:26",
         "source": "FNNプライムオンライン",
         "category": "政治"
-      },
-      {
-        "title": "【解説】ホルムズ海峡に続き原油調達に懸念 サウジアラビアを攻撃するフーシ派の狙い（2026年12月28日掲載）",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWVhdTAzWDc3THMwM3hEZHMzRThwNEd3Ty1PcjMwbWtuV0l3dENWQTJLcXBxQ0NIaDhpbTJWN0lEMGdfYm1TSjRBWHFySjBKSFRNWDNHRGVPdEh4X1BXZHAzNmFCUWtfX0ZPNlVhTGZxa1RKRXZ4N1FUVTB3YVowTDRqeS0?oc=5",
-        "date": "2026-12-29T05:00",
-        "source": "日テレNEWS NNN",
-        "category": "経済"
-      },
-      {
-        "title": "【解説】ホルムズ海峡に続き原油調達に懸念 サウジアラビアを攻撃するフーシ派の狙い（日テレNEWS NNN）",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMzhVSk1uOHdIa01RS2R5RmpFSl9ON0NPemkwT2NkRFd2ZkU2czhrYmdnOUljeFZhVmIyZjMwdWd4dmpVbXdmcWRRNUVETTdLZjVzblg5TVlCZkRRVE5VQXEzS0NTWnRtNGJPamo3bXF1Z1oyblRhRHM0a0JXY1VyQmxrZEJfTWM4?oc=5",
-        "date": "2026-12-29T05:00",
-        "source": "Yahoo!ニュース",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラビアの施設管理市場、2035年に1,348億2,000万米ドルへ｜大規模都市開発から持続可能な施設運営へ",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TNERTZFN1WHgtVUtLTjBxNks4UE81THdSWFRDYm1aLWEtU2JybE02MkVGdTBFcGlFTXplVVZPb3VyV1hOaHdTcDFoeDlreW92NGxvYzZJTWIyOVVaLTNDNnhrd1BlemVuS2c?oc=5",
-        "date": "2026-12-29T02:30",
-        "source": "Excite エキサイト",
-        "category": "経済"
       }
     ]
   }
