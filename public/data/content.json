@@ -1,7 +1,7 @@
 {
-  "lastCollected": "2027-01-02T00:49:50.248746+03:00",
+  "lastCollected": "2027-01-02T19:53:42.824065+03:00",
   "security": {
-    "lastUpdated": "2027-01-02T00:49:50.248746+03:00",
+    "lastUpdated": "2027-01-02T19:53:42.824065+03:00",
     "mofa": {
       "title": "危険情報：レベル3 渡航は止めてください（渡航中止勧告）",
       "body": "海外安全ホームページ: 危険・スポット・広域情報",
@@ -11,16 +11,8 @@
           "level": 3,
           "label": "渡航は止めてください（渡航中止勧告）",
           "regions": [
-            "リヤド州、東部州（イエメンとの国境地帯を除く）、マッカ州、マディーナ州",
-            "ナジュラーン州、アシール州、ジャーザーン州のイエメンとの国境地帯以外の全て及びバーハ州",
-            "東部州、アシール州、ナジュラーン州、ジャーザーン州のイエメンとの国境地帯"
-          ]
-        },
-        {
-          "level": 2,
-          "label": "不要不急の渡航は止めてください",
-          "regions": [
-            "北部国境州、ジャウフ州、タブーフ州、ハーイール州、カシーム州"
+            "北部国境州、ジャウフ州、タブーフ州、ハーイール州、カシーム州",
+            "リヤド州、東部州（イエメンとの国境地帯を除く）、マッカ州、マディーナ州"
           ]
         }
       ]
@@ -32,8 +24,16 @@
     }
   },
   "news": {
-    "lastUpdated": "2027-01-02T00:49:50.248746+03:00",
+    "lastUpdated": "2027-01-02T19:53:42.824065+03:00",
     "items": [
+      {
+        "title": "領事窓口閉鎖のお知らせ （1月4日）",
+        "url": "https://www.ksa.emb-japan.go.jp/files/101142978.pdf",
+        "date": "2027-01-02",
+        "source": "在サウジ日本大使館",
+        "category": "その他",
+        "is_safety": true
+      },
       {
         "title": "ホーシー派の攻撃予告に対する注意喚起",
         "url": "https://www.ksa.emb-japan.go.jp/files/101122799.pdf",
@@ -105,20 +105,61 @@
         "source": "在サウジ日本大使館",
         "category": "政治",
         "is_safety": false
-      },
-      {
-        "title": "【大使館からのお知らせ】令和8年度後期用教科書無償配布の申込みについて",
-        "url": "https://www.ksa.emb-japan.go.jp/files/101029703.pdf",
-        "date": "2026-05-17",
-        "source": "在サウジ日本大使館",
-        "category": "政治",
-        "is_safety": false
       }
     ]
   },
   "news_en": {
-    "lastUpdated": "2027-01-02T00:49:50.248746+03:00",
+    "lastUpdated": "2027-01-02T19:53:42.824065+03:00",
     "items": [
+      {
+        "title": "サウジ外相、湾岸諸国とヨルダンの外相と電話協議　イラン攻撃を非難",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQl9EbUczM2NjSjBCc3ZQUXAzb1FOMkY2ajBSYl82MElXYWw1RWpZSnc5a2Y3eElEVGp6czFsV3I2QWdqSTZxaGFYYkViQ2NDeVAzTlJQams4d3gzZGh2YnowQ1Yzby1DSmQtZnRYdUpFNHByMjEwamtXTno2TmhDT2Q5MXdDUldiWGRpWFh0V0FYbkRIRVpMLTVxZWo1YVV3czlMbG9JU3pPdElQNmpjeU5zNHgtTGhwTkt4dWJNUnhzd0dOUWNXNUIxVkxTZUdyTzl2cnJ3?oc=5",
+        "date": "2027-01-02T16:43",
+        "source": "Arab News",
+        "category": "政治"
+      },
+      {
+        "title": "イラン、サウジアラビア最大の石油精製施設を攻撃",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeWdDQk1vS3hwN1Jjd29QU2FkMHFIa0stcXhuMjBJc1hhNHRuR0hCOU9PN3FaaDRfSjdIV0drQWVPbUtKWGloZ0tQYTNFSW1oSEY5Q0RubTY1S3VHRFZMS0psMUphaC1PVWZYOGhuWjQtTDRFTDc5SWtjWFdmZG9MbHZQUm05S1JISWZDalowbGVIcnVZUmNBd3ZiQXJUdzk0emdVREV6QklWT2MzYnc?oc=5",
+        "date": "2027-01-02T16:09",
+        "source": "Bloomberg",
+        "category": "経済"
+      },
+      {
+        "title": "イラン革命防衛隊、サウジアラビアとUAEの石油施設を攻撃と発表",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zd1FUcHo5amFTdF8zbmJMc2ltNVNZNUV1aWV3cm1acHhYMTFQbmlnUjNCcGNHQy1tQmw3MjdnNTdaQlV6bmJVY2Nxa29JdzJmcjNwQ0NPOXJ3alAtQ1BsUjBIV0pCTG9qSGc?oc=5",
+        "date": "2027-01-02T14:09",
+        "source": "The Jerusalem Post",
+        "category": "政治"
+      },
+      {
+        "title": "イラン、イラク・カタール・サウジアラビアの米大使館に報復攻撃",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9waUYxakhsNG91MUsya1pSX3QyS2h2cEMwU3dQRlZocEo3ZWtqam9HeWhOclpfUzJfYjdJZm1Eby1waUNERjVlVDg5d3NkNnVHb05zVk1feXhsWlNpZXN3SDU1VHIzdUR0b1dYWjZETzBtbkRVREpaMdIBfkFVX3lxTE05NFVpaVFadXBMOWpQZ25CWTg5T0ZoY1hHVFc1ZXpneDJXUVhOZnYyNEN3ZzlyMXR2MTF2RWxOLUV6T3d2d2djdFhjOFZFT0ctT2lZcFA3ajBRUmJxVG4xMXB1a2VyNjd4M0xjMmlTdTFCa0xTaEs1bC1uRjROQQ?oc=5",
+        "date": "2027-01-02T13:20",
+        "source": "The Hill",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビアの砂漠で12万年前の人間の足跡を発見",
+        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQQjZtTWV6T3FxQndIUDRHaUdHejItczRoQTRLdVZmVmsyc1VBYWFKcUxWYnRLdHNwenRCVUhBVkN2M0RFMGc4WVRDazNnekhGUkh5cElEa0FBdmxKaXljM1BJaVRUbWpldnd1dkZWdldfX0JzUTJELXVSU0lraXF5ZkxaejU5VkJNdUhEc045bkg4VG5odnlUdktVYm9WOU1DWnJfZmNKYW4wNTNnWjdONWhCTnB5OFFZS01XVURUUmQ5em1vU1ZBNTlkdDk0Yk5BeWZRallKZUhWaWkzOU1TcE5PX2RkZ2xCQlQ0TnBTdjhUMVY5aVdLWTNicnV2bDBJR2pDTnNZbDVCNG1JVnZRb3hjX1BZRlhMNGROeU1sVkJqaWJYN0ZleXVNN0JteHRrOVhLa2gzQ0l6MGViM3dJbEZn?oc=5",
+        "date": "2027-01-02T12:28",
+        "source": "Futura, le média qui explore le monde",
+        "category": "文化"
+      },
+      {
+        "title": "サウジアラビア、イランから発射された7発のミサイルを迎撃 報復の権利を留保",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+        "date": "2027-01-02T06:16",
+        "source": "Reuters",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア、イランによるラス・タヌーラ製油所への攻撃を非難",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNDBRRDQxVVBZZ1N3WVZnbTExYUFZdVB0dmVfSlV2ZUJtX3ZoY291UzdCVlphX05PekZ4WG1ZMGp0QnlRMkxSVmg2amdVUS1KNHg5MldGb19uaDBQY0tGeERYNklSZTRCVzRGQmFmVkVTbXhTVTB6OWJnbEx3bFFBejdia1NCb2ttaTEyaVktSUJjemptYldFdGQ5aG45cFR1clpIdTJRYXN0Ymd0ZzAyZTAzYXRJSzlGVjBrNFJDZE5XaS1QMXlUeFFsS05ta0ppZm5sUjZYS0FScVJhYmc?oc=5",
+        "date": "2027-01-01T23:19",
+        "source": "WSJ",
+        "category": "経済"
+      },
       {
         "title": "速報：イラン攻撃で米軍早期警戒機が被害　損失額3億ドル",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hRGlUU292Vmw4Qm52YWtrWmpFMFY5Sy0taTlCdXQwOEN2UjVFcWhLenpkMzdfaEZqMi13MURPWWtsNUdTSzNCN2xia3phRndjYTBSTWxn?oc=5",
@@ -134,66 +175,73 @@
         "category": "経済"
       },
       {
-        "title": "サウジアラビアの首都でテロ攻撃相次ぐ　市民に不安と警戒感",
+        "title": "サウジアラビアの首都を襲った攻撃、市民に恐怖と決意をもたらす",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGl3cFhTMlhCZmR3SFdwUzJobjhRYmNKY2EwbzZEUVZfTExSeE00MWp3S3lmMHZhSUpjQTlSN0pLTnNYWF9FOTZzTkp6QzEtTDNuYnZUTV9NTWRkRHJpekkwUmlNSzhlWDE3bEpSSDhwVlhfMmVlV3JabG1SMVp2dElURHBTSTNoMlRYNWkwR3BHNDhkaWc?oc=5",
         "date": "2027-01-01T10:08",
         "source": "The New York Times",
-        "category": "その他"
-      },
-      {
-        "title": "サウジアラビアの死刑執行数、2026年に30%減少か",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1A2UUVsMWRZRmM0UWNxdU16V21XdVF1dC1QS3ZvNlphUFJEY3FrM09wSHBsXzVQdUpmdmtKbEhnR3Q0b1dYMzJ2QlVwNEwxd2Q1SHJDenFLejFsZGJBSndkUmRhOFU1NkR5QlBLVXdEWG0tWnVwY0FZVmdsZUtveUlkTWx1ZHJqX2VwQUpPeHhVTEZBRDhjVjd6Y3c?oc=5",
-        "date": "2027-01-01T09:51",
-        "source": "The Times of Israel",
-        "category": "その他"
-      },
-      {
-        "title": "サウジ軍、紅海南部の石油輸送路にフーシ派が機雷を敷設と発表",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
-        "date": "2026-12-31T16:18",
-        "source": "CNBC",
-        "category": "その他"
-      },
-      {
-        "title": "サウジ主導の連合、フーシ派が紅海に機雷を配置したと発表",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSEVoQzhpekF3aUNPX1V1UTNLY1JUMDBhOWFybHlQclZmTmFFNkwtQ25XNEx2b3MyYjU0N0xGcTQyYWMtOXFaaEJFWV9WV3IzZFppLXAxVW1YY2txTWV2Y2tnSjYtcTZPSWdLaEM4b1lrNUJBR3hIM1NxRXZvcnRhZU9EWHc1ek0ydmIyX0dTRTd4OGFqaHdFTTRpTjBnMDBTRVRMVVdnUUxSWGNyVGNRallsYXpTblhBRzE5VnA0bDJQdU0?oc=5",
-        "date": "2026-12-31T15:29",
-        "source": "www.thenationalnews.com",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア主導の有志連合、フーシ派が紅海に機雷を敷設していると指摘",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFIzbF83VE43RnhlckVNMm4xeW1CMUtLZWFGUmFXT2lHRFc3OUFSQklxVjc2dmdxdXo1c2loU001cTJnOW1yYW9nYXFyc0dwc3lVcFRORHBPUlRIQzlOdlNwMENia0YxU0ZoVURiRVdsak5kVVA4Tm0xUnBlZ1pZTWlqejV3UE1rV0xiakptbEZ0d2lRVm9VM0JqRDNSUQ?oc=5",
-        "date": "2026-12-31T15:20",
-        "source": "Middle East Online",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア攻撃激化、フーシ派がリヤド高層ビルを脅迫",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGhraGtteHBYMUhWSWl4NE54ZXBGTzZSdld3dzFtV2lhWXdDQWNRSEkxUGJ4REQ0NzJPQW9XXy1iTFlETU4xWTlzWkViNVdqMERJOHFXanE0YWljQUZocTZkVG5OLWRYa0F2aENLN3M4N3FEOG1jSE5YaWVmV1d0a200VFNqNEQxbkthVTViSQ?oc=5",
-        "date": "2026-12-31T08:18",
-        "source": "The Arab Weekly",
-        "category": "政治"
-      },
-      {
-        "title": "イエメンの反政府勢力、サウジアラビアの港湾施設と空港への攻撃を表明",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
-        "date": "2026-12-31T01:36",
-        "source": "The Guardian",
-        "category": "その他"
-      },
-      {
-        "title": "移籍情報：ファン・ダイク、リバプール退団を合意 ビニシウス・ジュニオールにサウジアラビアの新たなオファー",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDVoMGxRYmh1WVdEMF9SWkFENzVjSTNoSkI1UmZWM1FqaVBxWXFPeXFzQWNWQThyMmdDNDZOdmxYanFmZi1remVVT0x0c1lYd0JvUWpFUlJ1OUVGelV0TXlFd3dSM2VwTjhuRVZuTUJ6TmZtVUczVDJHQ1FoYjhUZWd4RHNvenRJSHJIY1BKR0hNUFR3dDJuYnkxODM?oc=5",
-        "date": "2026-12-31T00:05",
-        "source": "Sports Illustrated",
-        "category": "スポーツ"
+        "category": "社会"
       }
     ]
   },
   "news_ar": {
-    "lastUpdated": "2027-01-02T00:49:50.248746+03:00",
+    "lastUpdated": "2027-01-02T19:53:42.824065+03:00",
     "items": [
+      {
+        "title": "イラン情勢の緊迫化、サウジアラビアの石油パイプライン再び注視される",
+        "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQTzhRMDRaejdVcHQxVGI3TDVCN0JkeXVvQUpxcVhPb2prQmtnS3lsWUM5ZVZNb1Qyck5JZGJNUmtfWXd2dzBHSUNlc0U2My1HMEVaUGtvR3U2R0JudFpjM1NYdmVNZE9aS2hoRC13YnRjR21UUkh0dmJlQjFkdWZnMk9VMTFWS1VoRXoxTlM4RzdSNGVtSnJJZ0dJUGxzaWpOYnBqdkpBU3l5YjhzeDllb3ZKbmhGQ0RCYkFRbGV4RUtVTlltakQ0bW5wdW5MLVdsMDBDb3F2WUxEbWJCNnJOREowUUdIZW82S1dWTnV0UmhIV0xteEJCWEpWcy1VRFNyNGpKbEpVc3U4QXo5SnNUYzJGai1fNHNIdVljX21rZkxNUXhWTWVrYXVhQW1waWJwRy1GNzNVSmNBbDNRWWdaSWptdy0wZjk4dnVWSjRyelRHZVdyYjdkZ2xZMUtUY0FCVlRQNmZQVDJheW5lQmNQNWJnQjJNYUowcENmdzNrRHdVSUQ4WFZXeXhlNzJJVzBWN0lTV1AwSzdSNTNCcXViSmN6ekJJVzlzcnQ3RU5jRTI2SklMUkZLRjdHUUFjWFY4?oc=5",
+        "date": "2027-01-02T16:41",
+        "source": "الشرق بلومبرغ",
+        "category": "経済"
+      },
+      {
+        "title": "アラブ観光機構、イランのサウジアラビアとアラブ諸国への攻撃を非難",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIM040NGRuWm9aTjBUTHdibDdmVklLLTZhWnhiN21KSkhzejJFSnlrbFc5dnM0QkgtZFlwSDVqSjNRY3ByaWpn?oc=5",
+        "date": "2027-01-02T16:20",
+        "source": "صحيفة سبق الإلكترونية",
+        "category": "政治"
+      },
+      {
+        "title": "湾岸地域で広範な気象悪化、便の運航中止や経路変更相次ぐ",
+        "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxPOVBSZkpCaWNmVDJVNHRZYjk2Rmo3U0Nvb1pReTU5aWxrWll4UnpqOWM0cHE2UU1BZFZwZmVGRUJRYXJieFNWQTJoX0lwcGZjSlhXamZzUHRFOVZWem44NUhmTTFsY3lRVmZDY1JPRGxJMVBuczVxWkVZLVdpLWM0YlV1eHVuX3JpNGpsV0FkdEI4TmtWcy1rcUxGVGFEVUY5SEZLd3RjbGQwMXhDYTV0R0RST1M1Z0p0VlVZcEFlWWNlY0lFc2llNjRpdU9pOXkwQjZVWTlaSTRNRFFOX0hZdlJqclNyS1I1WE02THhUeU9YYmpuLU1DbU5WMXFnTDVMcVBlRWxjcnVTSEtaR0lCRVk0empGbmxMaWlUdDNVWWQwdFhEUHJieURoX3lsT0RZaEw1MV9kd3dZZF9QNXlsZnppbDJBM29pX0NxQk5BLTFqbkhXWFlqTFhhdGk2Tmhvc3dwbF9BSGh1SENscW1fOGxrR0VQRVZjZzNGMjkzaUlWbzdrRzlXUjZ3aVdDQXpiaXVuQ3dvUThqQVl4clhmamFJc2FucnNreERMOE9ZTS1ITUt0V2U5Tm1ONEFIQ213MHM2UVVwRV9UYWtoZTR4Nl9Rem9tRTRLZzFFUFhyTTMwWW1tbHpJeG1UeFhHV1pJeDBJcndxdEoxRTNaQXcxb0hpVUhvVUUzTHlvajZaUmRKT19mLTFQTTFxeDJVNWxFQjU0X0NNLXZFRVRfWFBjenNQNWdGNEFRSTlmYVRrZTlwODlKV2Vwa2N2YWx3SGVXTHpzMUJBNWR5b2FhakVSRFVjUFBWRnNFVGxVOHFDTEZ5N0FLaVB1d1RzUEhLbDgwVVBDTUs1eUVsOTBaRWdaQmNQS1ZHZjdVNjdtUzJ1RFhUWGhyeC16VnBTeDVtb0liN1E?oc=5",
+        "date": "2027-01-02T16:18",
+        "source": "الشرق الأوسط",
+        "category": "社会"
+      },
+      {
+        "title": "サウジアラビアの消費支出、11月に9%増加し375.6億ドルに",
+        "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxPMTdwMk1xY2dWLUs3YmNQTEkxVWZkRU10SkRfNzVpbkpGQkdEbVVGbFFMeG4tclM1VE1fenE1ZmNkdkdBRzlTam9nMVIwV0xGSUh3a2Q1QURYalJwLTRicHlVbnFDTkNYWG1vN1lWUUZZQkFXQzlsVXBZZ0V5SW5fbnUzOUhnZlp0MnJIcmpXQWVLNXJCNzFQREhqSjZMZHRGa0NoejFjUEwyLXhoUl9kNFAwcXNZUTBkVTZDaV9OTHlVUnZSeGlUckxVN3RHSkt1TUlId2JxR1NibzNnUU93S2xyRjZLN3ltdVJ5NTRXQnBCUUhHT2x4X1BfcGlrSlA5UUR4dURTMjJmQmJ2TkpaN0pSYWxXb2E2WVQ3SVFSMmNIWnpxQnlfLWdvTDY3RUg2T1Y3WFBWcFNOanRjaW9VZXhDRjc0anl3dXJDX2lDV0RqZzVvTG9Zdm9wWkFtS2FzQ2pCUHZPeFIydWg5blpDeVFiS1lVZmdFM0Y5STc1UWJ3YWU4R2JuQ0xETlpEQzJrX2RlZlBPbzdWMk5ZN25hUnl4UmI2XzN3eHBHRjd5cS1ITWFldEQxTDBab1hpbmRpU2NqQWRhbEctRkl1TndLQmk1R0U1RWNXMk42OTBhVHUzRF9pNHQyQmthRnpCbXdScWxqb3ZSNTY1elJsQU5jYWVKMjRPWTF4SFQxUDNUa3dmQnllWFR1WldUTFXSAaIEQVVfeXFMT0wzUWt3YUhIdzR5eU00a2dkeEo4MWZhUmQ2dmNNY2NXcWxtSUJOdExieEZUcF92UkZwcFlQd1NOWTlaRVo2TDE0aXhPcjNWeFZfeVBsczd6WHlEWlZtd21Ybl95NjZoMmdLWHh2TzhxNWYxR2JuTDc5X19vQmxKdDFpRGNPUE8xQjNfVGpqY2ZFQnVNYkRfQU1pY1dKVTlpSEhRUnNVS3pTM2dRRGQ4eDFNcmtjcXJzVXZFcFVtWTRMZjZXYkR0anNuTkFIcVZOSGhwdmJJeHNrb0wzbmFEdDRPS1lFZ2VPLVp2THdkendrNllHTG9VNVFjLXQtZFNYc1RsaGV5am0xN1NLRTAzeXJOYlNfVjZyTnpfS2JLZXF3ZHYwcV9rLU5GUWNJdndPY2FyQ1RKNUFKeHJUa0g3MWljTzBleGcwLTRCc1RfLWFsSWNVWk9QSTFmS0lDVjI4ckxXVTM0YzJ6cVVSLTNlbERZNlJ4R3FJNmdOR0F0eFhzdV93dzBtNl94MThNc0pJVTZRR2JDUFdWbEFSWjU2NE9rYnd4X18yR3JjSzBTcFN6NjRjdWN4RFREaHMzbTZBODFINzd3V3dFWm9RR2JPRDgwQkU5RlVxeEZPZlM4dTBiVXFPQWxwM3BfLUFpSTZHNzJpd0pjX2ZhZk1LWlEwSHlnWlBrdFE0aWFtNkRYQVFuazJ1V3lKYm5LSW5ZRFVhQzFR?oc=5",
+        "date": "2027-01-02T07:56",
+        "source": "العربية",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビア、イランによるホルグ地域への攻撃未遂を非難",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2V4Zkd1MEUtdlpBOTJSaVpHRXZDV3FVNS14ZjJGckNRQko3dDV2R0RaWGhTTk45X2dzQml0S3R2LWg2MmFndWV3YjhTZkFGcVZ1cDFkQmZFRWlzdzFKZzdDWnU0TDVTNHprS1NJdGdZZE9ST1RORWZGLXdwb1kxTmtjLXp5S3pweG9iNTFJek5YbGdQMlZ4b3NMaWIxZTRnR2c?oc=5",
+        "date": "2027-01-02T07:12",
+        "source": "CNN Arabic",
+        "category": "政治"
+      },
+      {
+        "title": "2027年のサウジアラビア経済 ビン・サルマン皇太子の野心はイラン対立とフーシ派攻撃に耐えられるか",
+        "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxPMFFyZjNWdHNqUlFBOVJPRUtFaThqT3RyZjQzQnRjczZONjNCZkhmb0tmVWprcW9fUHI5OFJGN2dMTU1zT2Zabi1PeXpGZ1hYUzREb1loVjl6ZkZFVTRpLWs4MUt6SFZvTnVMQ21TUlFZbXlhVHJjRTJQM0JCZmZUWm43UkwtTXRLQ3hlYUIzLWVjNDJ4NjVrZWwtRFNneHVOV3l3UWVXZTdqZy15eUw2cHVuS0JmRUdkS1lwb1lPZjdHT0F1Vk45X3hUdW1jRndIUUlkbkoza2VsYlNsaXAzSFFFZE1TdnBhVElXd2RSRDRtTXNhV09EbVFKSE96THQ1VWFVeXFQRjExa3hLY3pRV0pEZXNhNGFPRlU2QjhEcUpnYzJiOW12MHlOeWszMU1FNzhzeTA3SE56ajRhRmJjSmVqb1RUVVdfdDU3NGE4T25SMlBIeHA5RUtQb1c5MW5xdThRQ1RsNGs4WWRpa0ZZb2xlVy1FYWpYcm1TUVhGUm1fWDVJbVRFdzhLM24tOUpNU2FxNnNicnAxN3NfZElyY1NjbFZldEI4N25vX0R2RzR1VlJmYW5wQ194TFVuQjYxUU04RGg1RlJwcXd4Vm83a1I3VWhZU0tYaThXX3VfcXB3NkxaczdGSGFhMDRtWm12QUx1US10dkEyXzTSAfsDQVVfeXFMUHRLTkZ2X0hYMk5yYmFnYUxFd253eXVObzdOSTZBSEl5R2FRSVlOTlFfNmlVUTVaZ2k4NlVOYmYwb1ZaaFlfN2s1VFotNzJxdDBQVFNvMUZVM3ZmUXRQRlVQV2ZXLXNuLXR4RWNRNjRKODU3WmxNbUpMV1ZKdEpLS1NmeVFyWU1CVHEtMTktd0pzSG13a0lZaEQ4dG5sel9RRU42OEZPWm1OZGtxc18wX3ktSkxXRU5lM2lydV9iX1VpMmdlTXp2czU3NU5pRzNtSUptMkpYbEdRQjNQWnFYNUNZRV9iMDB2WU55bVF5WjZ4OFBReGpIcHAyZlBUVm8zVTJYTktjRGhydE01OG1QNUVuWVRFZnptM3FMMHF5YVRQbXZtaUNKcU1uMkJhVEtUUWx1MTdaNm11eVJZTXJ1bTF5VVVXdzhXZ3k3V1pDc0xBMHMxS2lVSndKbmJvWkVDa3lyTk9yNjFxYlp0SFd5VWhhZUpxODFIVjNDT2pwRWRUNkFiRXRFTzZhTWZtbUsweFlhRUVVR0dYcVBDNk5ILU1pbllzUUN5ZFY4WjJ1cF8xb3BDMzNHd1RmT211MUF1cjI3cy1LeE9uSE0yNEt3cFJWUl9iT1hHeDBtd18zeHhiM1pXTVJSY091TW9QNmo1V084OWt4aFpQSWRJ?oc=5",
+        "date": "2027-01-02T06:56",
+        "source": "DW.com",
+        "category": "経済"
+      },
+      {
+        "title": "サウディア航空、湾岸地域の5都市との路線を一時運休",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VemQwcUlUcEVteXA1Y2tFcWk3NjdqSzM3Nm8yNUVPRG1NZFBFa2VoLUlyZldZNlRkU0Zzclp4T1hwV1QyNjZRR0VaTGpOQTRjU0E?oc=5",
+        "date": "2027-01-02T06:51",
+        "source": "عكاظ",
+        "category": "経済"
+      },
+      {
+        "title": "サウジアラビア航空、中東5都市への便を運休",
+        "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxPcTBEcll1dVIyR3RfQ0dwNERfNFR2Wk1ISV9UanV0ZlNHWnl6M2wwTWV1TXhOSjZQTWlLSFViUUpBTUZpWExfOWNzcVpQZzUtckU2WS1qaXhxTDRuZGVZZ3cwSHEwWXo3VmVMeWYxR3pqMHJfc0tPNFlic1FwYTJ3V0JJZVFraTNyR0RaUjNXbDg4eDBES052T3ZHVDh4RG0wWk5KcElabFhvdHlsQ3lSYjJtX0ZESFpGbHF0TWsyeFBPSXh2MV95NEtWQ1UxcjIwT3ZrNmlPRWU1Tl9nemk2SFB3V2dMOUlXWWk2VENiMk5NTWhrRHAxNFZyejl0emFoSHJ0b1hMMThsTE5IUTlVTDV6enF0WWpnQ3VrWlprd05VcGFReWdCOS1pNm91WHFCX3lTV0lhUVI4OEVnandoNlZ5MmFIN2RpSm96cF95Mkxaa2xwemR3aGxwYVZvTGpyUnlDX1o5YV9URzk0Ml96NHRCQ1hWaGFBcTFqZnEwLWpnUDBCdjVLS1B3XzNXZU5RYjl3TC00Zk9ZbVNfcUdPbVFRU01RMkh6d3hkTzFCZUZvcHh4eDhxeTRTWjFHXzZuWFY2TjJHS0lXMU5sMnEwUWxjLXBJd3RuaEd1NWJhTzJaU1BseThLZ05vcWxJUDRneFlQcnBJOG15aEprbFFrNXgxaFVzaUVDUm1IWjhpN25PcDlVT2lqaGFwSnRldmhXV3RqeUt2RndZX21SWjEzcEQyMFRrSGJzTEQwamtXemsyam1Ib0M0WjNNeVIxVkEzTk5Oam55UXA0cWg4Z25XR2VVc2R6TlJZWDQ4b1BhZWMxXzB6b3BKZU1Pd3E5SGRkQWJtSVB30gGLBUFVX3lxTE4tXzIxQWNEM2s2MWxqSXBNQVlDTXBjLVRZVUcyckw1YUlWSXlOY0J6TEpVZ3kwWEFobVZZZGNvMTJkNmp2al9FamdBbUpJeVNvMHVUbmg2Q2k1WHBLOEFOSjJMQzBSM3FGZW9oUmVBaE5yTk1xenY3dlZYS01FWFpyU2NTOFZ1eDFmZnVfUnM2OXJydTR3ellJY1M0dUxzd3ByRkw0b3FwSk9nQXdrNkFqZU4xMHo3UGN4WlBtck84LUpSYzhXY0JpLXBkNFR6bG5kWTl2TU4yZXk5RHI5OTZqYzU1YW1US0RDcWQ0X3VBTFYxVHlieGdRMnlEcnNUT2hqU0V0ZjIwdDluX2RyU0VqbjZDR3BOd080YVlIcHJ2WEhwZlZma0tSQkcxRGcyUjEzQzVpbklOSFlNcXFONlRFd2tUMW1RMmtSUUMzc3RFS0JhRFRmbXBzM2R2WmkzRDF4NDlvdUpzaEJwUG1LdTF5SHVlV2hZb2ZjUmI1UWtKYU0xX1REcXJXeUVxQVdwU3BJbEJTcnJXcnVwenltMktMSXlXS3M1VnMxYjllN3Q5YWtlSU5GWERiTXRsWTd1NVhZZV80QXFBU2k1Rlo2YWZqenR0QTc2RkNjWjRjNUhpT240aE8yUWNTS08yS2dtTENzVW90bVJSM21NdHdLQ1g0dUJXbF9OVUVoTFhyOFBYRHh1dlBYVlhHY2dBUTRhM2tGbmFjdVRrRnJmMHM1NFljWUVoU201bURkYURJOXlwUlowUGhCOEpnZXVDQTRJWkMzTEJjUDhtNDdoaVV6dzVERzVTTXg5LVJTOHhOY0NxVVdOc0pMX2d4dFZXblJjaU9hLUd6YWEzQ1cyNA?oc=5",
+        "date": "2027-01-02T06:10",
+        "source": "العربية",
+        "category": "経済"
+      },
       {
         "title": "サウジアラビア、グリーンビルディングで中東地域の40%を占める",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmR09MWElpaGxqU1daVUxXODhiS09hZUNBZ0JFaVFWV2RDeG5IWUwxVktGZDVSdWIyRHVKeGtQR1k2aktpWDN3?oc=5",
@@ -207,68 +255,47 @@
         "date": "2027-01-01T20:46",
         "source": "جريدة الرياض",
         "category": "経済"
-      },
-      {
-        "title": "サウジアラビア、トルコ、エジプトがテヘランで地域会談 イギリスはイラン駐在員を一時撤収",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJVGxwc3JHYURra1JQdFliRVBkRDBKYThQd2w0RGd4Z2hsMXQ0Zjl0R3llUnNVWE1USk9zbjViM3lUV05LVll4bDlxYno4VE5BdDI0eHd2TlBldkdpTWfSAWNBVV95cUxOb193QS1wNTV3T0MyS1ZlNy1tbmlkeHBCOU5oNUE4aDBGVXN5Y0dQSjA0OWFldktwc09hbnVzSzhpaVU4RmxCZlpYWVN5TnAweFpaMHJ2UHMwZ2Z3ZGd1Yk5WOFk?oc=5",
-        "date": "2027-01-01T20:35",
-        "source": "BBC",
-        "category": "政治"
-      },
-      {
-        "title": "サウジアラビア 2026年の死刑執行数が減少 過去2年の最高記録から改善",
-        "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxPckJXblNjRUxwSXZNdFR3MGNxT3Ftb3Y2Z3BpVVFFbkhNR3ZNVnEtcXpwMUpsc1Z3WVY1WUg0RzlpZTRIR3pOdTh6ZjVJUE9CMnVmbkJnOHN2MHRkQlEzRWJPOUFDNFdaelM2eUV3Y3BCYUloQXczOEJTSTRaUXJEM2E5N0ZXU25IblEyUzB4RldNTU5lLWZhZDZsUzBZTmRoWUxURTRNRWJVbVp6WU1GZVJaV1lxWDJTYVNuSmVvNVpKVkY0X1hHTTBPSHkxWFdOVTkwXzJwZWtpMkhuQmNJbDFPVjRWUDM1ZU9ja0xBZlMwa1hVd01RSzY4SDh3TFBIVFBwb1NyR1BMZGs1QkV6N1RLanlBMjljQnpFb3Q5dFREWUEydWZrYWRCSHdFQ0Zmcnh0RDFoMUYyenZuTElZNDJSN0NldDZLVGZDei0tTVprallhak1FOXhLQlptRWV1dGx4MmtwSk5rSzFvZ1Y2SjdLMXNfQTJuQVR0VTY3c1lzLTZBZ2lpSTNKMmFnMTg1UGoyVUNVYzZfRVc5Wkp1NkpVbjlscnJ0NW5XZWpDYjVmN3lwZVA2ajFMZzFqQVJWR3pCUS1PeFpwV1h2WWhHV3pRZkR0LU5JOFdTMHlEejZCQdIB4gNBVV95cUxPSkR6WVpRanVXMXpuOHd3Qzd0NmtxemZaYUQ3YTlmanp2cFZERGc0akd2amtWb21Pc1U0bkdycXlsLWhwdjd3RU9vTkhqTUJvS3UyQ21qcU1Md1dsVGVnRjJTbTVzX2hUUG9qNm5EN0VKazhIN1JuaUxzVXRNczVQZHkxZ2xOeWlBVlJRUWt6YUV3M05Ka0JFN3lFWmk5a0NJOG9ZN1dFYTd2WDJldHZlWUJyREhaSnhicmEyaGtoNWNvbnVlZlZLNnk2cGo1aHhSSUlTMGQ4V01xQll0alhENlJBT2JTcEU4U0JYVktZUUcxNnR1TmZoTlRfMFlveDdBc1UzdTY4RWJmOTZNbW9qWTQyb21MTlFWb3ZxTGpFYXlOTXl6MXgxVE9HSFc5cUI1bWZEQnplZHB6Ukg1dmhCV3V1Skk1WTR2Wm9oZFpfTWFSQ2FLQjdsZGNGLUxPQnhmLTdrN01CaFcycjR2SDQ0V053S2lDb1AwNzc0ZHNkVVh5ZDNtVVhYSnB4RkhrYVZnQTZhZGNJQk5DZ0tKdVExMTViUGVKME5nVVQ5SE16N0NqZlFid0hSUm5hTTM4UTNUYl85WE0tREMwVTFvcWZaY3dTazk3d0otSXpRTmlfTGNSdw?oc=5",
-        "date": "2027-01-01T19:58",
-        "source": "DW.com",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビア、2027年の借入金540億リヤルを前倒しで調達、資金調達オプションを拡大",
-        "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxQdV8wYW1OUjBXVVhmcmxwa1hCeGFpTTV4SHJ6NjhuUEh5N3N3NXV6QUpHVm44amNFY1Juc2NLT3loQTNhODRpa1VZREctT3RfclIyRWpnc1FYVnJMWFRLaHUzMW1STTNXSDVFY3NUS1NjZTgwaXpYRkVZU3VHbUZTaHpWbGNUaVVySkMxWDdFMlE3UzdfZnF3UTQzejZqSFhCZTlUOUJSQm5qclh0Qy1rZGtwNUxTRGc5clRReEY0cF92WkctSldrckhMcEhPSU0xYmVCZTBMZlB0aFlwbW05VWUxVzNFNng1V01TNWZPM3ZVVHNmbkdpbV9leHhkLUxLS0ZMa0xWaXl3d0ZPY3VNSVZwTEJMWFBDMmhmYzl6UmhSSm9CTUFycDM1emsxZ01FejBkc1loTnY5enFzR241Wk1YX2plV3dWQ2N0TXM1U09JVk02NHprc2pkYV9mX0NEN05uRk9uc3lGaHUxX2o3VGRaczJ1YzZoR0lmRDBHU1BYOHp0TmMzdzdPUlYyQ2ZJRWx4c3RoS0VOSS1WR2NnN3FJWDZRVXV0NVQ0YkdmR0VUVUQxcF9JMU8tWkQzU3pnd3JnTkxvbXEwY3NiMUl3OS01MThrUG00ZlBBM19vMzhURGMxR3diVW0xSWFtUnVDSVJSTnV4aWVheXdzS2M4ZGU5WXNnZWl6eVJrUjFHcDNxNkQybXg4QUs0d19hQUxkamVwZ2ZxbUlvTTVScmpINndmQTBuMng3bEQ2WmZrdjFRNGd1TEJETmNpRzVpYXVLc1VYR3pudlppSUdmZHZJZmJJdnhBV2RnVzVSMkhR?oc=5",
-        "date": "2027-01-01T19:52",
-        "source": "الاقتصادية",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラビア、ライドシェアサービスの車両の運用期間を6か月延長",
-        "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxOMDNNVkFlVGtjZDN3N1Z2YTZ6aDBfWHpXZlh0SWQ5NEVvZjM1ZG9KdXpISEo0X2ZzWXh6Vk9MMWlXVGNmV3J0UHNHS2VjSUViUVFWR1l4RU8wYjd6WFdTc0s1T2JOWjBoTmRkU3NoRi1ld3hBMzNlX0dVVS1jTDR2a2loRWh2Qk9JV01DbHJCUWVIX1g4Y2lNMU91alRxSnV1T3ZIenhKdzVXMjJCWmZQUUpoVnJTcEpxb1l0cldENVRqWVlUaWg0bWIzZEp5UXBOVHVPS0hVZXF6c29Xd3BBbXBLdUF2aE8zRGNTTUJ0Ynk1aEloQXk4ZFZFdHRFcTQwQ2RPMVQ1SEQ2UHBLVFNmMzRDMTB2U2c1bXYzbnFYR2prNFNSZ0hzb3I4cGpsRmljM19zSnF2UUlvZU5yamdMeGdJUk02T29LeWk0QmtDbDc2dDhxelUwb2pieXJUUnRhcmVqSzdGLXkzeUt6VHhtYmRlUnQ4SThmbElLQmVuWlZSZVJCaUxGaUhLNG56S3BNbUR4aG9odVNMSC1rQ19iZm5MS2dfSThVUkdyWnVqeVN6U0lGTE9ZTV9MUmVZVUstNnZMSU1FNUpsbng2bU9TOWNPYnRYdHQ0XzI4Z2J1allyMW81Ui1JZXNKbXJFTjlwaHdkOUNnQ3IzcnZ3eE9EVEU5SHFhVG54R2poWlZ6aHYzdFNHQy1oSEh5NElicm1UTXdKMUJRQVZMaDlyektkUS03SUZubkZoOTRsTkcwMkpUYXN0SERHLTJZaWd1TEpIeGdEenZ1eXhvN2NMQ21GTFdzQVVhUDc5YjY2N1RaUUdvQ1dTM3c?oc=5",
-        "date": "2027-01-01T16:15",
-        "source": "الاقتصادية",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラビア、2027年の資金需要を675億ドルと見込み",
-        "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOc2ZQNlJIOTFOOVhBSGtlVFV4RGloUThRZk1PbmdJN2JGcTdYTEZQbHN5NjhJNmZPUmwyR1hyVGxtVGNlUVV0em5waWdxclhOcF9QZVBjcE5HcmZyX3ZVbVFXcnlJS0xzSlFRVEdPeEV3T1NsRnlNT01rdkNXU0dqYnJLV0RVSGVFTXVyTHlvQlY4OTRzZWpYZzJRaHR4YXVVdXJSRWZtaklSZzlTSzRPSzJkWXlSbmhCdXJQZWk1VFAzdFBpVFp3M21LaXVhRTVvbjVVN3kxd3piTGtJbU1WaXM0QkFwUk05OVRuX2pSUDU4dERtYmFaUVRidnJsaklHV3Q2VTVGMWkteXBheU9hbU5nLVZ5dE5TUmI3NXJVSnN2Y25kMFJMRm83UHZPM3ZWREJzX1ZvUTZOVFp0Z3hKOUxra1lyTlI1eExEMXd1ZlBHSXhLd29mbm41SXM1NnUwdENhcDFFXzVTaGd6MkJsWnhJNUhldDNvOUN5dEFNUV8wdG1NTkdjY0tXem1MYVN1UnU0LU1NMzhraXpRWVhEbk0xaWpHVC1qeG5rRzl5QTJLUUZDUlBhMzJJRy1CZG1ibGRIakpMbDJ1LWVVcHhsQzZoQVhHTHlDUXhHcGNlazlxNlljTU9vUW8wUHh1a194Znl3eUt0WllPdi1raXc?oc=5",
-        "date": "2027-01-01T14:17",
-        "source": "الشرق الأوسط",
-        "category": "経済"
-      },
-      {
-        "title": "サウジアラビア、2027年の資金調達計画を承認 必要額は2530億リヤル",
-        "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxOelQ3NjNod3hCQXVSUkVYM3VVZThCdzNxODhSUkpob2FVQ1A4eXRYNzBOM3Bwd0k4X0gzQ0xXaXc0ZzBKOVZzTUZRdVNhanhHV040bzF2UEhmdlFQZDNySzZiWUJPVHJROWg4b082eTRzVnFmZ2hOX2JKOHBhQzRtUXNLQjNLeHVZTnlCY3hsSFBXaU5Dd29sX1VkdzZ3ZGxrNjFtWnc2UEZ3SDM3OHEyYklsMEVRNFFWTl91bE1RRWRETFJwVDMtWVhYRXRpZ0JrTWg2NzFlYWdjemNMeWpyQ2w4OFhBQjB4RkRCbzdQbmNtMWdzM05hSl9lWEFINmNvRXMzS09ReXVGZlFRNTZsQ1BMcS1MSU9NNWRraERiSF90YkRtNzg2ZEMtOXllWmtBWnUtc3BiaEI4V2ZMcFlSekE1ZVdCWkh1UVQ5U0tKcXdhRWtac3BWWmRLNkU3VTdDZVFKdTV4WjZ2ZjBMVGpOMmFYSndvLXVHbUh4cEdaWVlDVFpvYlVLM1lNTlJLWlRwSVN2eGhQRWtjSExhQ3J4TkJsS0hyOVBMSVFMdDlIcVBXY250VFNaRHVQSVA0ZnlCNkhuNjYzS0hXdXJwTlJJNlJtalBxalBlcHlZejlpak0ya1NNQkFOczd2eGdMbXRoY1VCVVJ6NTBDZ0YyTXFYM0VwczdvSi1OQjRNWXQ0TDVXUVBycWZJODdLYWRCNGJKS2FGVHI4cE5GcXVvbUh5TGJUZTB6RENDWlpYakVtdDdhNjVJcWxBX2FQOGVpM0JoR3B2SkthMTlyWHhSNWxXT3BuZklkRTd1RDNhdWh3?oc=5",
-        "date": "2027-01-01T13:34",
-        "source": "الاقتصادية",
-        "category": "経済"
-      },
-      {
-        "title": "300年の歴史が国家意思に変わるとき",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HX2E2WWtzVnY3MFBxTmprckVSUk9WUmJoaldTZ2d6emFOc2hvUWVBNzltRmx1ZFRtSUJPd0pDNkF4eU9HR1Bn?oc=5",
-        "date": "2027-01-01T09:00",
-        "source": "صحيفة سبق الإلكترونية",
-        "category": "その他"
-      },
-      {
-        "title": "サウジアラビア証券取引所、中央証券保管機構の規則を改正",
-        "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOd2FkWWlRNGpGZk8xR2pyeWdZb05hN19acnFMeTAtVVVCY2QxMWxCSzlFNDNnOEJydFI5NmpGaXNjTm1rUm1TTkszUHBLYl9SQ0NrQ0R3V1FBMEUzS0dXZDdteURVQ3ltMFBaVENENHA1X2pldjBjZVB1cTd2aHNwdzgxcnk3eUhwLVI0X2J0cmROODFybnZkZGVtQ2xzcjhkQ24xOGRDaE9LR2JGTnVMLTllczhHZGZCQlBtTzR3dHlSaW9WYjA4azVqcURpY2pUNGFlREkwWDBYNFpwSzJiVzA1WWl6eDFBT1duQ0pQN2xVRHhqSDRxX0h0REk5czhBeGREWWt6Vm05cDVGSzZKWUN5MTJiZ0xBV09aYnFITTRGOTJnbzZqU0FfdktsUlB0eU9UaVlDNHZ1eGw5TmdoN2xGUXU3T2tMQmVzbE00Mk5QRDNmRlpRR0ctVl9EZjZzTUVscGptVnl4aEl0OTRQU05HZ3JINW9YbGcwQk5DQWJ6NnhBZmEyTXpjT2w1QlZUc3RONlRSWUpXbHNaa1UySHF3Sk9HTFVkcmhKUjVtYTBlZTJERmdjQ2Jab3VrQ3F0?oc=5",
-        "date": "2026-12-31T17:34",
-        "source": "صحيفة مال",
-        "category": "経済"
       }
     ]
   },
   "news_jp": {
-    "lastUpdated": "2027-01-02T00:49:50.248746+03:00",
+    "lastUpdated": "2027-01-02T19:53:42.824065+03:00",
     "items": [
+      {
+        "title": "イラン攻撃、湾岸各地で死傷者 サウジアラビアやUAE",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PQldLYWJKLXlPU2pXSGdwLUZTM0F1bF9ZV0ZRUnpZWEZuWExaZmZjUDhxOEdnR1NINjd6YndvMG5xc0E1NU56ZFdkcw?oc=5",
+        "date": "2027-01-02T13:50",
+        "source": "47NEWS",
+        "category": "政治"
+      },
+      {
+        "title": "サウジアラビア首都リヤドで12人死亡 イランの弾道ミサイル迎撃で破片落下 ドバイでも死者",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02YzFhaTkyeXNBcWNELWdoRWpCbG5HRGJtYWRRS3FSbjFhSHFlcktzMFZEdTNHY2dtLVBzcEpyN2xFYldkZmducEJQMHVHVWRiLVpOUVJEZlhabGx5OUxUVW5SUG9DVWFSN2NzTkpEbkVUQXVObWtmemx1LWNZb2s?oc=5",
+        "date": "2027-01-02T13:44",
+        "source": "Yahoo!ニュース",
+        "category": "社会"
+      },
+      {
+        "title": "イラン攻撃、湾岸各地で被害 死傷者も、サウジでミサイル迎撃",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWblU5V0xKbE04d2NXQko4S1kwQzdNT0hiZlBSLWJmNEQ1OWJBb0hDdDUwNl8zZHY0cEo4UjMxX0ZOelExUm1CWEgyLXMtS2VVTFk0MGtxSXdLT2dNN1E?oc=5",
+        "date": "2027-01-02T12:13",
+        "source": "沖縄タイムス社",
+        "category": "政治"
+      },
+      {
+        "title": "トランプ大統領「まだ終わりには程遠い」イラン攻撃の長期化を示唆 核施設も標的に イランはサウジアラビアの米軍拠点を攻撃と発表",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05aWdFbGxFVzJQTHRRdUdlS3g3QXA4aHd1cFBZWkVSaEZNOTYzUEdMUEVDMkhhZjdCeDJGUlBXYWk0UHpkS2l4OUY2Z3UyZw?oc=5",
+        "date": "2027-01-02T07:44",
+        "source": "FNNプライムオンライン",
+        "category": "政治"
+      },
+      {
+        "title": "イラン、サウジアラビアなど近隣諸国へ攻撃　米軍の拠点標的か",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTRjVWZaUl93Z3V5MGFuZnU4UEN3WkJYYUZLODFMc0N3eTY3Mlo3M2toUFBmSnZNRUMwRUo2YWpfejZCMkRUVFVkZ0VqRmMzdXdaaEJaMWtLZDdrN0tyVFk4VTYyaGpDWGVxVVZTRnphMFdQV0dFc2lpZnRIVWI3Q3JPTlZKMGFNVFJ0eDItbllhUdIBlwFBVV95cUxQX3JQYmZsTnp4eUFkX3hwNWJIcG1reTNIRi1wOXU1RFdBWHQ4aFRWdnFaRGZOTzk2cEN4TmRVY0ZWOGpqbmNMX0M4UktQRmJreGVGaGozc1FiR0ZLOW1vRTc0WnpoaU13blNBUHFGNU9SMFo1MHhmbTVDXzZfbG1ERGVRQ0x2eVU0YUNUMlIyeURBWTV4Tlcw?oc=5",
+        "date": "2027-01-02T02:52",
+        "source": "ｄメニューニュース",
+        "category": "政治"
+      },
       {
         "title": "ロナウド、ネイマールらを次々獲得…サウジアラビアはなぜサッカーに巨額を投じるのか？ 「脱石油」の国家戦略と、それでも「真の覇者」への道が険しい理由",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yZmFiSWQxVXJ4YWpJNnBjc1pvSHNqZFRYWVFnQ0I1bkZDV0J4MmVvR2dvcnVfLW1nUjJja3c3TDFxMzY4RmNv?oc=5",
@@ -288,7 +315,7 @@
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmlScnIwSkxTZktYVEhGYzJtWVlEWUE4VDY0a2pqYUM0M3pjTk1UeHY0Z21vUjhZT3dET2F0V1ZCaW1JVDItU2ZEUEs5S3QxX1RNdE5PT1RKWFRFT0IyR3Q0Zy1mYjNMMy1PbWJaMnBPTnNsNGNvZ1h6YTVFWWt4c0RR?oc=5",
         "date": "2027-01-01T00:08",
         "source": "時事ドットコム",
-        "category": "社会"
+        "category": "政治"
       },
       {
         "title": "サウジアラビア国内リーグの成長には何が必要？ プレイしたファビーニョが寂しさを感じた部分「スタジアムをもっと満員にしないと」（theWORLD（ザ・ワールドWeb））",
@@ -303,41 +330,6 @@
         "date": "2026-12-31T02:59",
         "source": "ライブドアニュース",
         "category": "スポーツ"
-      },
-      {
-        "title": "サウジアラビア国内リーグの成長には何が必要？　プレイしたファビーニョが寂しさを感じた部分「スタジアムをもっと満員にしないと」",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMThNZXJ0QjR0bWJxUHdtbzBiRl9XWWF3dVFpejBqTjNxWndqVDZqSFRZSkMzc2luN0lhUlF6TXhCRVB5VWx0OVlQQzBOT01zY0JYMVRPWkZNbk84TTM4MWdWM0VjbklXbElFX2xfMS1lenRrTk50SWJNVWY1emZZZFFreHpERGJ0SmwxdndDZELSAZYBQVVfeXFMTTI1UktaVnVObEozSEdIWktmZVBFODViVnFkZHRuX3VyZU1XZXhkVUpEMVIxZE01R2VaUnF1aFZCUGMzTkNqakFvcjhaVldVdldtYnllQXJseEJzcENOT0hqVXNKNmthWEZqWjRURFlRVUo0c09zWWdGekNHOHJCa1RvWE9OVUhnczV1Qkd5ZkZVLXEzdV9n?oc=5",
-        "date": "2026-12-31T02:59",
-        "source": "ｄメニューニュース",
-        "category": "スポーツ"
-      },
-      {
-        "title": "イエメン南部でサウジ軍が車両を攻撃、12人死亡＝フーシ派",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvSmg3RHladFVYMGhmWnJZaGYyUm0yTng5MEU3cWo5V1h6Y1Z0UmdpUGFWdDFtbnUwakV0OGo4T0lYRHkzSkVreFJ0cG5GLVlXa3o3Q2V4VmlZWi1aYWk2NzRqcHhoeUY1eWkzcV9WYlIwdjhHSjRBY0I5LXpwUdIBgwFBVV95cUxNcG80eE9rdmlqU3daYnVLalFzUGM4UnZfWk9HcHhFZnI3X0huakdHdlpJODl5Yl80LVh5SlJSTFVuQjlBS0haaU4xOU1tSFhJbXpUVkpwRXltaS1QeE1qX0g5OVVVLWJQOG56c3EwVm03WUZ3Q1R0N3hsRS1YQzI2U2Q0NA?oc=5",
-        "date": "2026-12-30T21:53",
-        "source": "ｄメニューニュース",
-        "category": "社会"
-      },
-      {
-        "title": "サウジアラビアのレストラン・カフェ支出、前年比8.9％増",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2hsMTQzZmM4RzZUUFF1dTY0UEFHdGFZTDZLZ1p4RFlhZXJJdFhEdVIyYl9kZC03UGM0MDFYak0xTjF0cjFSbENnTjJlaW5pc29pRWFETEVfdUVvN0FKN1JCQU1kTEllbTYwQUFxZWRjcnNWRkVzcXhNdEpISmQ3c1hDSUhIQV85YmZpOWhyTFFlc2RFQl9kaDBqWlRmTTdaakVYNGNiYjJOVHFmTFItU2lSX0nSAboBQVVfeXFMUE1BTmxyUFhHbUQ2OUpxMnoxTEJHcFN0WGVxNjFqSjVfWFhBZ3cwa3JKaVo0eVFmQTJxLTYxMVJvU0pvSW5QR29fWDJtTE9HbURpTXZRT0ozNU1CNTdxZ1lVZFIxSFBoUWtqQmxCS0RtczkxRDNSN0JsNk00M3RSR1ZLZjBhd0RlV2RjeEJFLWFxZXBpTHNYVDBUY0FTTVc2dHVCeHZxM00ycUZsZ0xSdkdCTDhwdERyOUZB?oc=5",
-        "date": "2026-12-30T21:24",
-        "source": "Vinetur",
-        "category": "経済"
-      },
-      {
-        "title": "イエメンのフーシ派 サウジアラビアの4か所を攻撃と発表 発電所や空港・港など標的に（TBS NEWS DIG Powered by JNN）",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nYVVmSWdDVHNTQjA4YThsalBvSWlCWFhjTExYRElpQXFLMTE3NFB0RlFwNjQ2Tzg5Mm9vQ2lXcEVSVW9COERwU2dHaVF0SWdmcjY5bUotd3BERklMQmFXd3h6SkZtdXFRRmxMZmNNbVVCR0IxME5kRWtocFNITjg?oc=5",
-        "date": "2026-12-30T18:40",
-        "source": "Yahoo!ニュース",
-        "category": "政治"
-      },
-      {
-        "title": "イエメンのフーシ派 サウジアラビアの4か所を攻撃と発表 発電所や空港・港など標的に",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HRHl4NkM2YXJFMmczeUxDSG9QbHoxMjVsVnVCR1czS0pzT1ZsUmJZano1V2RfMkNXa3pvd1NNc1A4S1U0WjZycmZBOWZNZ1dtVlJJc1B2YXgzRnFyeFFyOEJMMThOcERpTEhSaWNR?oc=5",
-        "date": "2026-12-30T18:04",
-        "source": "au Webポータル",
-        "category": "政治"
       }
     ]
   }
